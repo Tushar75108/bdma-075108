@@ -8,6 +8,10 @@ A fictional Indian health insurer manages policyholders, policies, hospitals and
 ## Database design
 Database: `aarogya_health_insurance`. Customers → policies, policies → claims and hospitals → claims are one-to-many logical references. Treatment details are embedded in claims to retrieve them together. MongoDB `_id` identifies documents; unique business-ID indexes prevent duplicate identifiers but do not enforce cross-collection references.
 
+### Database Relationship Diagram
+
+![Database Relationship Diagram](relationship_diagram.png)
+
 ![Collection relationships](relationship_diagram.png)
 
 | Collection | Raw | Cleaned |
