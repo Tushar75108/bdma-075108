@@ -10,7 +10,6 @@ Database: `aarogya_health_insurance`. Customers → policies, policies → claim
 
 ### Database Relationship Diagram
 
-![Database Relationship Diagram](relationship_diagram.png)
 
 ![Collection relationships](relationship_diagram.png)
 
