@@ -1,0 +1,141 @@
+[
+  {
+    "collection": "customers",
+    "record_id": "CUST003",
+    "field": "city",
+    "issue": "missing city",
+    "original": "Delhi",
+    "injected": null
+  },
+  {
+    "collection": "customers",
+    "record_id": "CUST008",
+    "field": "age",
+    "issue": "invalid age",
+    "original": 75,
+    "injected": -5
+  },
+  {
+    "collection": "customers",
+    "record_id": "CUST014",
+    "field": "annual_income",
+    "issue": "numeric string",
+    "original": 650000,
+    "injected": "650000"
+  },
+  {
+    "collection": "policies",
+    "record_id": "POL005",
+    "field": "payment_frequency",
+    "issue": "category formatting",
+    "original": "Annual",
+    "injected": " annual "
+  },
+  {
+    "collection": "policies",
+    "record_id": "POL010",
+    "field": "customer_id",
+    "issue": "broken customer reference",
+    "original": "CUST010",
+    "injected": "CUST999"
+  },
+  {
+    "collection": "policies",
+    "record_id": "POL018",
+    "field": "annual_premium",
+    "issue": "negative premium",
+    "original": 9900,
+    "injected": -1000
+  },
+  {
+    "collection": "hospitals",
+    "record_id": "HOSP004",
+    "field": "network_status",
+    "issue": "category formatting",
+    "original": "Network",
+    "injected": " network "
+  },
+  {
+    "collection": "hospitals",
+    "record_id": "HOSP009",
+    "field": "bed_capacity",
+    "issue": "missing capacity",
+    "original": 90,
+    "injected": null
+  },
+  {
+    "collection": "claims",
+    "record_id": "CLM002",
+    "field": "claim_amount",
+    "issue": "numeric string",
+    "original": 118000,
+    "injected": "118000"
+  },
+  {
+    "collection": "claims",
+    "record_id": "CLM006",
+    "field": "claim_amount",
+    "issue": "negative claim amount",
+    "original": 27000,
+    "injected": -5000
+  },
+  {
+    "collection": "claims",
+    "record_id": "CLM011",
+    "field": "claim_status",
+    "issue": "category case",
+    "original": "Pending",
+    "injected": "pending"
+  },
+  {
+    "collection": "claims",
+    "record_id": "CLM016",
+    "field": "discharge_date",
+    "issue": "invalid date sequence",
+    "original": {
+      "$date": "2025-02-20T00:00:00Z"
+    },
+    "injected": {
+      "$date": "2025-02-11T00:00:00Z"
+    }
+  },
+  {
+    "collection": "claims",
+    "record_id": "CLM021",
+    "field": "policy_id",
+    "issue": "broken policy reference",
+    "original": "POL022",
+    "injected": "POL999"
+  },
+  {
+    "collection": "claims",
+    "record_id": "CLM026",
+    "field": "hospital_id",
+    "issue": "broken hospital reference",
+    "original": "HOSP005",
+    "injected": "HOSP999"
+  },
+  {
+    "collection": "claims",
+    "record_id": "CLM032",
+    "field": "approved_amount",
+    "issue": "approved exceeds claimed",
+    "original": 116200,
+    "injected": 135000
+  },
+  {
+    "collection": "customers",
+    "record_id": "CUST001",
+    "issue": "exact duplicate appended"
+  },
+  {
+    "collection": "claims",
+    "record_id": "CLM001",
+    "issue": "exact duplicate appended"
+  },
+  {
+    "collection": "claims",
+    "record_id": "CLM003",
+    "issue": "exact duplicate appended"
+  }
+]

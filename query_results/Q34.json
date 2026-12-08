@@ -1,0 +1,82 @@
+[
+  {
+    "policy_id": "POL032",
+    "policy_type": "Individual",
+    "sum_insured": 300000,
+    "total_claims": 6,
+    "total_approved_amount": 300000,
+    "utilization_percentage": 100.0
+  },
+  {
+    "policy_id": "POL118",
+    "policy_type": "Individual",
+    "sum_insured": 300000,
+    "total_claims": 4,
+    "total_approved_amount": 300000,
+    "utilization_percentage": 100.0
+  },
+  {
+    "policy_id": "POL049",
+    "policy_type": "Senior Citizen",
+    "sum_insured": 500000,
+    "total_claims": 5,
+    "total_approved_amount": 442100,
+    "utilization_percentage": 88.42
+  },
+  {
+    "policy_id": "POL107",
+    "policy_type": "Family Floater",
+    "sum_insured": 300000,
+    "total_claims": 3,
+    "total_approved_amount": 262800,
+    "utilization_percentage": 87.6
+  },
+  {
+    "policy_id": "POL119",
+    "policy_type": "Family Floater",
+    "sum_insured": 300000,
+    "total_claims": 4,
+    "total_approved_amount": 233900,
+    "utilization_percentage": 77.97
+  },
+  {
+    "policy_id": "POL089",
+    "policy_type": "Family Floater",
+    "sum_insured": 300000,
+    "total_claims": 3,
+    "total_approved_amount": 218600,
+    "utilization_percentage": 72.87
+  },
+  {
+    "policy_id": "POL091",
+    "policy_type": "Family Floater",
+    "sum_insured": 300000,
+    "total_claims": 3,
+    "total_approved_amount": 198600,
+    "utilization_percentage": 66.2
+  },
+  {
+    "policy_id": "POL012",
+    "policy_type": "Individual",
+    "sum_insured": 300000,
+    "total_claims": 2,
+    "total_approved_amount": 191900,
+    "utilization_percentage": 63.97
+  },
+  {
+    "policy_id": "POL030",
+    "policy_type": "Individual",
+    "sum_insured": 300000,
+    "total_claims": 2,
+    "total_approved_amount": 190400,
+    "utilization_percentage": 63.47
+  },
+  {
+    "policy_id": "POL050",
+    "policy_type": "Family Floater",
+    "sum_insured": 300000,
+    "total_claims": 3,
+    "total_approved_amount": 181600,
+    "utilization_percentage": 60.53
+  }
+]

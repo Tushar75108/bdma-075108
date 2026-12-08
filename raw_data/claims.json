@@ -1,0 +1,7912 @@
+[
+  {
+    "claim_id": "CLM001",
+    "policy_id": "POL115",
+    "hospital_id": "HOSP013",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-11T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-14T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-17T00:00:00Z"
+    },
+    "claim_amount": 137000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM002",
+    "policy_id": "POL119",
+    "hospital_id": "HOSP026",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-09-29T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-04T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-04T00:00:00Z"
+    },
+    "claim_amount": "118000",
+    "approved_amount": 85400,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-10-23T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM003",
+    "policy_id": "POL038",
+    "hospital_id": "HOSP011",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-04-12T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-14T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-16T00:00:00Z"
+    },
+    "claim_amount": 85000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Policy exclusion",
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM004",
+    "policy_id": "POL092",
+    "hospital_id": "HOSP014",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-04-28T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-06T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-08T00:00:00Z"
+    },
+    "claim_amount": 124000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Policy exclusion",
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM005",
+    "policy_id": "POL056",
+    "hospital_id": "HOSP009",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-11-25T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-11-26T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-11-26T00:00:00Z"
+    },
+    "claim_amount": 113000,
+    "approved_amount": 91400,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-11-28T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM006",
+    "policy_id": "POL019",
+    "hospital_id": "HOSP028",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-13T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-14T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-15T00:00:00Z"
+    },
+    "claim_amount": -5000,
+    "approved_amount": 20800,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-28T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM007",
+    "policy_id": "POL047",
+    "hospital_id": "HOSP013",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-11-26T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-11-27T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-12-01T00:00:00Z"
+    },
+    "claim_amount": 49000,
+    "approved_amount": 44300,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-12-14T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM008",
+    "policy_id": "POL057",
+    "hospital_id": "HOSP025",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-02-18T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-02-21T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-02-25T00:00:00Z"
+    },
+    "claim_amount": 103000,
+    "approved_amount": 84400,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-03-06T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM009",
+    "policy_id": "POL015",
+    "hospital_id": "HOSP001",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-04-06T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-14T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-18T00:00:00Z"
+    },
+    "claim_amount": 109000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Incomplete documentation",
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM010",
+    "policy_id": "POL100",
+    "hospital_id": "HOSP009",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-09-19T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-27T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-28T00:00:00Z"
+    },
+    "claim_amount": 83000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Non-covered treatment",
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM011",
+    "policy_id": "POL016",
+    "hospital_id": "HOSP005",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-02-07T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-02-15T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-02-16T00:00:00Z"
+    },
+    "claim_amount": 123000,
+    "approved_amount": null,
+    "claim_status": "pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM012",
+    "policy_id": "POL086",
+    "hospital_id": "HOSP012",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-02-05T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-02-10T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-02-12T00:00:00Z"
+    },
+    "claim_amount": 50000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM013",
+    "policy_id": "POL091",
+    "hospital_id": "HOSP030",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-04-16T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-22T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-26T00:00:00Z"
+    },
+    "claim_amount": 67000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Non-covered treatment",
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM014",
+    "policy_id": "POL031",
+    "hospital_id": "HOSP026",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-10-10T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-11T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-13T00:00:00Z"
+    },
+    "claim_amount": 104000,
+    "approved_amount": 87400,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-10-17T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM015",
+    "policy_id": "POL009",
+    "hospital_id": "HOSP010",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-07-23T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-31T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-04T00:00:00Z"
+    },
+    "claim_amount": 115000,
+    "approved_amount": 107000,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-10T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM016",
+    "policy_id": "POL041",
+    "hospital_id": "HOSP021",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-02-12T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-02-11T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-02-23T00:00:00Z"
+    },
+    "claim_amount": 142000,
+    "approved_amount": 114100,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM017",
+    "policy_id": "POL082",
+    "hospital_id": "HOSP019",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-04-08T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-11T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-14T00:00:00Z"
+    },
+    "claim_amount": 138000,
+    "approved_amount": 134300,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM018",
+    "policy_id": "POL067",
+    "hospital_id": "HOSP005",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-06-20T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-23T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-24T00:00:00Z"
+    },
+    "claim_amount": 92000,
+    "approved_amount": 90200,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM019",
+    "policy_id": "POL067",
+    "hospital_id": "HOSP029",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-06-15T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-17T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-19T00:00:00Z"
+    },
+    "claim_amount": 60000,
+    "approved_amount": 53400,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM020",
+    "policy_id": "POL017",
+    "hospital_id": "HOSP021",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-06-05T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-07T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-11T00:00:00Z"
+    },
+    "claim_amount": 53000,
+    "approved_amount": 46500,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-06-17T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM021",
+    "policy_id": "POL999",
+    "hospital_id": "HOSP022",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-06-09T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-15T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-19T00:00:00Z"
+    },
+    "claim_amount": 20000,
+    "approved_amount": 19000,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-06-23T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM022",
+    "policy_id": "POL006",
+    "hospital_id": "HOSP021",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-10-23T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-28T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-11-02T00:00:00Z"
+    },
+    "claim_amount": 63000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM023",
+    "policy_id": "POL054",
+    "hospital_id": "HOSP020",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-05T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-13T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-18T00:00:00Z"
+    },
+    "claim_amount": 149000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Incomplete documentation",
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM024",
+    "policy_id": "POL032",
+    "hospital_id": "HOSP026",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-09-17T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-22T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-25T00:00:00Z"
+    },
+    "claim_amount": 28000,
+    "approved_amount": 25400,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM025",
+    "policy_id": "POL054",
+    "hospital_id": "HOSP016",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-10-13T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-17T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-19T00:00:00Z"
+    },
+    "claim_amount": 46000,
+    "approved_amount": 36500,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-11-01T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM026",
+    "policy_id": "POL052",
+    "hospital_id": "HOSP999",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-23T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-25T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-27T00:00:00Z"
+    },
+    "claim_amount": 71000,
+    "approved_amount": 59600,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-09-05T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM027",
+    "policy_id": "POL019",
+    "hospital_id": "HOSP004",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-01-26T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-01-31T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-02-03T00:00:00Z"
+    },
+    "claim_amount": 117000,
+    "approved_amount": 90600,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM028",
+    "policy_id": "POL120",
+    "hospital_id": "HOSP019",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-11T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-15T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-16T00:00:00Z"
+    },
+    "claim_amount": 137000,
+    "approved_amount": 136800,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-27T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM029",
+    "policy_id": "POL064",
+    "hospital_id": "HOSP001",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-04-13T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-20T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-24T00:00:00Z"
+    },
+    "claim_amount": 127000,
+    "approved_amount": 125700,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM030",
+    "policy_id": "POL007",
+    "hospital_id": "HOSP002",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-05-25T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-02T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-06T00:00:00Z"
+    },
+    "claim_amount": 130000,
+    "approved_amount": 102100,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM031",
+    "policy_id": "POL056",
+    "hospital_id": "HOSP005",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-05-17T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-23T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-26T00:00:00Z"
+    },
+    "claim_amount": 103000,
+    "approved_amount": 73500,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-06-08T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM032",
+    "policy_id": "POL071",
+    "hospital_id": "HOSP010",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-02-25T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-04T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-08T00:00:00Z"
+    },
+    "claim_amount": 125000,
+    "approved_amount": 135000,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-03-14T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM033",
+    "policy_id": "POL013",
+    "hospital_id": "HOSP013",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-04-06T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-12T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-16T00:00:00Z"
+    },
+    "claim_amount": 103000,
+    "approved_amount": 95400,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-05-04T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM034",
+    "policy_id": "POL052",
+    "hospital_id": "HOSP017",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-07T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-08T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-08T00:00:00Z"
+    },
+    "claim_amount": 45000,
+    "approved_amount": 41100,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-03-14T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM035",
+    "policy_id": "POL078",
+    "hospital_id": "HOSP029",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-10-29T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-11-01T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-11-03T00:00:00Z"
+    },
+    "claim_amount": 91000,
+    "approved_amount": 68100,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-11-23T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM036",
+    "policy_id": "POL044",
+    "hospital_id": "HOSP017",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-09-30T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-08T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-13T00:00:00Z"
+    },
+    "claim_amount": 86000,
+    "approved_amount": 72500,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM037",
+    "policy_id": "POL043",
+    "hospital_id": "HOSP022",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-05-01T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-08T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-12T00:00:00Z"
+    },
+    "claim_amount": 88000,
+    "approved_amount": 82600,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-05-14T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM038",
+    "policy_id": "POL077",
+    "hospital_id": "HOSP016",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-06-23T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-27T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-02T00:00:00Z"
+    },
+    "claim_amount": 23000,
+    "approved_amount": 20100,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM039",
+    "policy_id": "POL019",
+    "hospital_id": "HOSP027",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-05-05T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-06T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-10T00:00:00Z"
+    },
+    "claim_amount": 38000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM040",
+    "policy_id": "POL057",
+    "hospital_id": "HOSP011",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-12T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-15T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-18T00:00:00Z"
+    },
+    "claim_amount": 62000,
+    "approved_amount": 51000,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-21T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM041",
+    "policy_id": "POL091",
+    "hospital_id": "HOSP005",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-10-09T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-13T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-17T00:00:00Z"
+    },
+    "claim_amount": 93000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Policy exclusion",
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM042",
+    "policy_id": "POL049",
+    "hospital_id": "HOSP011",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-05-05T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-13T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-17T00:00:00Z"
+    },
+    "claim_amount": 97000,
+    "approved_amount": 83800,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-06-03T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM043",
+    "policy_id": "POL025",
+    "hospital_id": "HOSP008",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-03-13T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-18T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-19T00:00:00Z"
+    },
+    "claim_amount": 86000,
+    "approved_amount": 80100,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM044",
+    "policy_id": "POL089",
+    "hospital_id": "HOSP023",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-21T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-27T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-30T00:00:00Z"
+    },
+    "claim_amount": 99000,
+    "approved_amount": 85900,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM045",
+    "policy_id": "POL036",
+    "hospital_id": "HOSP010",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-05-08T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-15T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-18T00:00:00Z"
+    },
+    "claim_amount": 98000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM046",
+    "policy_id": "POL006",
+    "hospital_id": "HOSP010",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-02-10T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-02-16T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-02-19T00:00:00Z"
+    },
+    "claim_amount": 75000,
+    "approved_amount": 69300,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM047",
+    "policy_id": "POL106",
+    "hospital_id": "HOSP018",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-05-30T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-04T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-05T00:00:00Z"
+    },
+    "claim_amount": 37000,
+    "approved_amount": 32700,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM048",
+    "policy_id": "POL032",
+    "hospital_id": "HOSP002",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-11-20T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-11-24T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-11-29T00:00:00Z"
+    },
+    "claim_amount": 69000,
+    "approved_amount": 49400,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM049",
+    "policy_id": "POL092",
+    "hospital_id": "HOSP016",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-04-11T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-14T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-14T00:00:00Z"
+    },
+    "claim_amount": 150000,
+    "approved_amount": 149000,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM050",
+    "policy_id": "POL084",
+    "hospital_id": "HOSP030",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-10-16T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-24T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-29T00:00:00Z"
+    },
+    "claim_amount": 61000,
+    "approved_amount": 56500,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM051",
+    "policy_id": "POL037",
+    "hospital_id": "HOSP021",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-15T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-17T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-22T00:00:00Z"
+    },
+    "claim_amount": 69000,
+    "approved_amount": 59400,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-03-25T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM052",
+    "policy_id": "POL117",
+    "hospital_id": "HOSP030",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-05-13T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-20T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-21T00:00:00Z"
+    },
+    "claim_amount": 19000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Non-covered treatment",
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM053",
+    "policy_id": "POL120",
+    "hospital_id": "HOSP024",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-30T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-31T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-31T00:00:00Z"
+    },
+    "claim_amount": 86000,
+    "approved_amount": 74900,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-11T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM054",
+    "policy_id": "POL059",
+    "hospital_id": "HOSP021",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-10-31T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-11-08T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-11-09T00:00:00Z"
+    },
+    "claim_amount": 139000,
+    "approved_amount": 116800,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-11-14T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM055",
+    "policy_id": "POL043",
+    "hospital_id": "HOSP006",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-10-26T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-31T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-11-05T00:00:00Z"
+    },
+    "claim_amount": 57000,
+    "approved_amount": 40100,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-11-25T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM056",
+    "policy_id": "POL087",
+    "hospital_id": "HOSP025",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-06-20T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-23T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-27T00:00:00Z"
+    },
+    "claim_amount": 113000,
+    "approved_amount": 107100,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-07-01T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM057",
+    "policy_id": "POL052",
+    "hospital_id": "HOSP022",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-04-04T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-07T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-08T00:00:00Z"
+    },
+    "claim_amount": 132000,
+    "approved_amount": 105200,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-04-10T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM058",
+    "policy_id": "POL034",
+    "hospital_id": "HOSP013",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-06-07T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-15T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-17T00:00:00Z"
+    },
+    "claim_amount": 94000,
+    "approved_amount": 74300,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-07-07T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM059",
+    "policy_id": "POL002",
+    "hospital_id": "HOSP009",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-06-17T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-23T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-28T00:00:00Z"
+    },
+    "claim_amount": 70000,
+    "approved_amount": 50300,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-07-09T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM060",
+    "policy_id": "POL021",
+    "hospital_id": "HOSP013",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-06-25T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-30T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-05T00:00:00Z"
+    },
+    "claim_amount": 40000,
+    "approved_amount": 35700,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-07-18T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM061",
+    "policy_id": "POL079",
+    "hospital_id": "HOSP008",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-05-10T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-13T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-16T00:00:00Z"
+    },
+    "claim_amount": 49000,
+    "approved_amount": 41000,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-05-31T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM062",
+    "policy_id": "POL090",
+    "hospital_id": "HOSP018",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-09-15T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-19T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-20T00:00:00Z"
+    },
+    "claim_amount": 30000,
+    "approved_amount": 25700,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-09-24T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM063",
+    "policy_id": "POL118",
+    "hospital_id": "HOSP019",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-05-08T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-09T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-13T00:00:00Z"
+    },
+    "claim_amount": 139000,
+    "approved_amount": 105700,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-05-20T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM064",
+    "policy_id": "POL042",
+    "hospital_id": "HOSP028",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-11-12T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-11-20T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-11-20T00:00:00Z"
+    },
+    "claim_amount": 62000,
+    "approved_amount": 56700,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-11-24T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM065",
+    "policy_id": "POL116",
+    "hospital_id": "HOSP017",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-20T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-21T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-24T00:00:00Z"
+    },
+    "claim_amount": 43000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM066",
+    "policy_id": "POL059",
+    "hospital_id": "HOSP019",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-02-24T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-04T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-09T00:00:00Z"
+    },
+    "claim_amount": 88000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Incomplete documentation",
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM067",
+    "policy_id": "POL033",
+    "hospital_id": "HOSP027",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-03-02T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-06T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-10T00:00:00Z"
+    },
+    "claim_amount": 28000,
+    "approved_amount": 20000,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-03-29T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM068",
+    "policy_id": "POL008",
+    "hospital_id": "HOSP030",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-08-17T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-19T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-22T00:00:00Z"
+    },
+    "claim_amount": 18000,
+    "approved_amount": 14200,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-09-06T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM069",
+    "policy_id": "POL048",
+    "hospital_id": "HOSP029",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-09-22T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-30T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-03T00:00:00Z"
+    },
+    "claim_amount": 106000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM070",
+    "policy_id": "POL084",
+    "hospital_id": "HOSP028",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-12T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-14T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-15T00:00:00Z"
+    },
+    "claim_amount": 147000,
+    "approved_amount": 120200,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-24T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM071",
+    "policy_id": "POL107",
+    "hospital_id": "HOSP001",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-01-28T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-02-02T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-02-05T00:00:00Z"
+    },
+    "claim_amount": 149000,
+    "approved_amount": 123300,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-02-14T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM072",
+    "policy_id": "POL059",
+    "hospital_id": "HOSP012",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-04-15T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-20T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-21T00:00:00Z"
+    },
+    "claim_amount": 38000,
+    "approved_amount": 27000,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-05-06T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM073",
+    "policy_id": "POL079",
+    "hospital_id": "HOSP025",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-01-26T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-01-30T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-01-31T00:00:00Z"
+    },
+    "claim_amount": 27000,
+    "approved_amount": 19700,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM074",
+    "policy_id": "POL077",
+    "hospital_id": "HOSP022",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-04T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-08T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-13T00:00:00Z"
+    },
+    "claim_amount": 21000,
+    "approved_amount": 17200,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM075",
+    "policy_id": "POL070",
+    "hospital_id": "HOSP007",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-07T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-10T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-14T00:00:00Z"
+    },
+    "claim_amount": 84000,
+    "approved_amount": 64700,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-04-03T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM076",
+    "policy_id": "POL077",
+    "hospital_id": "HOSP025",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-07-22T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-26T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-28T00:00:00Z"
+    },
+    "claim_amount": 46000,
+    "approved_amount": 45800,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-12T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM077",
+    "policy_id": "POL039",
+    "hospital_id": "HOSP009",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-17T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-20T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-25T00:00:00Z"
+    },
+    "claim_amount": 119000,
+    "approved_amount": 103100,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM078",
+    "policy_id": "POL083",
+    "hospital_id": "HOSP022",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-30T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-05T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-10T00:00:00Z"
+    },
+    "claim_amount": 116000,
+    "approved_amount": 95400,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-09-24T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM079",
+    "policy_id": "POL024",
+    "hospital_id": "HOSP025",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-05-18T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-26T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-27T00:00:00Z"
+    },
+    "claim_amount": 67000,
+    "approved_amount": 52900,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-06-12T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM080",
+    "policy_id": "POL118",
+    "hospital_id": "HOSP002",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-31T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-07T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-10T00:00:00Z"
+    },
+    "claim_amount": 145000,
+    "approved_amount": 107300,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-09-18T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM081",
+    "policy_id": "POL043",
+    "hospital_id": "HOSP021",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-04-15T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-23T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-25T00:00:00Z"
+    },
+    "claim_amount": 33000,
+    "approved_amount": 28400,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM082",
+    "policy_id": "POL007",
+    "hospital_id": "HOSP009",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-07-13T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-14T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-14T00:00:00Z"
+    },
+    "claim_amount": 58000,
+    "approved_amount": 54600,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-07-31T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM083",
+    "policy_id": "POL027",
+    "hospital_id": "HOSP028",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-11-13T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-11-19T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-11-21T00:00:00Z"
+    },
+    "claim_amount": 13000,
+    "approved_amount": 9900,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-11-26T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM084",
+    "policy_id": "POL096",
+    "hospital_id": "HOSP025",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-11-08T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-11-12T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-11-17T00:00:00Z"
+    },
+    "claim_amount": 62000,
+    "approved_amount": 50800,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-11-28T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM085",
+    "policy_id": "POL049",
+    "hospital_id": "HOSP015",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-11-06T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-11-12T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-11-14T00:00:00Z"
+    },
+    "claim_amount": 76000,
+    "approved_amount": 61400,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-11-19T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM086",
+    "policy_id": "POL103",
+    "hospital_id": "HOSP024",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-10-20T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-26T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-27T00:00:00Z"
+    },
+    "claim_amount": 104000,
+    "approved_amount": 82600,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-11-02T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM087",
+    "policy_id": "POL003",
+    "hospital_id": "HOSP009",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-10-11T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-18T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-20T00:00:00Z"
+    },
+    "claim_amount": 49000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM088",
+    "policy_id": "POL030",
+    "hospital_id": "HOSP013",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-07T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-15T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-19T00:00:00Z"
+    },
+    "claim_amount": 96000,
+    "approved_amount": 74600,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-05T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM089",
+    "policy_id": "POL059",
+    "hospital_id": "HOSP006",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-07-25T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-28T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-29T00:00:00Z"
+    },
+    "claim_amount": 149000,
+    "approved_amount": 126100,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-16T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM090",
+    "policy_id": "POL005",
+    "hospital_id": "HOSP027",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-02-08T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-02-09T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-02-09T00:00:00Z"
+    },
+    "claim_amount": 115000,
+    "approved_amount": 85200,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-02-13T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM091",
+    "policy_id": "POL091",
+    "hospital_id": "HOSP005",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-01-21T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-01-25T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-01-29T00:00:00Z"
+    },
+    "claim_amount": 126000,
+    "approved_amount": 102300,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-02-15T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM092",
+    "policy_id": "POL003",
+    "hospital_id": "HOSP001",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-09-30T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-07T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-07T00:00:00Z"
+    },
+    "claim_amount": 14000,
+    "approved_amount": 12000,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM093",
+    "policy_id": "POL003",
+    "hospital_id": "HOSP017",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-08-09T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-12T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-12T00:00:00Z"
+    },
+    "claim_amount": 34000,
+    "approved_amount": 29100,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-30T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM094",
+    "policy_id": "POL033",
+    "hospital_id": "HOSP027",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-29T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-03T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-06T00:00:00Z"
+    },
+    "claim_amount": 30000,
+    "approved_amount": 24400,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-09-26T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM095",
+    "policy_id": "POL032",
+    "hospital_id": "HOSP023",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-06-17T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-22T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-27T00:00:00Z"
+    },
+    "claim_amount": 30000,
+    "approved_amount": 26900,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM096",
+    "policy_id": "POL098",
+    "hospital_id": "HOSP002",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-04-20T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-27T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-30T00:00:00Z"
+    },
+    "claim_amount": 106000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM097",
+    "policy_id": "POL008",
+    "hospital_id": "HOSP021",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-01-03T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-01-06T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-01-06T00:00:00Z"
+    },
+    "claim_amount": 137000,
+    "approved_amount": 130600,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-01-18T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM098",
+    "policy_id": "POL073",
+    "hospital_id": "HOSP028",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-05T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-06T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-07T00:00:00Z"
+    },
+    "claim_amount": 64000,
+    "approved_amount": 62100,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-03-27T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM099",
+    "policy_id": "POL061",
+    "hospital_id": "HOSP009",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-01-26T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-01-28T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-02-02T00:00:00Z"
+    },
+    "claim_amount": 81000,
+    "approved_amount": 78600,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-02-09T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM100",
+    "policy_id": "POL119",
+    "hospital_id": "HOSP028",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-06-17T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-18T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-19T00:00:00Z"
+    },
+    "claim_amount": 46000,
+    "approved_amount": 42600,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-07-03T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM101",
+    "policy_id": "POL119",
+    "hospital_id": "HOSP003",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-06-09T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-12T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-16T00:00:00Z"
+    },
+    "claim_amount": 71000,
+    "approved_amount": 61800,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-07-05T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM102",
+    "policy_id": "POL043",
+    "hospital_id": "HOSP013",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-05-16T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-18T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-22T00:00:00Z"
+    },
+    "claim_amount": 98000,
+    "approved_amount": 70200,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-05-31T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM103",
+    "policy_id": "POL108",
+    "hospital_id": "HOSP003",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-08T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-15T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-17T00:00:00Z"
+    },
+    "claim_amount": 17000,
+    "approved_amount": 15100,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM104",
+    "policy_id": "POL063",
+    "hospital_id": "HOSP008",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-10T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-17T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-20T00:00:00Z"
+    },
+    "claim_amount": 57000,
+    "approved_amount": 51500,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-07-24T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM105",
+    "policy_id": "POL099",
+    "hospital_id": "HOSP020",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-06-02T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-06T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-11T00:00:00Z"
+    },
+    "claim_amount": 28000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Non-covered treatment",
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM106",
+    "policy_id": "POL049",
+    "hospital_id": "HOSP023",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-04-25T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-02T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-04T00:00:00Z"
+    },
+    "claim_amount": 102000,
+    "approved_amount": 74700,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM107",
+    "policy_id": "POL040",
+    "hospital_id": "HOSP015",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-28T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-02T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-02T00:00:00Z"
+    },
+    "claim_amount": 43000,
+    "approved_amount": 31200,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-21T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM108",
+    "policy_id": "POL072",
+    "hospital_id": "HOSP017",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-09-12T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-14T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-14T00:00:00Z"
+    },
+    "claim_amount": 32000,
+    "approved_amount": 25800,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM109",
+    "policy_id": "POL111",
+    "hospital_id": "HOSP013",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-19T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-24T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-27T00:00:00Z"
+    },
+    "claim_amount": 109000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM110",
+    "policy_id": "POL093",
+    "hospital_id": "HOSP029",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-10-30T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-11-03T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-11-07T00:00:00Z"
+    },
+    "claim_amount": 143000,
+    "approved_amount": 107400,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-11-13T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM111",
+    "policy_id": "POL035",
+    "hospital_id": "HOSP010",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-06-18T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-26T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-27T00:00:00Z"
+    },
+    "claim_amount": 26000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM112",
+    "policy_id": "POL036",
+    "hospital_id": "HOSP014",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-07T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-15T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-15T00:00:00Z"
+    },
+    "claim_amount": 102000,
+    "approved_amount": 79100,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-23T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM113",
+    "policy_id": "POL059",
+    "hospital_id": "HOSP004",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-04-05T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-10T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-10T00:00:00Z"
+    },
+    "claim_amount": 111000,
+    "approved_amount": 88800,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-04-22T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM114",
+    "policy_id": "POL057",
+    "hospital_id": "HOSP011",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-08-18T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-21T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-23T00:00:00Z"
+    },
+    "claim_amount": 92000,
+    "approved_amount": 81000,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-09-09T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM115",
+    "policy_id": "POL041",
+    "hospital_id": "HOSP006",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-28T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-03T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-05T00:00:00Z"
+    },
+    "claim_amount": 135000,
+    "approved_amount": 133700,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-19T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM116",
+    "policy_id": "POL036",
+    "hospital_id": "HOSP027",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-09-24T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-30T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-30T00:00:00Z"
+    },
+    "claim_amount": 61000,
+    "approved_amount": 53500,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-10-19T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM117",
+    "policy_id": "POL004",
+    "hospital_id": "HOSP024",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-04-29T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-03T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-06T00:00:00Z"
+    },
+    "claim_amount": 84000,
+    "approved_amount": 79700,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-05-23T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM118",
+    "policy_id": "POL018",
+    "hospital_id": "HOSP021",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-19T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-23T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-25T00:00:00Z"
+    },
+    "claim_amount": 49000,
+    "approved_amount": 44800,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-03-29T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM119",
+    "policy_id": "POL058",
+    "hospital_id": "HOSP020",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-23T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-30T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-03T00:00:00Z"
+    },
+    "claim_amount": 139000,
+    "approved_amount": 135800,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM120",
+    "policy_id": "POL070",
+    "hospital_id": "HOSP002",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-08-10T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-12T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-12T00:00:00Z"
+    },
+    "claim_amount": 73000,
+    "approved_amount": 65500,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-15T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM121",
+    "policy_id": "POL073",
+    "hospital_id": "HOSP021",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-08T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-14T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-17T00:00:00Z"
+    },
+    "claim_amount": 37000,
+    "approved_amount": 26000,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-26T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM122",
+    "policy_id": "POL066",
+    "hospital_id": "HOSP024",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-09-28T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-02T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-05T00:00:00Z"
+    },
+    "claim_amount": 105000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Policy exclusion",
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM123",
+    "policy_id": "POL076",
+    "hospital_id": "HOSP023",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-30T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-02T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-04T00:00:00Z"
+    },
+    "claim_amount": 16000,
+    "approved_amount": 13500,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-19T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM124",
+    "policy_id": "POL118",
+    "hospital_id": "HOSP003",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-05-09T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-12T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-14T00:00:00Z"
+    },
+    "claim_amount": 89000,
+    "approved_amount": 71500,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-06-01T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM125",
+    "policy_id": "POL062",
+    "hospital_id": "HOSP012",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-09T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-11T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-14T00:00:00Z"
+    },
+    "claim_amount": 125000,
+    "approved_amount": 99500,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-17T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM126",
+    "policy_id": "POL104",
+    "hospital_id": "HOSP023",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-12T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-13T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-15T00:00:00Z"
+    },
+    "claim_amount": 37000,
+    "approved_amount": 33400,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-03-24T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM127",
+    "policy_id": "POL067",
+    "hospital_id": "HOSP006",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-23T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-26T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-28T00:00:00Z"
+    },
+    "claim_amount": 119000,
+    "approved_amount": 117500,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM128",
+    "policy_id": "POL081",
+    "hospital_id": "HOSP006",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-05-29T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-05T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-08T00:00:00Z"
+    },
+    "claim_amount": 17000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM129",
+    "policy_id": "POL058",
+    "hospital_id": "HOSP019",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-07-10T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-17T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-17T00:00:00Z"
+    },
+    "claim_amount": 64000,
+    "approved_amount": 48800,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-06T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM130",
+    "policy_id": "POL014",
+    "hospital_id": "HOSP026",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-10-02T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-05T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-07T00:00:00Z"
+    },
+    "claim_amount": 93000,
+    "approved_amount": 70600,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-10-24T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM131",
+    "policy_id": "POL068",
+    "hospital_id": "HOSP021",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-06-25T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-02T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-06T00:00:00Z"
+    },
+    "claim_amount": 110000,
+    "approved_amount": 96400,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM132",
+    "policy_id": "POL046",
+    "hospital_id": "HOSP028",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-10-05T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-08T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-13T00:00:00Z"
+    },
+    "claim_amount": 86000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Policy exclusion",
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM133",
+    "policy_id": "POL011",
+    "hospital_id": "HOSP022",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-10T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-16T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-16T00:00:00Z"
+    },
+    "claim_amount": 71000,
+    "approved_amount": 56200,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-03-29T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM134",
+    "policy_id": "POL089",
+    "hospital_id": "HOSP005",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-07-26T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-02T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-05T00:00:00Z"
+    },
+    "claim_amount": 45000,
+    "approved_amount": 39300,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM135",
+    "policy_id": "POL063",
+    "hospital_id": "HOSP021",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-25T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-28T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-01T00:00:00Z"
+    },
+    "claim_amount": 52000,
+    "approved_amount": 44000,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM136",
+    "policy_id": "POL024",
+    "hospital_id": "HOSP011",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-08-04T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-12T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-16T00:00:00Z"
+    },
+    "claim_amount": 23000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Incomplete documentation",
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM137",
+    "policy_id": "POL018",
+    "hospital_id": "HOSP007",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-28T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-04T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-08T00:00:00Z"
+    },
+    "claim_amount": 139000,
+    "approved_amount": 124500,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-23T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM138",
+    "policy_id": "POL091",
+    "hospital_id": "HOSP027",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-09-01T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-09T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-10T00:00:00Z"
+    },
+    "claim_amount": 31000,
+    "approved_amount": 27000,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM139",
+    "policy_id": "POL005",
+    "hospital_id": "HOSP009",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-04-26T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-01T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-02T00:00:00Z"
+    },
+    "claim_amount": 127000,
+    "approved_amount": 110500,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-05-22T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM140",
+    "policy_id": "POL015",
+    "hospital_id": "HOSP009",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-10-06T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-12T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-16T00:00:00Z"
+    },
+    "claim_amount": 20000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM141",
+    "policy_id": "POL070",
+    "hospital_id": "HOSP007",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-09-12T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-14T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-19T00:00:00Z"
+    },
+    "claim_amount": 73000,
+    "approved_amount": 57600,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-09-29T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM142",
+    "policy_id": "POL045",
+    "hospital_id": "HOSP028",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-10-20T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-22T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-25T00:00:00Z"
+    },
+    "claim_amount": 40000,
+    "approved_amount": 37300,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-11-02T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM143",
+    "policy_id": "POL104",
+    "hospital_id": "HOSP024",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-11-10T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-11-16T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-11-21T00:00:00Z"
+    },
+    "claim_amount": 119000,
+    "approved_amount": 89200,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-11-29T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM144",
+    "policy_id": "POL104",
+    "hospital_id": "HOSP002",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-10-31T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-11-06T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-11-10T00:00:00Z"
+    },
+    "claim_amount": 81000,
+    "approved_amount": 71200,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-11-21T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM145",
+    "policy_id": "POL038",
+    "hospital_id": "HOSP019",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-05-24T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-26T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-27T00:00:00Z"
+    },
+    "claim_amount": 115000,
+    "approved_amount": 112200,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-06-02T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM146",
+    "policy_id": "POL032",
+    "hospital_id": "HOSP005",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-05T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-09T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-14T00:00:00Z"
+    },
+    "claim_amount": 110000,
+    "approved_amount": 93200,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-29T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM147",
+    "policy_id": "POL049",
+    "hospital_id": "HOSP015",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-16T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-18T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-21T00:00:00Z"
+    },
+    "claim_amount": 141000,
+    "approved_amount": 130400,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-04-06T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM148",
+    "policy_id": "POL063",
+    "hospital_id": "HOSP011",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-09-05T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-06T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-11T00:00:00Z"
+    },
+    "claim_amount": 33000,
+    "approved_amount": 30300,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM149",
+    "policy_id": "POL109",
+    "hospital_id": "HOSP003",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-11-09T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-11-16T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-11-17T00:00:00Z"
+    },
+    "claim_amount": 119000,
+    "approved_amount": 112700,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-11-27T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM150",
+    "policy_id": "POL042",
+    "hospital_id": "HOSP027",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-14T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-20T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-24T00:00:00Z"
+    },
+    "claim_amount": 43000,
+    "approved_amount": 37400,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-07-27T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM151",
+    "policy_id": "POL006",
+    "hospital_id": "HOSP004",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-11-17T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-11-25T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-11-25T00:00:00Z"
+    },
+    "claim_amount": 41000,
+    "approved_amount": 40100,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-12-11T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM152",
+    "policy_id": "POL001",
+    "hospital_id": "HOSP014",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-02-21T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-02-24T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-01T00:00:00Z"
+    },
+    "claim_amount": 87000,
+    "approved_amount": 65000,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-03-14T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM153",
+    "policy_id": "POL033",
+    "hospital_id": "HOSP003",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-09-07T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-10T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-10T00:00:00Z"
+    },
+    "claim_amount": 111000,
+    "approved_amount": 98500,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-09-19T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM154",
+    "policy_id": "POL055",
+    "hospital_id": "HOSP021",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-17T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-19T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-19T00:00:00Z"
+    },
+    "claim_amount": 64000,
+    "approved_amount": 54000,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-04-08T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM155",
+    "policy_id": "POL029",
+    "hospital_id": "HOSP017",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-09-19T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-20T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-20T00:00:00Z"
+    },
+    "claim_amount": 97000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Policy exclusion",
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM156",
+    "policy_id": "POL017",
+    "hospital_id": "HOSP016",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-02-06T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-02-10T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-02-13T00:00:00Z"
+    },
+    "claim_amount": 32000,
+    "approved_amount": 29400,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-02-25T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM157",
+    "policy_id": "POL048",
+    "hospital_id": "HOSP029",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-08-11T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-14T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-17T00:00:00Z"
+    },
+    "claim_amount": 44000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Non-covered treatment",
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM158",
+    "policy_id": "POL068",
+    "hospital_id": "HOSP019",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-04-08T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-11T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-14T00:00:00Z"
+    },
+    "claim_amount": 99000,
+    "approved_amount": 90800,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-04-29T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM159",
+    "policy_id": "POL079",
+    "hospital_id": "HOSP022",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-09-01T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-05T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-05T00:00:00Z"
+    },
+    "claim_amount": 35000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Non-covered treatment",
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM160",
+    "policy_id": "POL076",
+    "hospital_id": "HOSP024",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-06-30T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-06T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-09T00:00:00Z"
+    },
+    "claim_amount": 90000,
+    "approved_amount": 84400,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-07-13T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM161",
+    "policy_id": "POL032",
+    "hospital_id": "HOSP018",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-07-17T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-18T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-23T00:00:00Z"
+    },
+    "claim_amount": 87000,
+    "approved_amount": 66300,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-06T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM162",
+    "policy_id": "POL038",
+    "hospital_id": "HOSP021",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-30T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-03T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-06T00:00:00Z"
+    },
+    "claim_amount": 108000,
+    "approved_amount": 79300,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-04-10T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM163",
+    "policy_id": "POL068",
+    "hospital_id": "HOSP029",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-04-09T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-15T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-17T00:00:00Z"
+    },
+    "claim_amount": 43000,
+    "approved_amount": 35100,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-04-30T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM164",
+    "policy_id": "POL070",
+    "hospital_id": "HOSP022",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-05-06T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-14T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-14T00:00:00Z"
+    },
+    "claim_amount": 14000,
+    "approved_amount": 12300,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-05-24T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM165",
+    "policy_id": "POL028",
+    "hospital_id": "HOSP002",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-18T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-25T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-29T00:00:00Z"
+    },
+    "claim_amount": 83000,
+    "approved_amount": 73800,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM166",
+    "policy_id": "POL055",
+    "hospital_id": "HOSP023",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-23T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-25T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-30T00:00:00Z"
+    },
+    "claim_amount": 147000,
+    "approved_amount": 126600,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-09-09T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM167",
+    "policy_id": "POL011",
+    "hospital_id": "HOSP010",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-02-10T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-02-14T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-02-15T00:00:00Z"
+    },
+    "claim_amount": 147000,
+    "approved_amount": 117300,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-02-26T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM168",
+    "policy_id": "POL090",
+    "hospital_id": "HOSP014",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-05-19T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-20T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-21T00:00:00Z"
+    },
+    "claim_amount": 32000,
+    "approved_amount": 31300,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM169",
+    "policy_id": "POL079",
+    "hospital_id": "HOSP020",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-02-15T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-02-20T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-02-25T00:00:00Z"
+    },
+    "claim_amount": 54000,
+    "approved_amount": 39700,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-02-27T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM170",
+    "policy_id": "POL021",
+    "hospital_id": "HOSP016",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-03-30T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-04T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-05T00:00:00Z"
+    },
+    "claim_amount": 105000,
+    "approved_amount": 77500,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-04-07T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM171",
+    "policy_id": "POL043",
+    "hospital_id": "HOSP026",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-10-11T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-16T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-20T00:00:00Z"
+    },
+    "claim_amount": 26000,
+    "approved_amount": 20300,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-11-06T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM172",
+    "policy_id": "POL059",
+    "hospital_id": "HOSP017",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-07-29T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-30T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-02T00:00:00Z"
+    },
+    "claim_amount": 52000,
+    "approved_amount": 42100,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-22T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM173",
+    "policy_id": "POL087",
+    "hospital_id": "HOSP024",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-05-12T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-16T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-21T00:00:00Z"
+    },
+    "claim_amount": 140000,
+    "approved_amount": 98100,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM174",
+    "policy_id": "POL006",
+    "hospital_id": "HOSP016",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-06T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-13T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-14T00:00:00Z"
+    },
+    "claim_amount": 55000,
+    "approved_amount": 53900,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-07-23T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM175",
+    "policy_id": "POL042",
+    "hospital_id": "HOSP008",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-09-20T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-26T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-28T00:00:00Z"
+    },
+    "claim_amount": 29000,
+    "approved_amount": 25300,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM176",
+    "policy_id": "POL023",
+    "hospital_id": "HOSP008",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-09-22T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-23T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-26T00:00:00Z"
+    },
+    "claim_amount": 27000,
+    "approved_amount": 26000,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-10-08T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM177",
+    "policy_id": "POL012",
+    "hospital_id": "HOSP018",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-22T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-23T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-25T00:00:00Z"
+    },
+    "claim_amount": 61000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Policy exclusion",
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM178",
+    "policy_id": "POL080",
+    "hospital_id": "HOSP008",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-07-27T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-02T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-06T00:00:00Z"
+    },
+    "claim_amount": 136000,
+    "approved_amount": 135900,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-12T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM179",
+    "policy_id": "POL001",
+    "hospital_id": "HOSP030",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-04-15T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-16T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-17T00:00:00Z"
+    },
+    "claim_amount": 148000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Incomplete documentation",
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM180",
+    "policy_id": "POL001",
+    "hospital_id": "HOSP025",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-06-18T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-25T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-30T00:00:00Z"
+    },
+    "claim_amount": 88000,
+    "approved_amount": 64300,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-07-15T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM181",
+    "policy_id": "POL063",
+    "hospital_id": "HOSP002",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-05-16T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-21T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-21T00:00:00Z"
+    },
+    "claim_amount": 21000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Policy exclusion",
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM182",
+    "policy_id": "POL115",
+    "hospital_id": "HOSP012",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-09-10T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-12T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-16T00:00:00Z"
+    },
+    "claim_amount": 34000,
+    "approved_amount": 29000,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-09-30T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM183",
+    "policy_id": "POL010",
+    "hospital_id": "HOSP019",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-10-18T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-19T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-22T00:00:00Z"
+    },
+    "claim_amount": 43000,
+    "approved_amount": 33200,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-11-05T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM184",
+    "policy_id": "POL090",
+    "hospital_id": "HOSP027",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-07-03T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-09T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-12T00:00:00Z"
+    },
+    "claim_amount": 79000,
+    "approved_amount": 60800,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-01T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM185",
+    "policy_id": "POL014",
+    "hospital_id": "HOSP005",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-02-24T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-02-27T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-02T00:00:00Z"
+    },
+    "claim_amount": 129000,
+    "approved_amount": 102500,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-03-10T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM186",
+    "policy_id": "POL058",
+    "hospital_id": "HOSP010",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-19T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-24T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-24T00:00:00Z"
+    },
+    "claim_amount": 33000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM187",
+    "policy_id": "POL106",
+    "hospital_id": "HOSP023",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-11-16T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-11-17T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-11-18T00:00:00Z"
+    },
+    "claim_amount": 93000,
+    "approved_amount": 69200,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-11-27T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM188",
+    "policy_id": "POL046",
+    "hospital_id": "HOSP013",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-11-02T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-11-03T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-11-08T00:00:00Z"
+    },
+    "claim_amount": 86000,
+    "approved_amount": 66900,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-11-10T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM189",
+    "policy_id": "POL052",
+    "hospital_id": "HOSP028",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-10-04T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-08T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-08T00:00:00Z"
+    },
+    "claim_amount": 128000,
+    "approved_amount": 93500,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-10-13T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM190",
+    "policy_id": "POL002",
+    "hospital_id": "HOSP002",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-08-01T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-05T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-06T00:00:00Z"
+    },
+    "claim_amount": 60000,
+    "approved_amount": 56800,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM191",
+    "policy_id": "POL075",
+    "hospital_id": "HOSP019",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-12T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-14T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-14T00:00:00Z"
+    },
+    "claim_amount": 26000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Non-covered treatment",
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM192",
+    "policy_id": "POL012",
+    "hospital_id": "HOSP029",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-06-19T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-21T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-21T00:00:00Z"
+    },
+    "claim_amount": 128000,
+    "approved_amount": 91500,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-07-05T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM193",
+    "policy_id": "POL064",
+    "hospital_id": "HOSP001",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-06-26T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-03T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-04T00:00:00Z"
+    },
+    "claim_amount": 100000,
+    "approved_amount": 76400,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-07-14T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM194",
+    "policy_id": "POL058",
+    "hospital_id": "HOSP029",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-04-30T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-01T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-05T00:00:00Z"
+    },
+    "claim_amount": 72000,
+    "approved_amount": 64400,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-05-24T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM195",
+    "policy_id": "POL062",
+    "hospital_id": "HOSP002",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-05-02T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-07T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-10T00:00:00Z"
+    },
+    "claim_amount": 45000,
+    "approved_amount": 37200,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-05-29T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM196",
+    "policy_id": "POL102",
+    "hospital_id": "HOSP001",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-29T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-04T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-07T00:00:00Z"
+    },
+    "claim_amount": 149000,
+    "approved_amount": 139200,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM197",
+    "policy_id": "POL050",
+    "hospital_id": "HOSP009",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-05-24T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-25T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-27T00:00:00Z"
+    },
+    "claim_amount": 66000,
+    "approved_amount": 46800,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-06-13T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM198",
+    "policy_id": "POL068",
+    "hospital_id": "HOSP012",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-10-19T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-23T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-24T00:00:00Z"
+    },
+    "claim_amount": 35000,
+    "approved_amount": 27100,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-11-03T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM199",
+    "policy_id": "POL069",
+    "hospital_id": "HOSP027",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-03-16T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-20T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-24T00:00:00Z"
+    },
+    "claim_amount": 109000,
+    "approved_amount": 87900,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM200",
+    "policy_id": "POL031",
+    "hospital_id": "HOSP019",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-07-12T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-18T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-22T00:00:00Z"
+    },
+    "claim_amount": 17000,
+    "approved_amount": 15500,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-11T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM201",
+    "policy_id": "POL025",
+    "hospital_id": "HOSP027",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-07-27T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-04T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-08T00:00:00Z"
+    },
+    "claim_amount": 89000,
+    "approved_amount": 67000,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM202",
+    "policy_id": "POL008",
+    "hospital_id": "HOSP008",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-06-04T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-08T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-08T00:00:00Z"
+    },
+    "claim_amount": 144000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM203",
+    "policy_id": "POL043",
+    "hospital_id": "HOSP030",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-06-17T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-20T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-22T00:00:00Z"
+    },
+    "claim_amount": 55000,
+    "approved_amount": 53700,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM204",
+    "policy_id": "POL003",
+    "hospital_id": "HOSP005",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-14T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-16T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-20T00:00:00Z"
+    },
+    "claim_amount": 103000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM205",
+    "policy_id": "POL091",
+    "hospital_id": "HOSP022",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-07T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-09T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-11T00:00:00Z"
+    },
+    "claim_amount": 87000,
+    "approved_amount": 69300,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-26T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM206",
+    "policy_id": "POL102",
+    "hospital_id": "HOSP021",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-09-21T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-27T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-28T00:00:00Z"
+    },
+    "claim_amount": 101000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM207",
+    "policy_id": "POL086",
+    "hospital_id": "HOSP019",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-04-02T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-09T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-11T00:00:00Z"
+    },
+    "claim_amount": 85000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Policy exclusion",
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM208",
+    "policy_id": "POL001",
+    "hospital_id": "HOSP023",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-05-27T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-03T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-07T00:00:00Z"
+    },
+    "claim_amount": 18000,
+    "approved_amount": 13600,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM209",
+    "policy_id": "POL118",
+    "hospital_id": "HOSP026",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-09-13T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-17T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-22T00:00:00Z"
+    },
+    "claim_amount": 36000,
+    "approved_amount": 15500,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-09-26T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM210",
+    "policy_id": "POL031",
+    "hospital_id": "HOSP012",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-13T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-16T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-21T00:00:00Z"
+    },
+    "claim_amount": 32000,
+    "approved_amount": 30300,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-02T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM211",
+    "policy_id": "POL058",
+    "hospital_id": "HOSP001",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-05-29T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-02T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-03T00:00:00Z"
+    },
+    "claim_amount": 27000,
+    "approved_amount": 21700,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-06-06T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM212",
+    "policy_id": "POL050",
+    "hospital_id": "HOSP015",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-10-12T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-19T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-20T00:00:00Z"
+    },
+    "claim_amount": 115000,
+    "approved_amount": 97500,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM213",
+    "policy_id": "POL070",
+    "hospital_id": "HOSP013",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-30T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-07T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-11T00:00:00Z"
+    },
+    "claim_amount": 67000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Incomplete documentation",
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM214",
+    "policy_id": "POL010",
+    "hospital_id": "HOSP026",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-01-18T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-01-23T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-01-23T00:00:00Z"
+    },
+    "claim_amount": 91000,
+    "approved_amount": 70800,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-02-04T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM215",
+    "policy_id": "POL022",
+    "hospital_id": "HOSP029",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-04-07T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-10T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-15T00:00:00Z"
+    },
+    "claim_amount": 29000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM216",
+    "policy_id": "POL044",
+    "hospital_id": "HOSP020",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-11-23T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-12-01T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-12-06T00:00:00Z"
+    },
+    "claim_amount": 17000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM217",
+    "policy_id": "POL078",
+    "hospital_id": "HOSP029",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-09-18T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-21T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-21T00:00:00Z"
+    },
+    "claim_amount": 35000,
+    "approved_amount": 28000,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-10-10T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM218",
+    "policy_id": "POL093",
+    "hospital_id": "HOSP030",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-10-20T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-25T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-30T00:00:00Z"
+    },
+    "claim_amount": 82000,
+    "approved_amount": 64700,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM219",
+    "policy_id": "POL051",
+    "hospital_id": "HOSP019",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-10-12T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-20T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-21T00:00:00Z"
+    },
+    "claim_amount": 23000,
+    "approved_amount": 18600,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM220",
+    "policy_id": "POL038",
+    "hospital_id": "HOSP027",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-09-02T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-10T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-11T00:00:00Z"
+    },
+    "claim_amount": 34000,
+    "approved_amount": 24100,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-09-15T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM221",
+    "policy_id": "POL061",
+    "hospital_id": "HOSP028",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-03T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-08T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-11T00:00:00Z"
+    },
+    "claim_amount": 130000,
+    "approved_amount": 110100,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-03-21T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM222",
+    "policy_id": "POL012",
+    "hospital_id": "HOSP021",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-10-06T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-13T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-14T00:00:00Z"
+    },
+    "claim_amount": 104000,
+    "approved_amount": 100400,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-10-21T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM223",
+    "policy_id": "POL058",
+    "hospital_id": "HOSP002",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-05-29T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-06T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-09T00:00:00Z"
+    },
+    "claim_amount": 77000,
+    "approved_amount": 59100,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-06-15T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM224",
+    "policy_id": "POL097",
+    "hospital_id": "HOSP023",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-02-26T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-02-28T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-05T00:00:00Z"
+    },
+    "claim_amount": 98000,
+    "approved_amount": 92400,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-03-25T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM225",
+    "policy_id": "POL030",
+    "hospital_id": "HOSP018",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-04-04T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-11T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-15T00:00:00Z"
+    },
+    "claim_amount": 117000,
+    "approved_amount": 115800,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-05-05T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM226",
+    "policy_id": "POL113",
+    "hospital_id": "HOSP008",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-07-29T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-03T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-03T00:00:00Z"
+    },
+    "claim_amount": 111000,
+    "approved_amount": 107800,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-21T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM227",
+    "policy_id": "POL074",
+    "hospital_id": "HOSP029",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-10-25T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-28T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-28T00:00:00Z"
+    },
+    "claim_amount": 124000,
+    "approved_amount": 93200,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM228",
+    "policy_id": "POL104",
+    "hospital_id": "HOSP007",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-03-18T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-19T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-22T00:00:00Z"
+    },
+    "claim_amount": 30000,
+    "approved_amount": 29900,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-03-28T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM229",
+    "policy_id": "POL107",
+    "hospital_id": "HOSP020",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-05-29T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-04T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-09T00:00:00Z"
+    },
+    "claim_amount": 27000,
+    "approved_amount": 19600,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-06-28T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM230",
+    "policy_id": "POL042",
+    "hospital_id": "HOSP028",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-10T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-18T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-18T00:00:00Z"
+    },
+    "claim_amount": 143000,
+    "approved_amount": 133600,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-02T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM231",
+    "policy_id": "POL020",
+    "hospital_id": "HOSP005",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-05-26T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-28T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-28T00:00:00Z"
+    },
+    "claim_amount": 35000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM232",
+    "policy_id": "POL113",
+    "hospital_id": "HOSP014",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-06-05T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-12T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-17T00:00:00Z"
+    },
+    "claim_amount": 134000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM233",
+    "policy_id": "POL005",
+    "hospital_id": "HOSP006",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-05-22T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-29T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-30T00:00:00Z"
+    },
+    "claim_amount": 112000,
+    "approved_amount": 79700,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-06-02T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM234",
+    "policy_id": "POL096",
+    "hospital_id": "HOSP016",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-23T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-29T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-29T00:00:00Z"
+    },
+    "claim_amount": 96000,
+    "approved_amount": 90700,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-08T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM235",
+    "policy_id": "POL108",
+    "hospital_id": "HOSP016",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-04-06T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-10T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-11T00:00:00Z"
+    },
+    "claim_amount": 86000,
+    "approved_amount": 85300,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-04-21T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM236",
+    "policy_id": "POL094",
+    "hospital_id": "HOSP014",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-04-16T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-20T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-23T00:00:00Z"
+    },
+    "claim_amount": 64000,
+    "approved_amount": 62300,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-05-11T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM237",
+    "policy_id": "POL112",
+    "hospital_id": "HOSP012",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-02-26T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-01T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-01T00:00:00Z"
+    },
+    "claim_amount": 89000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM238",
+    "policy_id": "POL065",
+    "hospital_id": "HOSP013",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-05-02T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-03T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-04T00:00:00Z"
+    },
+    "claim_amount": 59000,
+    "approved_amount": 56800,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-05-07T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM239",
+    "policy_id": "POL032",
+    "hospital_id": "HOSP002",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-10-13T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-14T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-16T00:00:00Z"
+    },
+    "claim_amount": 60000,
+    "approved_amount": 38800,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-10-21T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM240",
+    "policy_id": "POL089",
+    "hospital_id": "HOSP001",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-05-18T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-24T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-27T00:00:00Z"
+    },
+    "claim_amount": 124000,
+    "approved_amount": 93400,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-06-09T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM241",
+    "policy_id": "POL021",
+    "hospital_id": "HOSP027",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-08-17T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-22T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-27T00:00:00Z"
+    },
+    "claim_amount": 33000,
+    "approved_amount": 25900,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM242",
+    "policy_id": "POL021",
+    "hospital_id": "HOSP028",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-05-27T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-31T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-01T00:00:00Z"
+    },
+    "claim_amount": 67000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Non-covered treatment",
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM243",
+    "policy_id": "POL036",
+    "hospital_id": "HOSP021",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-10-02T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-03T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-08T00:00:00Z"
+    },
+    "claim_amount": 12000,
+    "approved_amount": 10100,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM244",
+    "policy_id": "POL084",
+    "hospital_id": "HOSP006",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-02-19T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-02-23T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-02-25T00:00:00Z"
+    },
+    "claim_amount": 88000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM245",
+    "policy_id": "POL056",
+    "hospital_id": "HOSP029",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-13T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-19T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-22T00:00:00Z"
+    },
+    "claim_amount": 74000,
+    "approved_amount": 56600,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM246",
+    "policy_id": "POL076",
+    "hospital_id": "HOSP004",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-03-25T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-31T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-04T00:00:00Z"
+    },
+    "claim_amount": 82000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM247",
+    "policy_id": "POL063",
+    "hospital_id": "HOSP003",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-05T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-10T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-15T00:00:00Z"
+    },
+    "claim_amount": 93000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Incomplete documentation",
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM248",
+    "policy_id": "POL085",
+    "hospital_id": "HOSP023",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-30T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-03T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-04T00:00:00Z"
+    },
+    "claim_amount": 142000,
+    "approved_amount": 132000,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-18T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM249",
+    "policy_id": "POL086",
+    "hospital_id": "HOSP011",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-15T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-16T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-21T00:00:00Z"
+    },
+    "claim_amount": 137000,
+    "approved_amount": 136900,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM250",
+    "policy_id": "POL053",
+    "hospital_id": "HOSP013",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-12T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-16T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-18T00:00:00Z"
+    },
+    "claim_amount": 66000,
+    "approved_amount": 59800,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-04-04T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM251",
+    "policy_id": "POL119",
+    "hospital_id": "HOSP022",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-09T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-14T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-15T00:00:00Z"
+    },
+    "claim_amount": 56000,
+    "approved_amount": 44100,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM252",
+    "policy_id": "POL017",
+    "hospital_id": "HOSP024",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-05-13T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-16T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-21T00:00:00Z"
+    },
+    "claim_amount": 95000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Non-covered treatment",
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM253",
+    "policy_id": "POL047",
+    "hospital_id": "HOSP008",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-10-04T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-09T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-12T00:00:00Z"
+    },
+    "claim_amount": 94000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Policy exclusion",
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM254",
+    "policy_id": "POL039",
+    "hospital_id": "HOSP015",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-04-15T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-23T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-23T00:00:00Z"
+    },
+    "claim_amount": 28000,
+    "approved_amount": 23600,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-05-07T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM255",
+    "policy_id": "POL069",
+    "hospital_id": "HOSP010",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-09-15T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-16T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-17T00:00:00Z"
+    },
+    "claim_amount": 45000,
+    "approved_amount": 44900,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-10-07T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM256",
+    "policy_id": "POL116",
+    "hospital_id": "HOSP030",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-26T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-29T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-31T00:00:00Z"
+    },
+    "claim_amount": 56000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Incomplete documentation",
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM257",
+    "policy_id": "POL082",
+    "hospital_id": "HOSP006",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-06-14T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-15T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-15T00:00:00Z"
+    },
+    "claim_amount": 125000,
+    "approved_amount": 97800,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-07-02T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM258",
+    "policy_id": "POL102",
+    "hospital_id": "HOSP025",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-01T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-04T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-08T00:00:00Z"
+    },
+    "claim_amount": 121000,
+    "approved_amount": 107700,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM259",
+    "policy_id": "POL063",
+    "hospital_id": "HOSP013",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-04-11T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-12T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-16T00:00:00Z"
+    },
+    "claim_amount": 61000,
+    "approved_amount": 56100,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-04-28T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM260",
+    "policy_id": "POL098",
+    "hospital_id": "HOSP027",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-06-09T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-10T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-15T00:00:00Z"
+    },
+    "claim_amount": 11000,
+    "approved_amount": 9800,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-06-28T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM261",
+    "policy_id": "POL041",
+    "hospital_id": "HOSP005",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-02-27T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-06T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-10T00:00:00Z"
+    },
+    "claim_amount": 88000,
+    "approved_amount": 66000,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-03-21T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM262",
+    "policy_id": "POL060",
+    "hospital_id": "HOSP024",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-09-03T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-10T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-15T00:00:00Z"
+    },
+    "claim_amount": 44000,
+    "approved_amount": 35300,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-09-23T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM263",
+    "policy_id": "POL022",
+    "hospital_id": "HOSP030",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-08-24T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-31T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-31T00:00:00Z"
+    },
+    "claim_amount": 68000,
+    "approved_amount": 52200,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-09-02T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM264",
+    "policy_id": "POL077",
+    "hospital_id": "HOSP017",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-05-05T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-07T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-09T00:00:00Z"
+    },
+    "claim_amount": 19000,
+    "approved_amount": 15400,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-05-28T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM265",
+    "policy_id": "POL081",
+    "hospital_id": "HOSP002",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-19T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-21T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-26T00:00:00Z"
+    },
+    "claim_amount": 15000,
+    "approved_amount": 10700,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-04-11T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM266",
+    "policy_id": "POL050",
+    "hospital_id": "HOSP004",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-08-26T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-31T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-03T00:00:00Z"
+    },
+    "claim_amount": 49000,
+    "approved_amount": 37300,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-09-14T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM267",
+    "policy_id": "POL055",
+    "hospital_id": "HOSP022",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-22T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-27T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-31T00:00:00Z"
+    },
+    "claim_amount": 45000,
+    "approved_amount": 37200,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM268",
+    "policy_id": "POL067",
+    "hospital_id": "HOSP024",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-09-09T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-11T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-13T00:00:00Z"
+    },
+    "claim_amount": 39000,
+    "approved_amount": 36500,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-09-21T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM269",
+    "policy_id": "POL101",
+    "hospital_id": "HOSP009",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-11-01T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-11-05T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-11-07T00:00:00Z"
+    },
+    "claim_amount": 114000,
+    "approved_amount": 89900,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-11-15T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM270",
+    "policy_id": "POL090",
+    "hospital_id": "HOSP030",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-09-20T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-26T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-27T00:00:00Z"
+    },
+    "claim_amount": 10000,
+    "approved_amount": 7000,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-10-17T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM271",
+    "policy_id": "POL087",
+    "hospital_id": "HOSP016",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-05-29T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-31T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-04T00:00:00Z"
+    },
+    "claim_amount": 29000,
+    "approved_amount": 26600,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-06-13T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM272",
+    "policy_id": "POL060",
+    "hospital_id": "HOSP010",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-28T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-05T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-05T00:00:00Z"
+    },
+    "claim_amount": 35000,
+    "approved_amount": 33000,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-18T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM273",
+    "policy_id": "POL104",
+    "hospital_id": "HOSP022",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-06-22T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-29T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-04T00:00:00Z"
+    },
+    "claim_amount": 39000,
+    "approved_amount": 28400,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-07-06T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM274",
+    "policy_id": "POL111",
+    "hospital_id": "HOSP005",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-06-08T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-14T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-16T00:00:00Z"
+    },
+    "claim_amount": 122000,
+    "approved_amount": 120400,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM275",
+    "policy_id": "POL049",
+    "hospital_id": "HOSP027",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-31T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-03T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-03T00:00:00Z"
+    },
+    "claim_amount": 112000,
+    "approved_amount": 91800,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM276",
+    "policy_id": "POL108",
+    "hospital_id": "HOSP013",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-10-17T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-24T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-29T00:00:00Z"
+    },
+    "claim_amount": 52000,
+    "approved_amount": 38200,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-11-01T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM277",
+    "policy_id": "POL110",
+    "hospital_id": "HOSP006",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-14T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-21T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-25T00:00:00Z"
+    },
+    "claim_amount": 133000,
+    "approved_amount": 125100,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM278",
+    "policy_id": "POL024",
+    "hospital_id": "HOSP020",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-04-08T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-14T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-18T00:00:00Z"
+    },
+    "claim_amount": 17000,
+    "approved_amount": 16300,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM279",
+    "policy_id": "POL063",
+    "hospital_id": "HOSP030",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-12T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-14T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-17T00:00:00Z"
+    },
+    "claim_amount": 122000,
+    "approved_amount": 87100,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-19T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM280",
+    "policy_id": "POL092",
+    "hospital_id": "HOSP028",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-09-06T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-10T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-15T00:00:00Z"
+    },
+    "claim_amount": 96000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM281",
+    "policy_id": "POL068",
+    "hospital_id": "HOSP023",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-10-02T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-04T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-07T00:00:00Z"
+    },
+    "claim_amount": 73000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM282",
+    "policy_id": "POL046",
+    "hospital_id": "HOSP022",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-29T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-01T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-05T00:00:00Z"
+    },
+    "claim_amount": 23000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Policy exclusion",
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM283",
+    "policy_id": "POL021",
+    "hospital_id": "HOSP017",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-06T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-14T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-17T00:00:00Z"
+    },
+    "claim_amount": 52000,
+    "approved_amount": 37600,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM284",
+    "policy_id": "POL031",
+    "hospital_id": "HOSP011",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-06-22T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-23T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-27T00:00:00Z"
+    },
+    "claim_amount": 67000,
+    "approved_amount": 58000,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-07-06T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM285",
+    "policy_id": "POL011",
+    "hospital_id": "HOSP015",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-16T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-24T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-24T00:00:00Z"
+    },
+    "claim_amount": 137000,
+    "approved_amount": 114300,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-26T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM286",
+    "policy_id": "POL014",
+    "hospital_id": "HOSP013",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-31T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-01T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-05T00:00:00Z"
+    },
+    "claim_amount": 150000,
+    "approved_amount": 105000,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-08-16T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM287",
+    "policy_id": "POL115",
+    "hospital_id": "HOSP017",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-11-02T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-11-06T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-11-11T00:00:00Z"
+    },
+    "claim_amount": 126000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM288",
+    "policy_id": "POL107",
+    "hospital_id": "HOSP002",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-05-11T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-19T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-21T00:00:00Z"
+    },
+    "claim_amount": 131000,
+    "approved_amount": 119900,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-05-26T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 8
+    }
+  },
+  {
+    "claim_id": "CLM289",
+    "policy_id": "POL013",
+    "hospital_id": "HOSP025",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-06-18T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-06-22T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-06-22T00:00:00Z"
+    },
+    "claim_amount": 97000,
+    "approved_amount": 78200,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-07-11T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM290",
+    "policy_id": "POL068",
+    "hospital_id": "HOSP012",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-10-02T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-10-04T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-10-04T00:00:00Z"
+    },
+    "claim_amount": 52000,
+    "approved_amount": 44100,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-10-19T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 2
+    }
+  },
+  {
+    "claim_id": "CLM291",
+    "policy_id": "POL014",
+    "hospital_id": "HOSP009",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-04-11T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-15T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-15T00:00:00Z"
+    },
+    "claim_amount": 110000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Non-covered treatment",
+    "treatment_details": {
+      "diagnosis": "Dengue",
+      "treatment_type": "Medical",
+      "hospitalization_days": 4
+    }
+  },
+  {
+    "claim_id": "CLM292",
+    "policy_id": "POL093",
+    "hospital_id": "HOSP011",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-03-13T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-03-20T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-03-20T00:00:00Z"
+    },
+    "claim_amount": 41000,
+    "approved_amount": 38200,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-04-09T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 7
+    }
+  },
+  {
+    "claim_id": "CLM293",
+    "policy_id": "POL066",
+    "hospital_id": "HOSP005",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-09-18T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-19T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-23T00:00:00Z"
+    },
+    "claim_amount": 22000,
+    "approved_amount": 19100,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-10-11T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 1
+    }
+  },
+  {
+    "claim_id": "CLM294",
+    "policy_id": "POL101",
+    "hospital_id": "HOSP030",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-05-08T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-11T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-16T00:00:00Z"
+    },
+    "claim_amount": 42000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM295",
+    "policy_id": "POL086",
+    "hospital_id": "HOSP020",
+    "claim_type": "Cashless",
+    "admission_date": {
+      "$date": "2025-11-09T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-11-15T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-11-19T00:00:00Z"
+    },
+    "claim_amount": 108000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Pneumonia",
+      "treatment_type": "Medical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM296",
+    "policy_id": "POL037",
+    "hospital_id": "HOSP013",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-08-07T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-08-12T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-08-15T00:00:00Z"
+    },
+    "claim_amount": 44000,
+    "approved_amount": 32600,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-09-02T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM297",
+    "policy_id": "POL040",
+    "hospital_id": "HOSP027",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-11-01T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-11-07T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-11-12T00:00:00Z"
+    },
+    "claim_amount": 65000,
+    "approved_amount": 49400,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-11-25T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Cataract",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM298",
+    "policy_id": "POL120",
+    "hospital_id": "HOSP022",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-05-10T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-13T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-17T00:00:00Z"
+    },
+    "claim_amount": 148000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Policy exclusion",
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM299",
+    "policy_id": "POL043",
+    "hospital_id": "HOSP023",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-05-04T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-05-10T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-05-14T00:00:00Z"
+    },
+    "claim_amount": 132000,
+    "approved_amount": 115500,
+    "claim_status": "Approved",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Gastroenteritis",
+      "treatment_type": "Medical",
+      "hospitalization_days": 6
+    }
+  },
+  {
+    "claim_id": "CLM300",
+    "policy_id": "POL092",
+    "hospital_id": "HOSP014",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-09-05T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-09-10T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-09-13T00:00:00Z"
+    },
+    "claim_amount": 13000,
+    "approved_amount": 11100,
+    "claim_status": "Settled",
+    "settlement_date": {
+      "$date": "2025-09-19T00:00:00Z"
+    },
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Appendicitis",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 5
+    }
+  },
+  {
+    "claim_id": "CLM001",
+    "policy_id": "POL115",
+    "hospital_id": "HOSP013",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-07-11T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-07-14T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-07-17T00:00:00Z"
+    },
+    "claim_amount": 137000,
+    "approved_amount": null,
+    "claim_status": "Pending",
+    "settlement_date": null,
+    "rejection_reason": null,
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 3
+    }
+  },
+  {
+    "claim_id": "CLM003",
+    "policy_id": "POL038",
+    "hospital_id": "HOSP011",
+    "claim_type": "Reimbursement",
+    "admission_date": {
+      "$date": "2025-04-12T00:00:00Z"
+    },
+    "discharge_date": {
+      "$date": "2025-04-14T00:00:00Z"
+    },
+    "claim_date": {
+      "$date": "2025-04-16T00:00:00Z"
+    },
+    "claim_amount": 85000,
+    "approved_amount": 0,
+    "claim_status": "Rejected",
+    "settlement_date": null,
+    "rejection_reason": "Policy exclusion",
+    "treatment_details": {
+      "diagnosis": "Fracture",
+      "treatment_type": "Surgical",
+      "hospitalization_days": 2
+    }
+  }
+]

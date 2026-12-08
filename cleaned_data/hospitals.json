@@ -1,0 +1,360 @@
+[{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d60"
+  },
+  "hospital_id": "HOSP001",
+  "hospital_name": "Delhi Lotus Hospital 01",
+  "city": "Delhi",
+  "state": "Delhi",
+  "hospital_type": "Government",
+  "network_status": "Network",
+  "bed_capacity": 230
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d61"
+  },
+  "hospital_id": "HOSP002",
+  "hospital_name": "Mumbai Silver Oak Hospital 02",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "hospital_type": "Trust",
+  "network_status": "Network",
+  "bed_capacity": 70
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d62"
+  },
+  "hospital_id": "HOSP003",
+  "hospital_name": "Pune Sunrise Hospital 03",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "hospital_type": "Government",
+  "network_status": "Non-Network",
+  "bed_capacity": 80
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d63"
+  },
+  "hospital_id": "HOSP004",
+  "hospital_name": "Jaipur Lotus Hospital 04",
+  "city": "Jaipur",
+  "state": "Rajasthan",
+  "hospital_type": "Private",
+  "network_status": "Network",
+  "bed_capacity": 180
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d64"
+  },
+  "hospital_id": "HOSP005",
+  "hospital_name": "Bengaluru Sunrise Hospital 05",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "hospital_type": "Government",
+  "network_status": "Network",
+  "bed_capacity": 120
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d65"
+  },
+  "hospital_id": "HOSP006",
+  "hospital_name": "Hyderabad Lotus Hospital 06",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "hospital_type": "Government",
+  "network_status": "Network",
+  "bed_capacity": 160
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d66"
+  },
+  "hospital_id": "HOSP007",
+  "hospital_name": "Lucknow Sunrise Hospital 07",
+  "city": "Lucknow",
+  "state": "Uttar Pradesh",
+  "hospital_type": "Government",
+  "network_status": "Network",
+  "bed_capacity": 190
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d67"
+  },
+  "hospital_id": "HOSP008",
+  "hospital_name": "Ahmedabad Harmony Hospital 08",
+  "city": "Ahmedabad",
+  "state": "Gujarat",
+  "hospital_type": "Private",
+  "network_status": "Network",
+  "bed_capacity": 520
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d68"
+  },
+  "hospital_id": "HOSP009",
+  "hospital_name": "Delhi Lotus Hospital 09",
+  "city": "Delhi",
+  "state": "Delhi",
+  "hospital_type": "Government",
+  "network_status": "Network",
+  "bed_capacity": 90
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d69"
+  },
+  "hospital_id": "HOSP010",
+  "hospital_name": "Mumbai Harmony Hospital 10",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "hospital_type": "Trust",
+  "network_status": "Network",
+  "bed_capacity": 300
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d6a"
+  },
+  "hospital_id": "HOSP011",
+  "hospital_name": "Pune Silver Oak Hospital 11",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "hospital_type": "Government",
+  "network_status": "Network",
+  "bed_capacity": 60
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d6b"
+  },
+  "hospital_id": "HOSP012",
+  "hospital_name": "Jaipur Harmony Hospital 12",
+  "city": "Jaipur",
+  "state": "Rajasthan",
+  "hospital_type": "Private",
+  "network_status": "Non-Network",
+  "bed_capacity": 440
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d6c"
+  },
+  "hospital_id": "HOSP013",
+  "hospital_name": "Bengaluru Silver Oak Hospital 13",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "hospital_type": "Trust",
+  "network_status": "Non-Network",
+  "bed_capacity": 100
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d6d"
+  },
+  "hospital_id": "HOSP014",
+  "hospital_name": "Hyderabad Silver Oak Hospital 14",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "hospital_type": "Private",
+  "network_status": "Network",
+  "bed_capacity": 420
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d6e"
+  },
+  "hospital_id": "HOSP015",
+  "hospital_name": "Lucknow Silver Oak Hospital 15",
+  "city": "Lucknow",
+  "state": "Uttar Pradesh",
+  "hospital_type": "Trust",
+  "network_status": "Network",
+  "bed_capacity": 600
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d6f"
+  },
+  "hospital_id": "HOSP016",
+  "hospital_name": "Ahmedabad Harmony Hospital 16",
+  "city": "Ahmedabad",
+  "state": "Gujarat",
+  "hospital_type": "Trust",
+  "network_status": "Network",
+  "bed_capacity": 260
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d70"
+  },
+  "hospital_id": "HOSP017",
+  "hospital_name": "Delhi Sunrise Hospital 17",
+  "city": "Delhi",
+  "state": "Delhi",
+  "hospital_type": "Private",
+  "network_status": "Network",
+  "bed_capacity": 120
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d71"
+  },
+  "hospital_id": "HOSP018",
+  "hospital_name": "Mumbai Sunrise Hospital 18",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "hospital_type": "Government",
+  "network_status": "Network",
+  "bed_capacity": 570
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d72"
+  },
+  "hospital_id": "HOSP019",
+  "hospital_name": "Pune Sunrise Hospital 19",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "hospital_type": "Private",
+  "network_status": "Network",
+  "bed_capacity": 210
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d73"
+  },
+  "hospital_id": "HOSP020",
+  "hospital_name": "Jaipur Sunrise Hospital 20",
+  "city": "Jaipur",
+  "state": "Rajasthan",
+  "hospital_type": "Private",
+  "network_status": "Network",
+  "bed_capacity": 530
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d74"
+  },
+  "hospital_id": "HOSP021",
+  "hospital_name": "Bengaluru Lotus Hospital 21",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "hospital_type": "Private",
+  "network_status": "Non-Network",
+  "bed_capacity": 450
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d75"
+  },
+  "hospital_id": "HOSP022",
+  "hospital_name": "Hyderabad Silver Oak Hospital 22",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "hospital_type": "Government",
+  "network_status": "Non-Network",
+  "bed_capacity": 530
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d76"
+  },
+  "hospital_id": "HOSP023",
+  "hospital_name": "Lucknow Silver Oak Hospital 23",
+  "city": "Lucknow",
+  "state": "Uttar Pradesh",
+  "hospital_type": "Trust",
+  "network_status": "Non-Network",
+  "bed_capacity": 410
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d77"
+  },
+  "hospital_id": "HOSP024",
+  "hospital_name": "Ahmedabad Harmony Hospital 24",
+  "city": "Ahmedabad",
+  "state": "Gujarat",
+  "hospital_type": "Trust",
+  "network_status": "Network",
+  "bed_capacity": 330
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d78"
+  },
+  "hospital_id": "HOSP025",
+  "hospital_name": "Delhi Lotus Hospital 25",
+  "city": "Delhi",
+  "state": "Delhi",
+  "hospital_type": "Government",
+  "network_status": "Network",
+  "bed_capacity": 240
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d79"
+  },
+  "hospital_id": "HOSP026",
+  "hospital_name": "Mumbai Harmony Hospital 26",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "hospital_type": "Trust",
+  "network_status": "Network",
+  "bed_capacity": 370
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d7a"
+  },
+  "hospital_id": "HOSP027",
+  "hospital_name": "Pune Lotus Hospital 27",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "hospital_type": "Government",
+  "network_status": "Network",
+  "bed_capacity": 70
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d7b"
+  },
+  "hospital_id": "HOSP028",
+  "hospital_name": "Jaipur Lotus Hospital 28",
+  "city": "Jaipur",
+  "state": "Rajasthan",
+  "hospital_type": "Government",
+  "network_status": "Non-Network",
+  "bed_capacity": 90
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d7c"
+  },
+  "hospital_id": "HOSP029",
+  "hospital_name": "Bengaluru Lotus Hospital 29",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "hospital_type": "Trust",
+  "network_status": "Network",
+  "bed_capacity": 290
+},
+{
+  "_id": {
+    "$oid": "6b1830bdbdf6a258a8491d7d"
+  },
+  "hospital_id": "HOSP030",
+  "hospital_name": "Hyderabad Silver Oak Hospital 30",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "hospital_type": "Trust",
+  "network_status": "Network",
+  "bed_capacity": 550
+}]

@@ -1,0 +1,1802 @@
+[
+  {
+    "policy_id": "POL001",
+    "customer_id": "CUST001",
+    "policy_type": "Individual",
+    "sum_insured": 300000,
+    "annual_premium": 8300,
+    "start_date": {
+      "$date": "2024-08-29T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-08-28T00:00:00Z"
+    },
+    "policy_status": "Expired",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL002",
+    "customer_id": "CUST002",
+    "policy_type": "Family Floater",
+    "sum_insured": 1000000,
+    "annual_premium": 21100,
+    "start_date": {
+      "$date": "2024-09-01T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-08-31T00:00:00Z"
+    },
+    "policy_status": "Expired",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL003",
+    "customer_id": "CUST003",
+    "policy_type": "Individual",
+    "sum_insured": 1000000,
+    "annual_premium": 32000,
+    "start_date": {
+      "$date": "2024-10-29T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-10-28T00:00:00Z"
+    },
+    "policy_status": "Expired",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL004",
+    "customer_id": "CUST004",
+    "policy_type": "Senior Citizen",
+    "sum_insured": 300000,
+    "annual_premium": 8600,
+    "start_date": {
+      "$date": "2024-08-29T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-08-28T00:00:00Z"
+    },
+    "policy_status": "Expired",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL005",
+    "customer_id": "CUST005",
+    "policy_type": "Family Floater",
+    "sum_insured": 500000,
+    "annual_premium": 9700,
+    "start_date": {
+      "$date": "2024-11-24T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-11-23T00:00:00Z"
+    },
+    "policy_status": "Expired",
+    "payment_frequency": " annual "
+  },
+  {
+    "policy_id": "POL006",
+    "customer_id": "CUST006",
+    "policy_type": "Senior Citizen",
+    "sum_insured": 1000000,
+    "annual_premium": 28100,
+    "start_date": {
+      "$date": "2024-12-02T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-12-01T00:00:00Z"
+    },
+    "policy_status": "Expired",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL007",
+    "customer_id": "CUST007",
+    "policy_type": "Family Floater",
+    "sum_insured": 1000000,
+    "annual_premium": 33400,
+    "start_date": {
+      "$date": "2024-11-05T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-11-04T00:00:00Z"
+    },
+    "policy_status": "Expired",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL008",
+    "customer_id": "CUST008",
+    "policy_type": "Senior Citizen",
+    "sum_insured": 750000,
+    "annual_premium": 21400,
+    "start_date": {
+      "$date": "2024-09-14T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-09-13T00:00:00Z"
+    },
+    "policy_status": "Expired",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL009",
+    "customer_id": "CUST009",
+    "policy_type": "Individual",
+    "sum_insured": 500000,
+    "annual_premium": 11200,
+    "start_date": {
+      "$date": "2024-12-07T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-12-06T00:00:00Z"
+    },
+    "policy_status": "Expired",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL010",
+    "customer_id": "CUST999",
+    "policy_type": "Individual",
+    "sum_insured": 500000,
+    "annual_premium": 13700,
+    "start_date": {
+      "$date": "2024-11-22T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-11-21T00:00:00Z"
+    },
+    "policy_status": "Expired",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL011",
+    "customer_id": "CUST011",
+    "policy_type": "Family Floater",
+    "sum_insured": 1000000,
+    "annual_premium": 29700,
+    "start_date": {
+      "$date": "2025-01-01T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-12-31T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL012",
+    "customer_id": "CUST012",
+    "policy_type": "Individual",
+    "sum_insured": 300000,
+    "annual_premium": 6900,
+    "start_date": {
+      "$date": "2024-10-19T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-10-18T00:00:00Z"
+    },
+    "policy_status": "Expired",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL013",
+    "customer_id": "CUST013",
+    "policy_type": "Senior Citizen",
+    "sum_insured": 300000,
+    "annual_premium": 6600,
+    "start_date": {
+      "$date": "2024-09-07T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-09-06T00:00:00Z"
+    },
+    "policy_status": "Expired",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL014",
+    "customer_id": "CUST014",
+    "policy_type": "Individual",
+    "sum_insured": 1000000,
+    "annual_premium": 27300,
+    "start_date": {
+      "$date": "2024-11-12T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-11-11T00:00:00Z"
+    },
+    "policy_status": "Expired",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL015",
+    "customer_id": "CUST015",
+    "policy_type": "Individual",
+    "sum_insured": 750000,
+    "annual_premium": 14400,
+    "start_date": {
+      "$date": "2024-11-24T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-11-23T00:00:00Z"
+    },
+    "policy_status": "Expired",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL016",
+    "customer_id": "CUST016",
+    "policy_type": "Family Floater",
+    "sum_insured": 750000,
+    "annual_premium": 15100,
+    "start_date": {
+      "$date": "2024-10-15T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-10-14T00:00:00Z"
+    },
+    "policy_status": "Expired",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL017",
+    "customer_id": "CUST017",
+    "policy_type": "Family Floater",
+    "sum_insured": 1000000,
+    "annual_premium": 26500,
+    "start_date": {
+      "$date": "2024-10-16T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-10-15T00:00:00Z"
+    },
+    "policy_status": "Expired",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL018",
+    "customer_id": "CUST018",
+    "policy_type": "Individual",
+    "sum_insured": 300000,
+    "annual_premium": -1000,
+    "start_date": {
+      "$date": "2024-09-11T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-09-10T00:00:00Z"
+    },
+    "policy_status": "Expired",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL019",
+    "customer_id": "CUST019",
+    "policy_type": "Individual",
+    "sum_insured": 750000,
+    "annual_premium": 14700,
+    "start_date": {
+      "$date": "2024-10-11T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-10-10T00:00:00Z"
+    },
+    "policy_status": "Expired",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL020",
+    "customer_id": "CUST020",
+    "policy_type": "Family Floater",
+    "sum_insured": 300000,
+    "annual_premium": 8300,
+    "start_date": {
+      "$date": "2024-08-07T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-08-06T00:00:00Z"
+    },
+    "policy_status": "Expired",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL021",
+    "customer_id": "CUST021",
+    "policy_type": "Family Floater",
+    "sum_insured": 1000000,
+    "annual_premium": 21100,
+    "start_date": {
+      "$date": "2024-09-03T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-09-02T00:00:00Z"
+    },
+    "policy_status": "Expired",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL022",
+    "customer_id": "CUST022",
+    "policy_type": "Individual",
+    "sum_insured": 1000000,
+    "annual_premium": 26000,
+    "start_date": {
+      "$date": "2024-09-12T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-09-11T00:00:00Z"
+    },
+    "policy_status": "Expired",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL023",
+    "customer_id": "CUST023",
+    "policy_type": "Individual",
+    "sum_insured": 750000,
+    "annual_premium": 24400,
+    "start_date": {
+      "$date": "2024-10-08T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-10-07T00:00:00Z"
+    },
+    "policy_status": "Expired",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL024",
+    "customer_id": "CUST024",
+    "policy_type": "Family Floater",
+    "sum_insured": 1000000,
+    "annual_premium": 29300,
+    "start_date": {
+      "$date": "2024-09-18T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-09-17T00:00:00Z"
+    },
+    "policy_status": "Expired",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL025",
+    "customer_id": "CUST025",
+    "policy_type": "Family Floater",
+    "sum_insured": 300000,
+    "annual_premium": 5800,
+    "start_date": {
+      "$date": "2024-08-14T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2025-08-13T00:00:00Z"
+    },
+    "policy_status": "Expired",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL026",
+    "customer_id": "CUST026",
+    "policy_type": "Family Floater",
+    "sum_insured": 300000,
+    "annual_premium": 9800,
+    "start_date": {
+      "$date": "2025-02-11T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-10T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL027",
+    "customer_id": "CUST027",
+    "policy_type": "Family Floater",
+    "sum_insured": 1000000,
+    "annual_premium": 18900,
+    "start_date": {
+      "$date": "2025-03-26T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-25T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL028",
+    "customer_id": "CUST028",
+    "policy_type": "Family Floater",
+    "sum_insured": 1000000,
+    "annual_premium": 30900,
+    "start_date": {
+      "$date": "2025-02-16T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-15T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL029",
+    "customer_id": "CUST029",
+    "policy_type": "Family Floater",
+    "sum_insured": 500000,
+    "annual_premium": 12700,
+    "start_date": {
+      "$date": "2025-02-04T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-03T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL030",
+    "customer_id": "CUST030",
+    "policy_type": "Individual",
+    "sum_insured": 300000,
+    "annual_premium": 10400,
+    "start_date": {
+      "$date": "2025-03-04T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-03T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL031",
+    "customer_id": "CUST031",
+    "policy_type": "Family Floater",
+    "sum_insured": 500000,
+    "annual_premium": 13700,
+    "start_date": {
+      "$date": "2025-01-31T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-30T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL032",
+    "customer_id": "CUST032",
+    "policy_type": "Individual",
+    "sum_insured": 300000,
+    "annual_premium": 10500,
+    "start_date": {
+      "$date": "2025-02-22T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-21T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL033",
+    "customer_id": "CUST033",
+    "policy_type": "Individual",
+    "sum_insured": 300000,
+    "annual_premium": 7900,
+    "start_date": {
+      "$date": "2025-03-01T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-28T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL034",
+    "customer_id": "CUST034",
+    "policy_type": "Family Floater",
+    "sum_insured": 750000,
+    "annual_premium": 24100,
+    "start_date": {
+      "$date": "2025-02-07T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-06T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL035",
+    "customer_id": "CUST035",
+    "policy_type": "Individual",
+    "sum_insured": 1000000,
+    "annual_premium": 24500,
+    "start_date": {
+      "$date": "2025-02-01T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-31T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL036",
+    "customer_id": "CUST036",
+    "policy_type": "Individual",
+    "sum_insured": 500000,
+    "annual_premium": 11300,
+    "start_date": {
+      "$date": "2025-03-07T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-06T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL037",
+    "customer_id": "CUST037",
+    "policy_type": "Individual",
+    "sum_insured": 750000,
+    "annual_premium": 17100,
+    "start_date": {
+      "$date": "2025-02-13T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-12T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL038",
+    "customer_id": "CUST038",
+    "policy_type": "Individual",
+    "sum_insured": 1000000,
+    "annual_premium": 25600,
+    "start_date": {
+      "$date": "2025-03-17T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-16T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL039",
+    "customer_id": "CUST039",
+    "policy_type": "Family Floater",
+    "sum_insured": 750000,
+    "annual_premium": 19300,
+    "start_date": {
+      "$date": "2025-02-14T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-13T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL040",
+    "customer_id": "CUST040",
+    "policy_type": "Family Floater",
+    "sum_insured": 500000,
+    "annual_premium": 11000,
+    "start_date": {
+      "$date": "2025-01-25T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-24T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL041",
+    "customer_id": "CUST041",
+    "policy_type": "Family Floater",
+    "sum_insured": 750000,
+    "annual_premium": 22500,
+    "start_date": {
+      "$date": "2025-01-06T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-05T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL042",
+    "customer_id": "CUST042",
+    "policy_type": "Family Floater",
+    "sum_insured": 500000,
+    "annual_premium": 17200,
+    "start_date": {
+      "$date": "2025-02-19T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-18T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL043",
+    "customer_id": "CUST043",
+    "policy_type": "Individual",
+    "sum_insured": 750000,
+    "annual_premium": 24600,
+    "start_date": {
+      "$date": "2025-03-06T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-05T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL044",
+    "customer_id": "CUST044",
+    "policy_type": "Individual",
+    "sum_insured": 1000000,
+    "annual_premium": 30300,
+    "start_date": {
+      "$date": "2025-01-13T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-12T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL045",
+    "customer_id": "CUST045",
+    "policy_type": "Individual",
+    "sum_insured": 500000,
+    "annual_premium": 13000,
+    "start_date": {
+      "$date": "2025-03-25T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-24T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL046",
+    "customer_id": "CUST046",
+    "policy_type": "Senior Citizen",
+    "sum_insured": 1000000,
+    "annual_premium": 19400,
+    "start_date": {
+      "$date": "2025-02-13T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-12T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL047",
+    "customer_id": "CUST047",
+    "policy_type": "Family Floater",
+    "sum_insured": 1000000,
+    "annual_premium": 28700,
+    "start_date": {
+      "$date": "2025-03-28T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-27T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL048",
+    "customer_id": "CUST048",
+    "policy_type": "Individual",
+    "sum_insured": 300000,
+    "annual_premium": 6600,
+    "start_date": {
+      "$date": "2025-03-11T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-10T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL049",
+    "customer_id": "CUST049",
+    "policy_type": "Senior Citizen",
+    "sum_insured": 500000,
+    "annual_premium": 9800,
+    "start_date": {
+      "$date": "2025-02-06T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-05T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL050",
+    "customer_id": "CUST050",
+    "policy_type": "Family Floater",
+    "sum_insured": 300000,
+    "annual_premium": 6200,
+    "start_date": {
+      "$date": "2025-04-08T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-04-07T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL051",
+    "customer_id": "CUST051",
+    "policy_type": "Family Floater",
+    "sum_insured": 300000,
+    "annual_premium": 9500,
+    "start_date": {
+      "$date": "2025-01-04T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-03T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL052",
+    "customer_id": "CUST052",
+    "policy_type": "Family Floater",
+    "sum_insured": 750000,
+    "annual_premium": 15400,
+    "start_date": {
+      "$date": "2025-02-15T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-14T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL053",
+    "customer_id": "CUST053",
+    "policy_type": "Individual",
+    "sum_insured": 500000,
+    "annual_premium": 10500,
+    "start_date": {
+      "$date": "2025-02-22T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-21T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL054",
+    "customer_id": "CUST054",
+    "policy_type": "Family Floater",
+    "sum_insured": 500000,
+    "annual_premium": 16800,
+    "start_date": {
+      "$date": "2025-02-18T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-17T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL055",
+    "customer_id": "CUST055",
+    "policy_type": "Family Floater",
+    "sum_insured": 1000000,
+    "annual_premium": 25800,
+    "start_date": {
+      "$date": "2025-01-30T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-29T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL056",
+    "customer_id": "CUST056",
+    "policy_type": "Family Floater",
+    "sum_insured": 1000000,
+    "annual_premium": 29500,
+    "start_date": {
+      "$date": "2025-01-02T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-01T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL057",
+    "customer_id": "CUST057",
+    "policy_type": "Family Floater",
+    "sum_insured": 1000000,
+    "annual_premium": 34800,
+    "start_date": {
+      "$date": "2025-01-10T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-09T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL058",
+    "customer_id": "CUST058",
+    "policy_type": "Family Floater",
+    "sum_insured": 1000000,
+    "annual_premium": 25800,
+    "start_date": {
+      "$date": "2025-03-23T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-22T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL059",
+    "customer_id": "CUST059",
+    "policy_type": "Family Floater",
+    "sum_insured": 1000000,
+    "annual_premium": 19800,
+    "start_date": {
+      "$date": "2025-01-26T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-25T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL060",
+    "customer_id": "CUST060",
+    "policy_type": "Family Floater",
+    "sum_insured": 750000,
+    "annual_premium": 26200,
+    "start_date": {
+      "$date": "2025-03-15T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-14T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL061",
+    "customer_id": "CUST061",
+    "policy_type": "Family Floater",
+    "sum_insured": 1000000,
+    "annual_premium": 18100,
+    "start_date": {
+      "$date": "2025-01-03T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-02T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL062",
+    "customer_id": "CUST062",
+    "policy_type": "Family Floater",
+    "sum_insured": 300000,
+    "annual_premium": 9600,
+    "start_date": {
+      "$date": "2025-04-10T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-04-09T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL063",
+    "customer_id": "CUST063",
+    "policy_type": "Family Floater",
+    "sum_insured": 500000,
+    "annual_premium": 10900,
+    "start_date": {
+      "$date": "2025-04-10T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-04-09T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL064",
+    "customer_id": "CUST064",
+    "policy_type": "Senior Citizen",
+    "sum_insured": 750000,
+    "annual_premium": 23100,
+    "start_date": {
+      "$date": "2025-03-21T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-20T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL065",
+    "customer_id": "CUST065",
+    "policy_type": "Individual",
+    "sum_insured": 500000,
+    "annual_premium": 16700,
+    "start_date": {
+      "$date": "2025-03-29T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-28T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL066",
+    "customer_id": "CUST066",
+    "policy_type": "Family Floater",
+    "sum_insured": 750000,
+    "annual_premium": 13900,
+    "start_date": {
+      "$date": "2025-01-06T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-05T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL067",
+    "customer_id": "CUST067",
+    "policy_type": "Individual",
+    "sum_insured": 500000,
+    "annual_premium": 16700,
+    "start_date": {
+      "$date": "2025-04-04T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-04-03T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL068",
+    "customer_id": "CUST068",
+    "policy_type": "Individual",
+    "sum_insured": 1000000,
+    "annual_premium": 21400,
+    "start_date": {
+      "$date": "2025-04-06T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-04-05T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL069",
+    "customer_id": "CUST069",
+    "policy_type": "Individual",
+    "sum_insured": 750000,
+    "annual_premium": 16800,
+    "start_date": {
+      "$date": "2025-02-16T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-15T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL070",
+    "customer_id": "CUST070",
+    "policy_type": "Individual",
+    "sum_insured": 750000,
+    "annual_premium": 19500,
+    "start_date": {
+      "$date": "2025-02-07T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-06T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL071",
+    "customer_id": "CUST071",
+    "policy_type": "Family Floater",
+    "sum_insured": 500000,
+    "annual_premium": 17200,
+    "start_date": {
+      "$date": "2025-01-19T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-18T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL072",
+    "customer_id": "CUST072",
+    "policy_type": "Family Floater",
+    "sum_insured": 300000,
+    "annual_premium": 5500,
+    "start_date": {
+      "$date": "2025-02-16T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-15T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL073",
+    "customer_id": "CUST073",
+    "policy_type": "Family Floater",
+    "sum_insured": 1000000,
+    "annual_premium": 29400,
+    "start_date": {
+      "$date": "2025-01-16T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-15T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL074",
+    "customer_id": "CUST074",
+    "policy_type": "Family Floater",
+    "sum_insured": 1000000,
+    "annual_premium": 19800,
+    "start_date": {
+      "$date": "2025-02-03T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-02T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL075",
+    "customer_id": "CUST075",
+    "policy_type": "Family Floater",
+    "sum_insured": 300000,
+    "annual_premium": 10100,
+    "start_date": {
+      "$date": "2025-03-02T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-01T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL076",
+    "customer_id": "CUST076",
+    "policy_type": "Senior Citizen",
+    "sum_insured": 300000,
+    "annual_premium": 9600,
+    "start_date": {
+      "$date": "2025-03-24T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-23T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL077",
+    "customer_id": "CUST077",
+    "policy_type": "Individual",
+    "sum_insured": 1000000,
+    "annual_premium": 20400,
+    "start_date": {
+      "$date": "2025-02-08T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-07T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL078",
+    "customer_id": "CUST078",
+    "policy_type": "Individual",
+    "sum_insured": 1000000,
+    "annual_premium": 19700,
+    "start_date": {
+      "$date": "2025-02-08T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-07T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL079",
+    "customer_id": "CUST079",
+    "policy_type": "Family Floater",
+    "sum_insured": 1000000,
+    "annual_premium": 24300,
+    "start_date": {
+      "$date": "2025-01-18T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-17T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL080",
+    "customer_id": "CUST080",
+    "policy_type": "Senior Citizen",
+    "sum_insured": 1000000,
+    "annual_premium": 30600,
+    "start_date": {
+      "$date": "2025-03-31T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-30T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL081",
+    "customer_id": "CUST081",
+    "policy_type": "Family Floater",
+    "sum_insured": 300000,
+    "annual_premium": 8500,
+    "start_date": {
+      "$date": "2025-02-23T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-22T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL082",
+    "customer_id": "CUST082",
+    "policy_type": "Individual",
+    "sum_insured": 750000,
+    "annual_premium": 19200,
+    "start_date": {
+      "$date": "2025-01-05T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-04T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL083",
+    "customer_id": "CUST083",
+    "policy_type": "Family Floater",
+    "sum_insured": 300000,
+    "annual_premium": 8200,
+    "start_date": {
+      "$date": "2025-02-16T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-15T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL084",
+    "customer_id": "CUST084",
+    "policy_type": "Family Floater",
+    "sum_insured": 300000,
+    "annual_premium": 6800,
+    "start_date": {
+      "$date": "2025-02-15T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-14T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL085",
+    "customer_id": "CUST085",
+    "policy_type": "Individual",
+    "sum_insured": 300000,
+    "annual_premium": 8700,
+    "start_date": {
+      "$date": "2025-02-28T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-27T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL086",
+    "customer_id": "CUST086",
+    "policy_type": "Family Floater",
+    "sum_insured": 300000,
+    "annual_premium": 6600,
+    "start_date": {
+      "$date": "2025-01-03T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-02T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL087",
+    "customer_id": "CUST087",
+    "policy_type": "Individual",
+    "sum_insured": 500000,
+    "annual_premium": 16100,
+    "start_date": {
+      "$date": "2025-03-14T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-13T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL088",
+    "customer_id": "CUST088",
+    "policy_type": "Individual",
+    "sum_insured": 500000,
+    "annual_premium": 11800,
+    "start_date": {
+      "$date": "2025-01-27T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-26T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL089",
+    "customer_id": "CUST089",
+    "policy_type": "Family Floater",
+    "sum_insured": 300000,
+    "annual_premium": 9800,
+    "start_date": {
+      "$date": "2025-03-18T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-17T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL090",
+    "customer_id": "CUST090",
+    "policy_type": "Individual",
+    "sum_insured": 750000,
+    "annual_premium": 14900,
+    "start_date": {
+      "$date": "2025-01-17T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-16T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL091",
+    "customer_id": "CUST091",
+    "policy_type": "Family Floater",
+    "sum_insured": 300000,
+    "annual_premium": 9400,
+    "start_date": {
+      "$date": "2025-01-17T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-16T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL092",
+    "customer_id": "CUST092",
+    "policy_type": "Individual",
+    "sum_insured": 750000,
+    "annual_premium": 15700,
+    "start_date": {
+      "$date": "2025-03-17T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-16T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL093",
+    "customer_id": "CUST093",
+    "policy_type": "Senior Citizen",
+    "sum_insured": 1000000,
+    "annual_premium": 19900,
+    "start_date": {
+      "$date": "2025-01-17T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-16T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL094",
+    "customer_id": "CUST094",
+    "policy_type": "Family Floater",
+    "sum_insured": 1000000,
+    "annual_premium": 26700,
+    "start_date": {
+      "$date": "2025-03-02T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-01T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL095",
+    "customer_id": "CUST095",
+    "policy_type": "Senior Citizen",
+    "sum_insured": 500000,
+    "annual_premium": 9400,
+    "start_date": {
+      "$date": "2025-02-27T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-26T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL096",
+    "customer_id": "CUST096",
+    "policy_type": "Family Floater",
+    "sum_insured": 750000,
+    "annual_premium": 21700,
+    "start_date": {
+      "$date": "2025-03-08T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-07T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL097",
+    "customer_id": "CUST097",
+    "policy_type": "Family Floater",
+    "sum_insured": 1000000,
+    "annual_premium": 25200,
+    "start_date": {
+      "$date": "2025-01-08T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-07T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL098",
+    "customer_id": "CUST098",
+    "policy_type": "Individual",
+    "sum_insured": 1000000,
+    "annual_premium": 33300,
+    "start_date": {
+      "$date": "2025-03-04T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-03T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL099",
+    "customer_id": "CUST099",
+    "policy_type": "Individual",
+    "sum_insured": 500000,
+    "annual_premium": 10100,
+    "start_date": {
+      "$date": "2025-03-19T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-18T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL100",
+    "customer_id": "CUST100",
+    "policy_type": "Family Floater",
+    "sum_insured": 750000,
+    "annual_premium": 26200,
+    "start_date": {
+      "$date": "2025-03-23T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-22T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL101",
+    "customer_id": "CUST001",
+    "policy_type": "Family Floater",
+    "sum_insured": 1000000,
+    "annual_premium": 19700,
+    "start_date": {
+      "$date": "2025-02-07T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-06T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL102",
+    "customer_id": "CUST002",
+    "policy_type": "Family Floater",
+    "sum_insured": 500000,
+    "annual_premium": 12800,
+    "start_date": {
+      "$date": "2025-01-15T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-14T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL103",
+    "customer_id": "CUST003",
+    "policy_type": "Family Floater",
+    "sum_insured": 750000,
+    "annual_premium": 18600,
+    "start_date": {
+      "$date": "2025-02-22T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-21T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL104",
+    "customer_id": "CUST004",
+    "policy_type": "Family Floater",
+    "sum_insured": 750000,
+    "annual_premium": 17500,
+    "start_date": {
+      "$date": "2025-01-13T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-12T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL105",
+    "customer_id": "CUST005",
+    "policy_type": "Family Floater",
+    "sum_insured": 500000,
+    "annual_premium": 9600,
+    "start_date": {
+      "$date": "2025-02-17T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-16T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL106",
+    "customer_id": "CUST006",
+    "policy_type": "Individual",
+    "sum_insured": 1000000,
+    "annual_premium": 30700,
+    "start_date": {
+      "$date": "2025-01-12T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-11T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL107",
+    "customer_id": "CUST007",
+    "policy_type": "Family Floater",
+    "sum_insured": 300000,
+    "annual_premium": 8800,
+    "start_date": {
+      "$date": "2025-01-17T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-16T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL108",
+    "customer_id": "CUST008",
+    "policy_type": "Individual",
+    "sum_insured": 1000000,
+    "annual_premium": 34500,
+    "start_date": {
+      "$date": "2025-02-15T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-14T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL109",
+    "customer_id": "CUST009",
+    "policy_type": "Individual",
+    "sum_insured": 750000,
+    "annual_premium": 20900,
+    "start_date": {
+      "$date": "2025-02-09T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-08T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL110",
+    "customer_id": "CUST010",
+    "policy_type": "Individual",
+    "sum_insured": 1000000,
+    "annual_premium": 32400,
+    "start_date": {
+      "$date": "2025-01-20T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-19T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL111",
+    "customer_id": "CUST011",
+    "policy_type": "Individual",
+    "sum_insured": 750000,
+    "annual_premium": 23200,
+    "start_date": {
+      "$date": "2025-03-13T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-12T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL112",
+    "customer_id": "CUST012",
+    "policy_type": "Individual",
+    "sum_insured": 1000000,
+    "annual_premium": 28400,
+    "start_date": {
+      "$date": "2025-01-29T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-28T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL113",
+    "customer_id": "CUST013",
+    "policy_type": "Individual",
+    "sum_insured": 750000,
+    "annual_premium": 15800,
+    "start_date": {
+      "$date": "2025-03-30T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-29T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL114",
+    "customer_id": "CUST014",
+    "policy_type": "Family Floater",
+    "sum_insured": 750000,
+    "annual_premium": 18000,
+    "start_date": {
+      "$date": "2025-04-08T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-04-07T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Annual"
+  },
+  {
+    "policy_id": "POL115",
+    "customer_id": "CUST015",
+    "policy_type": "Individual",
+    "sum_insured": 1000000,
+    "annual_premium": 20400,
+    "start_date": {
+      "$date": "2025-01-19T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-18T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL116",
+    "customer_id": "CUST016",
+    "policy_type": "Individual",
+    "sum_insured": 300000,
+    "annual_premium": 7300,
+    "start_date": {
+      "$date": "2025-01-04T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-03T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL117",
+    "customer_id": "CUST017",
+    "policy_type": "Family Floater",
+    "sum_insured": 500000,
+    "annual_premium": 11600,
+    "start_date": {
+      "$date": "2025-02-13T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-02-12T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL118",
+    "customer_id": "CUST018",
+    "policy_type": "Individual",
+    "sum_insured": 300000,
+    "annual_premium": 6200,
+    "start_date": {
+      "$date": "2025-04-10T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-04-09T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  },
+  {
+    "policy_id": "POL119",
+    "customer_id": "CUST019",
+    "policy_type": "Family Floater",
+    "sum_insured": 300000,
+    "annual_premium": 7700,
+    "start_date": {
+      "$date": "2025-01-07T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-01-06T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Quarterly"
+  },
+  {
+    "policy_id": "POL120",
+    "customer_id": "CUST020",
+    "policy_type": "Family Floater",
+    "sum_insured": 1000000,
+    "annual_premium": 22600,
+    "start_date": {
+      "$date": "2025-03-04T00:00:00Z"
+    },
+    "expiry_date": {
+      "$date": "2026-03-03T00:00:00Z"
+    },
+    "policy_status": "Active",
+    "payment_frequency": "Monthly"
+  }
+]

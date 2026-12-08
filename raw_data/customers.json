@@ -1,0 +1,1315 @@
+[
+  {
+    "customer_id": "CUST001",
+    "customer_name": "Kabir Patel",
+    "age": 68,
+    "gender": "Male",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "occupation": "Self-employed",
+    "annual_income": 650000,
+    "registration_date": {
+      "$date": "2022-04-15T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST002",
+    "customer_name": "Ananya Verma",
+    "age": 23,
+    "gender": "Female",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "occupation": "Self-employed",
+    "annual_income": 890000,
+    "registration_date": {
+      "$date": "2023-06-02T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST003",
+    "customer_name": "Dev Rao",
+    "age": 66,
+    "gender": "Male",
+    "city": null,
+    "state": "Delhi",
+    "occupation": "Self-employed",
+    "annual_income": 1440000,
+    "registration_date": {
+      "$date": "2023-08-27T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST004",
+    "customer_name": "Aditya Rao",
+    "age": 69,
+    "gender": "Male",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "occupation": "Retired",
+    "annual_income": 1010000,
+    "registration_date": {
+      "$date": "2022-06-09T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST005",
+    "customer_name": "Diya Rao",
+    "age": 27,
+    "gender": "Female",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "occupation": "Salaried",
+    "annual_income": 1210000,
+    "registration_date": {
+      "$date": "2022-12-19T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST006",
+    "customer_name": "Kunal Shah",
+    "age": 67,
+    "gender": "Male",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "occupation": "Salaried",
+    "annual_income": 1260000,
+    "registration_date": {
+      "$date": "2022-03-22T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST007",
+    "customer_name": "Meera Verma",
+    "age": 57,
+    "gender": "Female",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "occupation": "Salaried",
+    "annual_income": 1990000,
+    "registration_date": {
+      "$date": "2022-08-22T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST008",
+    "customer_name": "Arjun Verma",
+    "age": -5,
+    "gender": "Male",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "occupation": "Business",
+    "annual_income": 1010000,
+    "registration_date": {
+      "$date": "2023-04-10T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST009",
+    "customer_name": "Rohan Patel",
+    "age": 44,
+    "gender": "Male",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "occupation": "Retired",
+    "annual_income": 2090000,
+    "registration_date": {
+      "$date": "2023-12-01T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST010",
+    "customer_name": "Arjun Gupta",
+    "age": 55,
+    "gender": "Male",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "occupation": "Business",
+    "annual_income": 1270000,
+    "registration_date": {
+      "$date": "2022-10-04T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST011",
+    "customer_name": "Ananya Patel",
+    "age": 74,
+    "gender": "Female",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "occupation": "Salaried",
+    "annual_income": 2360000,
+    "registration_date": {
+      "$date": "2022-11-20T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST012",
+    "customer_name": "Meera Yadav",
+    "age": 25,
+    "gender": "Female",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "occupation": "Retired",
+    "annual_income": 840000,
+    "registration_date": {
+      "$date": "2023-11-03T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST013",
+    "customer_name": "Aditi Gupta",
+    "age": 62,
+    "gender": "Female",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "occupation": "Retired",
+    "annual_income": 650000,
+    "registration_date": {
+      "$date": "2022-09-10T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST014",
+    "customer_name": "Sanya Joshi",
+    "age": 58,
+    "gender": "Female",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "occupation": "Self-employed",
+    "annual_income": "650000",
+    "registration_date": {
+      "$date": "2023-06-06T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST015",
+    "customer_name": "Aarav Verma",
+    "age": 69,
+    "gender": "Male",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "occupation": "Self-employed",
+    "annual_income": 1900000,
+    "registration_date": {
+      "$date": "2022-06-13T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST016",
+    "customer_name": "Rahul Yadav",
+    "age": 45,
+    "gender": "Male",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "occupation": "Business",
+    "annual_income": 1650000,
+    "registration_date": {
+      "$date": "2022-09-15T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST017",
+    "customer_name": "Dev Singh",
+    "age": 64,
+    "gender": "Male",
+    "city": "Delhi",
+    "state": "Delhi",
+    "occupation": "Retired",
+    "annual_income": 580000,
+    "registration_date": {
+      "$date": "2022-10-28T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST018",
+    "customer_name": "Aarav Singh",
+    "age": 50,
+    "gender": "Male",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "occupation": "Self-employed",
+    "annual_income": 1590000,
+    "registration_date": {
+      "$date": "2022-04-19T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST019",
+    "customer_name": "Rohan Gupta",
+    "age": 30,
+    "gender": "Male",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "occupation": "Salaried",
+    "annual_income": 1830000,
+    "registration_date": {
+      "$date": "2022-11-28T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST020",
+    "customer_name": "Rohan Singh",
+    "age": 28,
+    "gender": "Male",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "occupation": "Self-employed",
+    "annual_income": 440000,
+    "registration_date": {
+      "$date": "2022-09-04T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST021",
+    "customer_name": "Kunal Verma",
+    "age": 67,
+    "gender": "Male",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "occupation": "Self-employed",
+    "annual_income": 620000,
+    "registration_date": {
+      "$date": "2023-11-07T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST022",
+    "customer_name": "Dev Yadav",
+    "age": 37,
+    "gender": "Male",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "occupation": "Business",
+    "annual_income": 840000,
+    "registration_date": {
+      "$date": "2023-07-07T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST023",
+    "customer_name": "Riya Mehta",
+    "age": 46,
+    "gender": "Female",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "occupation": "Business",
+    "annual_income": 600000,
+    "registration_date": {
+      "$date": "2022-09-11T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST024",
+    "customer_name": "Aarav Yadav",
+    "age": 42,
+    "gender": "Male",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "occupation": "Self-employed",
+    "annual_income": 1800000,
+    "registration_date": {
+      "$date": "2022-08-14T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST025",
+    "customer_name": "Aarav Patel",
+    "age": 66,
+    "gender": "Male",
+    "city": "Delhi",
+    "state": "Delhi",
+    "occupation": "Salaried",
+    "annual_income": 380000,
+    "registration_date": {
+      "$date": "2022-12-05T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST026",
+    "customer_name": "Kunal Patel",
+    "age": 38,
+    "gender": "Male",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "occupation": "Self-employed",
+    "annual_income": 2150000,
+    "registration_date": {
+      "$date": "2023-08-08T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST027",
+    "customer_name": "Kunal Rao",
+    "age": 71,
+    "gender": "Male",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "occupation": "Self-employed",
+    "annual_income": 540000,
+    "registration_date": {
+      "$date": "2022-04-10T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST028",
+    "customer_name": "Sanya Mehta",
+    "age": 48,
+    "gender": "Female",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "occupation": "Salaried",
+    "annual_income": 2020000,
+    "registration_date": {
+      "$date": "2023-11-01T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST029",
+    "customer_name": "Rohan Verma",
+    "age": 46,
+    "gender": "Male",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "occupation": "Self-employed",
+    "annual_income": 790000,
+    "registration_date": {
+      "$date": "2022-07-14T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST030",
+    "customer_name": "Aditya Singh",
+    "age": 48,
+    "gender": "Male",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "occupation": "Business",
+    "annual_income": 930000,
+    "registration_date": {
+      "$date": "2022-03-19T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST031",
+    "customer_name": "Dev Sharma",
+    "age": 24,
+    "gender": "Male",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "occupation": "Salaried",
+    "annual_income": 2220000,
+    "registration_date": {
+      "$date": "2022-08-31T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST032",
+    "customer_name": "Aditi Patel",
+    "age": 52,
+    "gender": "Female",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "occupation": "Business",
+    "annual_income": 450000,
+    "registration_date": {
+      "$date": "2022-06-18T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST033",
+    "customer_name": "Kabir Mehta",
+    "age": 45,
+    "gender": "Male",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "occupation": "Retired",
+    "annual_income": 1380000,
+    "registration_date": {
+      "$date": "2023-12-15T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST034",
+    "customer_name": "Kabir Patel",
+    "age": 33,
+    "gender": "Male",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "occupation": "Salaried",
+    "annual_income": 1780000,
+    "registration_date": {
+      "$date": "2023-07-10T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST035",
+    "customer_name": "Ananya Yadav",
+    "age": 24,
+    "gender": "Female",
+    "city": "Delhi",
+    "state": "Delhi",
+    "occupation": "Business",
+    "annual_income": 1580000,
+    "registration_date": {
+      "$date": "2023-06-28T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST036",
+    "customer_name": "Vivaan Gupta",
+    "age": 53,
+    "gender": "Male",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "occupation": "Salaried",
+    "annual_income": 1820000,
+    "registration_date": {
+      "$date": "2022-03-11T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST037",
+    "customer_name": "Tara Patel",
+    "age": 28,
+    "gender": "Female",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "occupation": "Salaried",
+    "annual_income": 1880000,
+    "registration_date": {
+      "$date": "2022-03-25T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST038",
+    "customer_name": "Meera Joshi",
+    "age": 37,
+    "gender": "Female",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "occupation": "Self-employed",
+    "annual_income": 970000,
+    "registration_date": {
+      "$date": "2023-02-10T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST039",
+    "customer_name": "Riya Verma",
+    "age": 50,
+    "gender": "Female",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "occupation": "Salaried",
+    "annual_income": 1470000,
+    "registration_date": {
+      "$date": "2023-09-29T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST040",
+    "customer_name": "Arjun Shah",
+    "age": 55,
+    "gender": "Male",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "occupation": "Retired",
+    "annual_income": 630000,
+    "registration_date": {
+      "$date": "2022-12-24T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST041",
+    "customer_name": "Kabir Gupta",
+    "age": 44,
+    "gender": "Male",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "occupation": "Business",
+    "annual_income": 2430000,
+    "registration_date": {
+      "$date": "2023-07-11T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST042",
+    "customer_name": "Dev Singh",
+    "age": 63,
+    "gender": "Male",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "occupation": "Salaried",
+    "annual_income": 640000,
+    "registration_date": {
+      "$date": "2022-09-28T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST043",
+    "customer_name": "Dev Gupta",
+    "age": 68,
+    "gender": "Male",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "occupation": "Retired",
+    "annual_income": 1020000,
+    "registration_date": {
+      "$date": "2023-09-12T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST044",
+    "customer_name": "Kavya Shah",
+    "age": 34,
+    "gender": "Female",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "occupation": "Business",
+    "annual_income": 940000,
+    "registration_date": {
+      "$date": "2022-02-22T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST045",
+    "customer_name": "Kavya Sharma",
+    "age": 74,
+    "gender": "Female",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "occupation": "Salaried",
+    "annual_income": 1150000,
+    "registration_date": {
+      "$date": "2022-05-14T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST046",
+    "customer_name": "Kunal Shah",
+    "age": 68,
+    "gender": "Male",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "occupation": "Business",
+    "annual_income": 1730000,
+    "registration_date": {
+      "$date": "2022-01-10T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST047",
+    "customer_name": "Aditya Shah",
+    "age": 65,
+    "gender": "Male",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "occupation": "Salaried",
+    "annual_income": 2430000,
+    "registration_date": {
+      "$date": "2023-01-14T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST048",
+    "customer_name": "Ananya Singh",
+    "age": 29,
+    "gender": "Female",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "occupation": "Retired",
+    "annual_income": 2330000,
+    "registration_date": {
+      "$date": "2022-02-10T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST049",
+    "customer_name": "Arjun Verma",
+    "age": 64,
+    "gender": "Male",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "occupation": "Retired",
+    "annual_income": 2290000,
+    "registration_date": {
+      "$date": "2023-07-28T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST050",
+    "customer_name": "Aditya Gupta",
+    "age": 36,
+    "gender": "Male",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "occupation": "Business",
+    "annual_income": 360000,
+    "registration_date": {
+      "$date": "2022-07-03T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST051",
+    "customer_name": "Meera Singh",
+    "age": 72,
+    "gender": "Female",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "occupation": "Self-employed",
+    "annual_income": 2310000,
+    "registration_date": {
+      "$date": "2023-12-20T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST052",
+    "customer_name": "Aditi Patel",
+    "age": 23,
+    "gender": "Female",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "occupation": "Self-employed",
+    "annual_income": 2390000,
+    "registration_date": {
+      "$date": "2023-04-17T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST053",
+    "customer_name": "Meera Patel",
+    "age": 73,
+    "gender": "Female",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "occupation": "Salaried",
+    "annual_income": 1980000,
+    "registration_date": {
+      "$date": "2022-07-17T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST054",
+    "customer_name": "Diya Singh",
+    "age": 38,
+    "gender": "Female",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "occupation": "Retired",
+    "annual_income": 1940000,
+    "registration_date": {
+      "$date": "2023-06-06T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST055",
+    "customer_name": "Diya Singh",
+    "age": 22,
+    "gender": "Female",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "occupation": "Self-employed",
+    "annual_income": 1780000,
+    "registration_date": {
+      "$date": "2022-09-29T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST056",
+    "customer_name": "Rahul Joshi",
+    "age": 59,
+    "gender": "Male",
+    "city": "Delhi",
+    "state": "Delhi",
+    "occupation": "Retired",
+    "annual_income": 1410000,
+    "registration_date": {
+      "$date": "2023-09-13T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST057",
+    "customer_name": "Meera Singh",
+    "age": 57,
+    "gender": "Female",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "occupation": "Salaried",
+    "annual_income": 2110000,
+    "registration_date": {
+      "$date": "2023-03-23T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST058",
+    "customer_name": "Rahul Verma",
+    "age": 44,
+    "gender": "Male",
+    "city": "Delhi",
+    "state": "Delhi",
+    "occupation": "Retired",
+    "annual_income": 1890000,
+    "registration_date": {
+      "$date": "2022-11-18T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST059",
+    "customer_name": "Kavya Rao",
+    "age": 53,
+    "gender": "Female",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "occupation": "Retired",
+    "annual_income": 1330000,
+    "registration_date": {
+      "$date": "2023-12-15T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST060",
+    "customer_name": "Rahul Rao",
+    "age": 33,
+    "gender": "Male",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "occupation": "Self-employed",
+    "annual_income": 1870000,
+    "registration_date": {
+      "$date": "2023-08-06T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST061",
+    "customer_name": "Ananya Singh",
+    "age": 56,
+    "gender": "Female",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "occupation": "Retired",
+    "annual_income": 830000,
+    "registration_date": {
+      "$date": "2023-03-17T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST062",
+    "customer_name": "Aditi Patel",
+    "age": 49,
+    "gender": "Female",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "occupation": "Business",
+    "annual_income": 2330000,
+    "registration_date": {
+      "$date": "2022-06-23T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST063",
+    "customer_name": "Tara Joshi",
+    "age": 53,
+    "gender": "Female",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "occupation": "Salaried",
+    "annual_income": 2390000,
+    "registration_date": {
+      "$date": "2022-08-29T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST064",
+    "customer_name": "Arjun Gupta",
+    "age": 72,
+    "gender": "Male",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "occupation": "Salaried",
+    "annual_income": 410000,
+    "registration_date": {
+      "$date": "2022-09-08T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST065",
+    "customer_name": "Rahul Yadav",
+    "age": 50,
+    "gender": "Male",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "occupation": "Self-employed",
+    "annual_income": 2130000,
+    "registration_date": {
+      "$date": "2023-12-15T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST066",
+    "customer_name": "Meera Gupta",
+    "age": 46,
+    "gender": "Female",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "occupation": "Salaried",
+    "annual_income": 2220000,
+    "registration_date": {
+      "$date": "2022-04-20T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST067",
+    "customer_name": "Dev Mehta",
+    "age": 32,
+    "gender": "Male",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "occupation": "Salaried",
+    "annual_income": 1720000,
+    "registration_date": {
+      "$date": "2022-09-13T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST068",
+    "customer_name": "Aditi Shah",
+    "age": 29,
+    "gender": "Female",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "occupation": "Retired",
+    "annual_income": 2230000,
+    "registration_date": {
+      "$date": "2023-03-30T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST069",
+    "customer_name": "Aditi Mehta",
+    "age": 31,
+    "gender": "Female",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "occupation": "Retired",
+    "annual_income": 2220000,
+    "registration_date": {
+      "$date": "2022-09-11T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST070",
+    "customer_name": "Meera Singh",
+    "age": 61,
+    "gender": "Female",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "occupation": "Business",
+    "annual_income": 490000,
+    "registration_date": {
+      "$date": "2022-10-20T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST071",
+    "customer_name": "Riya Shah",
+    "age": 42,
+    "gender": "Female",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "occupation": "Salaried",
+    "annual_income": 650000,
+    "registration_date": {
+      "$date": "2022-06-04T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST072",
+    "customer_name": "Isha Patel",
+    "age": 65,
+    "gender": "Female",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "occupation": "Salaried",
+    "annual_income": 1360000,
+    "registration_date": {
+      "$date": "2023-02-22T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST073",
+    "customer_name": "Ananya Patel",
+    "age": 47,
+    "gender": "Female",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "occupation": "Business",
+    "annual_income": 1290000,
+    "registration_date": {
+      "$date": "2023-08-22T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST074",
+    "customer_name": "Ananya Joshi",
+    "age": 51,
+    "gender": "Female",
+    "city": "Delhi",
+    "state": "Delhi",
+    "occupation": "Retired",
+    "annual_income": 2220000,
+    "registration_date": {
+      "$date": "2023-02-04T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST075",
+    "customer_name": "Arjun Singh",
+    "age": 52,
+    "gender": "Male",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "occupation": "Business",
+    "annual_income": 1540000,
+    "registration_date": {
+      "$date": "2022-01-30T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST076",
+    "customer_name": "Sanya Gupta",
+    "age": 63,
+    "gender": "Female",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "occupation": "Business",
+    "annual_income": 620000,
+    "registration_date": {
+      "$date": "2023-09-30T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST077",
+    "customer_name": "Tara Sharma",
+    "age": 58,
+    "gender": "Female",
+    "city": "Delhi",
+    "state": "Delhi",
+    "occupation": "Salaried",
+    "annual_income": 1940000,
+    "registration_date": {
+      "$date": "2023-03-15T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST078",
+    "customer_name": "Ananya Singh",
+    "age": 32,
+    "gender": "Female",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "occupation": "Business",
+    "annual_income": 1130000,
+    "registration_date": {
+      "$date": "2022-08-05T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST079",
+    "customer_name": "Sanya Singh",
+    "age": 42,
+    "gender": "Female",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "occupation": "Business",
+    "annual_income": 940000,
+    "registration_date": {
+      "$date": "2022-03-25T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST080",
+    "customer_name": "Dev Sharma",
+    "age": 68,
+    "gender": "Male",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "occupation": "Retired",
+    "annual_income": 870000,
+    "registration_date": {
+      "$date": "2023-10-28T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST081",
+    "customer_name": "Aarav Patel",
+    "age": 69,
+    "gender": "Male",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "occupation": "Self-employed",
+    "annual_income": 2440000,
+    "registration_date": {
+      "$date": "2022-01-21T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST082",
+    "customer_name": "Kunal Verma",
+    "age": 29,
+    "gender": "Male",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "occupation": "Self-employed",
+    "annual_income": 1490000,
+    "registration_date": {
+      "$date": "2023-12-18T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST083",
+    "customer_name": "Tara Yadav",
+    "age": 31,
+    "gender": "Female",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "occupation": "Salaried",
+    "annual_income": 2290000,
+    "registration_date": {
+      "$date": "2022-06-17T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST084",
+    "customer_name": "Aarav Singh",
+    "age": 58,
+    "gender": "Male",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "occupation": "Business",
+    "annual_income": 1310000,
+    "registration_date": {
+      "$date": "2022-07-23T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST085",
+    "customer_name": "Kabir Yadav",
+    "age": 27,
+    "gender": "Male",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "occupation": "Salaried",
+    "annual_income": 2330000,
+    "registration_date": {
+      "$date": "2023-08-03T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST086",
+    "customer_name": "Sanya Joshi",
+    "age": 55,
+    "gender": "Female",
+    "city": "Delhi",
+    "state": "Delhi",
+    "occupation": "Salaried",
+    "annual_income": 1590000,
+    "registration_date": {
+      "$date": "2023-10-26T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST087",
+    "customer_name": "Rahul Mehta",
+    "age": 75,
+    "gender": "Male",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "occupation": "Salaried",
+    "annual_income": 1400000,
+    "registration_date": {
+      "$date": "2023-01-06T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST088",
+    "customer_name": "Aditya Shah",
+    "age": 48,
+    "gender": "Male",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "occupation": "Retired",
+    "annual_income": 1870000,
+    "registration_date": {
+      "$date": "2023-07-06T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST089",
+    "customer_name": "Tara Singh",
+    "age": 48,
+    "gender": "Female",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "occupation": "Retired",
+    "annual_income": 2480000,
+    "registration_date": {
+      "$date": "2022-09-09T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST090",
+    "customer_name": "Meera Mehta",
+    "age": 49,
+    "gender": "Female",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "occupation": "Business",
+    "annual_income": 1160000,
+    "registration_date": {
+      "$date": "2022-01-30T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST091",
+    "customer_name": "Aditi Patel",
+    "age": 32,
+    "gender": "Female",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "occupation": "Retired",
+    "annual_income": 2340000,
+    "registration_date": {
+      "$date": "2022-09-22T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST092",
+    "customer_name": "Kavya Shah",
+    "age": 59,
+    "gender": "Female",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "occupation": "Salaried",
+    "annual_income": 1620000,
+    "registration_date": {
+      "$date": "2022-07-15T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST093",
+    "customer_name": "Rahul Mehta",
+    "age": 67,
+    "gender": "Male",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "occupation": "Self-employed",
+    "annual_income": 2060000,
+    "registration_date": {
+      "$date": "2023-05-03T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST094",
+    "customer_name": "Ananya Verma",
+    "age": 71,
+    "gender": "Female",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "occupation": "Retired",
+    "annual_income": 860000,
+    "registration_date": {
+      "$date": "2023-02-19T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST095",
+    "customer_name": "Tara Joshi",
+    "age": 63,
+    "gender": "Female",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "occupation": "Business",
+    "annual_income": 1710000,
+    "registration_date": {
+      "$date": "2023-06-28T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST096",
+    "customer_name": "Neha Joshi",
+    "age": 68,
+    "gender": "Female",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "occupation": "Retired",
+    "annual_income": 2090000,
+    "registration_date": {
+      "$date": "2023-04-10T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST097",
+    "customer_name": "Meera Verma",
+    "age": 37,
+    "gender": "Female",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "occupation": "Self-employed",
+    "annual_income": 1100000,
+    "registration_date": {
+      "$date": "2022-05-03T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST098",
+    "customer_name": "Kunal Singh",
+    "age": 34,
+    "gender": "Male",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "occupation": "Retired",
+    "annual_income": 550000,
+    "registration_date": {
+      "$date": "2022-07-18T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST099",
+    "customer_name": "Aditya Singh",
+    "age": 44,
+    "gender": "Male",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "occupation": "Salaried",
+    "annual_income": 2110000,
+    "registration_date": {
+      "$date": "2023-07-01T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST100",
+    "customer_name": "Ananya Shah",
+    "age": 23,
+    "gender": "Female",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "occupation": "Retired",
+    "annual_income": 2080000,
+    "registration_date": {
+      "$date": "2022-05-10T00:00:00Z"
+    }
+  },
+  {
+    "customer_id": "CUST001",
+    "customer_name": "Kabir Patel",
+    "age": 68,
+    "gender": "Male",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "occupation": "Self-employed",
+    "annual_income": 650000,
+    "registration_date": {
+      "$date": "2022-04-15T00:00:00Z"
+    }
+  }
+]

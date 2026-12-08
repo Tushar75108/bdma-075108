@@ -1,0 +1,62 @@
+[
+  {
+    "claim_id": "CLM049",
+    "claim_amount": 150000,
+    "approved_amount": 149000,
+    "claim_status": "Approved"
+  },
+  {
+    "claim_id": "CLM286",
+    "claim_amount": 150000,
+    "approved_amount": 105000,
+    "claim_status": "Settled"
+  },
+  {
+    "claim_id": "CLM023",
+    "claim_amount": 149000,
+    "approved_amount": 0,
+    "claim_status": "Rejected"
+  },
+  {
+    "claim_id": "CLM071",
+    "claim_amount": 149000,
+    "approved_amount": 123300,
+    "claim_status": "Settled"
+  },
+  {
+    "claim_id": "CLM089",
+    "claim_amount": 149000,
+    "approved_amount": 126100,
+    "claim_status": "Settled"
+  },
+  {
+    "claim_id": "CLM196",
+    "claim_amount": 149000,
+    "approved_amount": 139200,
+    "claim_status": "Approved"
+  },
+  {
+    "claim_id": "CLM179",
+    "claim_amount": 148000,
+    "approved_amount": 0,
+    "claim_status": "Rejected"
+  },
+  {
+    "claim_id": "CLM298",
+    "claim_amount": 148000,
+    "approved_amount": 0,
+    "claim_status": "Rejected"
+  },
+  {
+    "claim_id": "CLM070",
+    "claim_amount": 147000,
+    "approved_amount": 120200,
+    "claim_status": "Settled"
+  },
+  {
+    "claim_id": "CLM166",
+    "claim_amount": 147000,
+    "approved_amount": 126600,
+    "claim_status": "Settled"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "hospital_id": "HOSP013",
+    "hospital_name": "Bengaluru Silver Oak Hospital 13",
+    "city": "Bengaluru",
+    "network_status": "Non-Network",
+    "settled_claims": 13,
+    "total_expenditure": 809900
+  },
+  {
+    "hospital_id": "HOSP028",
+    "hospital_name": "Jaipur Lotus Hospital 28",
+    "city": "Jaipur",
+    "network_status": "Non-Network",
+    "settled_claims": 10,
+    "total_expenditure": 686800
+  },
+  {
+    "hospital_id": "HOSP021",
+    "hospital_name": "Bengaluru Lotus Hospital 21",
+    "city": "Bengaluru",
+    "network_status": "Non-Network",
+    "settled_claims": 9,
+    "total_expenditure": 657800
+  },
+  {
+    "hospital_id": "HOSP019",
+    "hospital_name": "Pune Sunrise Hospital 19",
+    "city": "Pune",
+    "network_status": "Network",
+    "settled_claims": 7,
+    "total_expenditure": 543000
+  },
+  {
+    "hospital_id": "HOSP009",
+    "hospital_name": "Delhi Lotus Hospital 09",
+    "city": "Delhi",
+    "network_status": "Network",
+    "settled_claims": 7,
+    "total_expenditure": 522100
+  }
+]

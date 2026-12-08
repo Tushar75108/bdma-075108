@@ -1,0 +1,17 @@
+[
+  {
+    "reason": "Policy exclusion",
+    "rejected_claims": 12,
+    "total_rejected_amount": 1022000
+  },
+  {
+    "reason": "Non-covered treatment",
+    "rejected_claims": 10,
+    "total_rejected_amount": 574000
+  },
+  {
+    "reason": "Incomplete documentation",
+    "rejected_claims": 8,
+    "total_rejected_amount": 733000
+  }
+]

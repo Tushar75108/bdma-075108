@@ -1,0 +1,50 @@
+[
+  {
+    "city": "Mumbai",
+    "settled_claims": 44,
+    "total_expenditure": 2752000,
+    "average_claim": 62545.45
+  },
+  {
+    "city": "Bengaluru",
+    "settled_claims": 40,
+    "total_expenditure": 2705500,
+    "average_claim": 67637.5
+  },
+  {
+    "city": "Ahmedabad",
+    "settled_claims": 24,
+    "total_expenditure": 1659800,
+    "average_claim": 69158.33
+  },
+  {
+    "city": "Lucknow",
+    "settled_claims": 24,
+    "total_expenditure": 1519300,
+    "average_claim": 63304.17
+  },
+  {
+    "city": "Hyderabad",
+    "settled_claims": 15,
+    "total_expenditure": 1066200,
+    "average_claim": 71080.0
+  },
+  {
+    "city": "Jaipur",
+    "settled_claims": 11,
+    "total_expenditure": 850300,
+    "average_claim": 77300.0
+  },
+  {
+    "city": "Delhi",
+    "settled_claims": 12,
+    "total_expenditure": 607700,
+    "average_claim": 50641.67
+  },
+  {
+    "city": "Pune",
+    "settled_claims": 10,
+    "total_expenditure": 558200,
+    "average_claim": 55820.0
+  }
+]

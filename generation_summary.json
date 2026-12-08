@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "as_of": "2025-12-31",
+  "baseline_counts": {
+    "customers": 100,
+    "policies": 120,
+    "hospitals": 30,
+    "claims": 300
+  },
+  "raw_counts": {
+    "customers": 101,
+    "policies": 120,
+    "hospitals": 30,
+    "claims": 302
+  },
+  "baseline_claim_statuses": {
+    "Pending": 30,
+    "Settled": 180,
+    "Rejected": 30,
+    "Approved": 60
+  },
+  "injected_anomalies": 18
+}
