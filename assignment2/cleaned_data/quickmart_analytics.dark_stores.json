@@ -1,0 +1,180 @@
+[{
+  "_id": {
+    "$oid": "6b185cb3bdf6a258a8492a66"
+  },
+  "store_id": "ST01",
+  "store_name": "QuickMart Dwarka",
+  "city": "Delhi",
+  "zone": "Dwarka",
+  "storage_capacity": 1976,
+  "employee_count": 11,
+  "delivery_partner_count": 23,
+  "operating_since": {
+    "$date": "2023-01-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cb3bdf6a258a8492a67"
+  },
+  "store_id": "ST02",
+  "store_name": "QuickMart Rohini",
+  "city": "Delhi",
+  "zone": "Rohini",
+  "storage_capacity": 3303,
+  "employee_count": 12,
+  "delivery_partner_count": 9,
+  "operating_since": {
+    "$date": "2024-03-04T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cb3bdf6a258a8492a68"
+  },
+  "store_id": "ST03",
+  "store_name": "QuickMart Saket",
+  "city": "Delhi",
+  "zone": "Saket",
+  "storage_capacity": 2366,
+  "employee_count": 24,
+  "delivery_partner_count": 20,
+  "operating_since": {
+    "$date": "2024-05-04T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cb3bdf6a258a8492a69"
+  },
+  "store_id": "ST04",
+  "store_name": "QuickMart Sector 29",
+  "city": "Gurugram",
+  "zone": "Sector 29",
+  "storage_capacity": 1576,
+  "employee_count": 18,
+  "delivery_partner_count": 16,
+  "operating_since": {
+    "$date": "2023-06-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cb3bdf6a258a8492a6a"
+  },
+  "store_id": "ST05",
+  "store_name": "QuickMart Sector 56",
+  "city": "Gurugram",
+  "zone": "Sector 56",
+  "storage_capacity": 1837,
+  "employee_count": 19,
+  "delivery_partner_count": 14,
+  "operating_since": {
+    "$date": "2023-04-24T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cb3bdf6a258a8492a6b"
+  },
+  "store_id": "ST06",
+  "store_name": "QuickMart Sohna Road",
+  "city": "Gurugram",
+  "zone": "Sohna Road",
+  "storage_capacity": 2058,
+  "employee_count": 19,
+  "delivery_partner_count": 8,
+  "operating_since": {
+    "$date": "2024-02-29T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cb3bdf6a258a8492a6c"
+  },
+  "store_id": "ST07",
+  "store_name": "QuickMart Sector 18",
+  "city": "Noida",
+  "zone": "Sector 18",
+  "storage_capacity": 1712,
+  "employee_count": 12,
+  "delivery_partner_count": 18,
+  "operating_since": {
+    "$date": "2024-09-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cb3bdf6a258a8492a6d"
+  },
+  "store_id": "ST08",
+  "store_name": "QuickMart Sector 62",
+  "city": "Noida",
+  "zone": "Sector 62",
+  "storage_capacity": 2718,
+  "employee_count": 18,
+  "delivery_partner_count": 20,
+  "operating_since": {
+    "$date": "2025-02-12T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cb3bdf6a258a8492a6e"
+  },
+  "store_id": "ST09",
+  "store_name": "QuickMart Sector 137",
+  "city": "Noida",
+  "zone": "Sector 137",
+  "storage_capacity": 1757,
+  "employee_count": 16,
+  "delivery_partner_count": 14,
+  "operating_since": {
+    "$date": "2023-10-25T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cb3bdf6a258a8492a6f"
+  },
+  "store_id": "ST10",
+  "store_name": "QuickMart Indiranagar",
+  "city": "Bengaluru",
+  "zone": "Indiranagar",
+  "storage_capacity": 1991,
+  "employee_count": 25,
+  "delivery_partner_count": 18,
+  "operating_since": {
+    "$date": "2023-11-27T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cb3bdf6a258a8492a70"
+  },
+  "store_id": "ST11",
+  "store_name": "QuickMart Whitefield",
+  "city": "Bengaluru",
+  "zone": "Whitefield",
+  "storage_capacity": 3188,
+  "employee_count": 21,
+  "delivery_partner_count": 11,
+  "operating_since": {
+    "$date": "2024-03-19T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cb3bdf6a258a8492a71"
+  },
+  "store_id": "ST12",
+  "store_name": "QuickMart HSR Layout",
+  "city": "Bengaluru",
+  "zone": "HSR Layout",
+  "storage_capacity": 1694,
+  "employee_count": 25,
+  "delivery_partner_count": 8,
+  "operating_since": {
+    "$date": "2023-04-26T00:00:00.000Z"
+  }
+}]

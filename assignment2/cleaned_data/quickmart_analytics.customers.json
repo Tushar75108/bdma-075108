@@ -1,0 +1,4200 @@
+[{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a73"
+  },
+  "customer_id": "CUST0001",
+  "customer_name": "Synthetic Customer 001",
+  "age": 45,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-06-10T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a74"
+  },
+  "customer_id": "CUST0002",
+  "customer_name": "Synthetic Customer 002",
+  "age": 60,
+  "city": "Gurugram",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-11-19T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a75"
+  },
+  "customer_id": "CUST0003",
+  "customer_name": "Synthetic Customer 003",
+  "age": 72,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-12-19T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a76"
+  },
+  "customer_id": "CUST0004",
+  "customer_name": "Synthetic Customer 004",
+  "age": 62,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-03-26T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a77"
+  },
+  "customer_id": "CUST0005",
+  "customer_name": "Synthetic Customer 005",
+  "age": 35,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-11-11T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a78"
+  },
+  "customer_id": "CUST0006",
+  "customer_name": "Synthetic Customer 006",
+  "age": 60,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-02-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a79"
+  },
+  "customer_id": "CUST0007",
+  "customer_name": "Synthetic Customer 007",
+  "age": 52,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-04-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a7a"
+  },
+  "customer_id": "CUST0008",
+  "customer_name": "Synthetic Customer 008",
+  "age": 30,
+  "city": "Bengaluru",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-05-26T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a7b"
+  },
+  "customer_id": "CUST0009",
+  "customer_name": "Synthetic Customer 009",
+  "age": 56,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-04-19T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a7c"
+  },
+  "customer_id": "CUST0010",
+  "customer_name": "Synthetic Customer 010",
+  "age": 57,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-03-12T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a7d"
+  },
+  "customer_id": "CUST0011",
+  "customer_name": "Synthetic Customer 011",
+  "age": 38,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-04-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a7e"
+  },
+  "customer_id": "CUST0012",
+  "customer_name": "Synthetic Customer 012",
+  "age": 25,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-01-06T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a7f"
+  },
+  "customer_id": "CUST0013",
+  "customer_name": "Synthetic Customer 013",
+  "age": 25,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-04-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a80"
+  },
+  "customer_id": "CUST0014",
+  "customer_name": "Synthetic Customer 014",
+  "age": 54,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-09-08T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a81"
+  },
+  "customer_id": "CUST0015",
+  "customer_name": "Synthetic Customer 015",
+  "age": 62,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-01-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a82"
+  },
+  "customer_id": "CUST0016",
+  "customer_name": "Synthetic Customer 016",
+  "age": 38,
+  "city": "Bengaluru",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-01-20T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a83"
+  },
+  "customer_id": "CUST0017",
+  "customer_name": "Synthetic Customer 017",
+  "age": 67,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-07-19T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a84"
+  },
+  "customer_id": "CUST0018",
+  "customer_name": "Synthetic Customer 018",
+  "age": 18,
+  "city": "Gurugram",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-07-24T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a85"
+  },
+  "customer_id": "CUST0019",
+  "customer_name": "Synthetic Customer 019",
+  "age": 29,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-03-15T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a86"
+  },
+  "customer_id": "CUST0020",
+  "customer_name": "Synthetic Customer 020",
+  "age": 49,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-02-11T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a87"
+  },
+  "customer_id": "CUST0021",
+  "customer_name": "Synthetic Customer 021",
+  "age": 50,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-12-23T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a88"
+  },
+  "customer_id": "CUST0022",
+  "customer_name": "Synthetic Customer 022",
+  "age": 42,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-01-19T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a89"
+  },
+  "customer_id": "CUST0023",
+  "customer_name": "Synthetic Customer 023",
+  "age": 72,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-12-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a8a"
+  },
+  "customer_id": "CUST0024",
+  "customer_name": "Synthetic Customer 024",
+  "age": 41,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-03-19T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a8b"
+  },
+  "customer_id": "CUST0025",
+  "customer_name": "Synthetic Customer 025",
+  "age": 54,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-07-31T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a8c"
+  },
+  "customer_id": "CUST0026",
+  "customer_name": "Synthetic Customer 026",
+  "age": 50,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-09-19T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a8d"
+  },
+  "customer_id": "CUST0027",
+  "customer_name": "Synthetic Customer 027",
+  "age": 69,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-04-04T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a8e"
+  },
+  "customer_id": "CUST0028",
+  "customer_name": "Synthetic Customer 028",
+  "age": 30,
+  "city": "Bengaluru",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-09-09T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a8f"
+  },
+  "customer_id": "CUST0029",
+  "customer_name": "Synthetic Customer 029",
+  "age": 45,
+  "city": "Delhi",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-12-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a90"
+  },
+  "customer_id": "CUST0030",
+  "customer_name": "Synthetic Customer 030",
+  "age": 65,
+  "city": "Gurugram",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-01-07T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a91"
+  },
+  "customer_id": "CUST0031",
+  "customer_name": "Synthetic Customer 031",
+  "age": 40,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-03-25T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a92"
+  },
+  "customer_id": "CUST0032",
+  "customer_name": "Synthetic Customer 032",
+  "age": 27,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-09-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a93"
+  },
+  "customer_id": "CUST0033",
+  "customer_name": "Synthetic Customer 033",
+  "age": 49,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-01-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a94"
+  },
+  "customer_id": "CUST0034",
+  "customer_name": "Synthetic Customer 034",
+  "age": 68,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-09-09T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a95"
+  },
+  "customer_id": "CUST0035",
+  "customer_name": "Synthetic Customer 035",
+  "age": 31,
+  "city": "Noida",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-07-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a96"
+  },
+  "customer_id": "CUST0036",
+  "customer_name": "Synthetic Customer 036",
+  "age": 61,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-11-21T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a97"
+  },
+  "customer_id": "CUST0037",
+  "customer_name": "Synthetic Customer 037",
+  "age": 48,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-01-13T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a98"
+  },
+  "customer_id": "CUST0038",
+  "customer_name": "Synthetic Customer 038",
+  "age": 59,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-04-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a99"
+  },
+  "customer_id": "CUST0039",
+  "customer_name": "Synthetic Customer 039",
+  "age": 61,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-08-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a9a"
+  },
+  "customer_id": "CUST0040",
+  "customer_name": "Synthetic Customer 040",
+  "age": 37,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-03-15T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a9b"
+  },
+  "customer_id": "CUST0041",
+  "customer_name": "Synthetic Customer 041",
+  "age": 69,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-11-30T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a9c"
+  },
+  "customer_id": "CUST0042",
+  "customer_name": "Synthetic Customer 042",
+  "age": 50,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-07-11T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a9d"
+  },
+  "customer_id": "CUST0043",
+  "customer_name": "Synthetic Customer 043",
+  "age": 51,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-12-17T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a9e"
+  },
+  "customer_id": "CUST0044",
+  "customer_name": "Synthetic Customer 044",
+  "age": 39,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-06-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492a9f"
+  },
+  "customer_id": "CUST0045",
+  "customer_name": "Synthetic Customer 045",
+  "age": 65,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-10-06T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aa0"
+  },
+  "customer_id": "CUST0046",
+  "customer_name": "Synthetic Customer 046",
+  "age": 28,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-07-04T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aa1"
+  },
+  "customer_id": "CUST0047",
+  "customer_name": "Synthetic Customer 047",
+  "age": 25,
+  "city": "Noida",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-10-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aa2"
+  },
+  "customer_id": "CUST0048",
+  "customer_name": "Synthetic Customer 048",
+  "age": 45,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-07-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aa3"
+  },
+  "customer_id": "CUST0049",
+  "customer_name": "Synthetic Customer 049",
+  "age": 22,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-01-10T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aa4"
+  },
+  "customer_id": "CUST0050",
+  "customer_name": "Synthetic Customer 050",
+  "age": 47,
+  "city": "Gurugram",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-12-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aa5"
+  },
+  "customer_id": "CUST0051",
+  "customer_name": "Synthetic Customer 051",
+  "age": 19,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-03-29T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aa6"
+  },
+  "customer_id": "CUST0052",
+  "customer_name": "Synthetic Customer 052",
+  "age": 63,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-02-16T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aa7"
+  },
+  "customer_id": "CUST0053",
+  "customer_name": "Synthetic Customer 053",
+  "age": 25,
+  "city": "Delhi",
+  "customer_segment": "Premium",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-03-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aa8"
+  },
+  "customer_id": "CUST0054",
+  "customer_name": "Synthetic Customer 054",
+  "age": 40,
+  "city": "Gurugram",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-07-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aa9"
+  },
+  "customer_id": "CUST0055",
+  "customer_name": "Synthetic Customer 055",
+  "age": 22,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-12-19T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aaa"
+  },
+  "customer_id": "CUST0056",
+  "customer_name": "Synthetic Customer 056",
+  "age": 58,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-04-27T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aab"
+  },
+  "customer_id": "CUST0057",
+  "customer_name": "Synthetic Customer 057",
+  "age": 34,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-01-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aac"
+  },
+  "customer_id": "CUST0058",
+  "customer_name": "Synthetic Customer 058",
+  "age": 66,
+  "city": "Gurugram",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-01-17T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aad"
+  },
+  "customer_id": "CUST0059",
+  "customer_name": "Synthetic Customer 059",
+  "age": 46,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-06-13T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aae"
+  },
+  "customer_id": "CUST0060",
+  "customer_name": "Synthetic Customer 060",
+  "age": 24,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-10-31T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aaf"
+  },
+  "customer_id": "CUST0061",
+  "customer_name": "Synthetic Customer 061",
+  "age": 58,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-09-03T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ab0"
+  },
+  "customer_id": "CUST0062",
+  "customer_name": "Synthetic Customer 062",
+  "age": 66,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-06-04T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ab1"
+  },
+  "customer_id": "CUST0063",
+  "customer_name": "Synthetic Customer 063",
+  "age": 60,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-07-31T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ab2"
+  },
+  "customer_id": "CUST0064",
+  "customer_name": "Synthetic Customer 064",
+  "age": 28,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-01-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ab3"
+  },
+  "customer_id": "CUST0065",
+  "customer_name": "Synthetic Customer 065",
+  "age": 24,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-06-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ab4"
+  },
+  "customer_id": "CUST0066",
+  "customer_name": "Synthetic Customer 066",
+  "age": 62,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-11-10T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ab5"
+  },
+  "customer_id": "CUST0067",
+  "customer_name": "Synthetic Customer 067",
+  "age": 21,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-09-11T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ab6"
+  },
+  "customer_id": "CUST0068",
+  "customer_name": "Synthetic Customer 068",
+  "age": 63,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-11-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ab7"
+  },
+  "customer_id": "CUST0069",
+  "customer_name": "Synthetic Customer 069",
+  "age": 27,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-11-09T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ab8"
+  },
+  "customer_id": "CUST0070",
+  "customer_name": "Synthetic Customer 070",
+  "age": 45,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-10-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ab9"
+  },
+  "customer_id": "CUST0071",
+  "customer_name": "Synthetic Customer 071",
+  "age": 41,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-06-23T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aba"
+  },
+  "customer_id": "CUST0072",
+  "customer_name": "Synthetic Customer 072",
+  "age": 20,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-09-26T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492abb"
+  },
+  "customer_id": "CUST0073",
+  "customer_name": "Synthetic Customer 073",
+  "age": 49,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-01-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492abc"
+  },
+  "customer_id": "CUST0074",
+  "customer_name": "Synthetic Customer 074",
+  "age": 72,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-08-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492abd"
+  },
+  "customer_id": "CUST0075",
+  "customer_name": "Synthetic Customer 075",
+  "age": 72,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-02-25T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492abe"
+  },
+  "customer_id": "CUST0076",
+  "customer_name": "Synthetic Customer 076",
+  "age": 63,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-01-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492abf"
+  },
+  "customer_id": "CUST0077",
+  "customer_name": "Synthetic Customer 077",
+  "age": 31,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-01-07T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ac0"
+  },
+  "customer_id": "CUST0078",
+  "customer_name": "Synthetic Customer 078",
+  "age": 51,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-11-10T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ac1"
+  },
+  "customer_id": "CUST0079",
+  "customer_name": "Synthetic Customer 079",
+  "age": 66,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-08-17T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ac2"
+  },
+  "customer_id": "CUST0080",
+  "customer_name": "Synthetic Customer 080",
+  "age": 23,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-11-26T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ac3"
+  },
+  "customer_id": "CUST0081",
+  "customer_name": "Synthetic Customer 081",
+  "age": 21,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-06-30T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ac4"
+  },
+  "customer_id": "CUST0082",
+  "customer_name": "Synthetic Customer 082",
+  "age": 45,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-12-19T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ac5"
+  },
+  "customer_id": "CUST0083",
+  "customer_name": "Synthetic Customer 083",
+  "age": 30,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-11-25T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ac6"
+  },
+  "customer_id": "CUST0084",
+  "customer_name": "Synthetic Customer 084",
+  "age": 41,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-06-16T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ac7"
+  },
+  "customer_id": "CUST0085",
+  "customer_name": "Synthetic Customer 085",
+  "age": 18,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-05-12T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ac8"
+  },
+  "customer_id": "CUST0086",
+  "customer_name": "Synthetic Customer 086",
+  "age": 55,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-05-26T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ac9"
+  },
+  "customer_id": "CUST0087",
+  "customer_name": "Synthetic Customer 087",
+  "age": 44,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-11-06T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aca"
+  },
+  "customer_id": "CUST0088",
+  "customer_name": "Synthetic Customer 088",
+  "age": 68,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-08-07T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492acb"
+  },
+  "customer_id": "CUST0089",
+  "customer_name": "Synthetic Customer 089",
+  "age": 27,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-07-25T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492acc"
+  },
+  "customer_id": "CUST0090",
+  "customer_name": "Synthetic Customer 090",
+  "age": 55,
+  "city": "Gurugram",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-06-03T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492acd"
+  },
+  "customer_id": "CUST0091",
+  "customer_name": "Synthetic Customer 091",
+  "age": 22,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-12-17T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ace"
+  },
+  "customer_id": "CUST0092",
+  "customer_name": "Synthetic Customer 092",
+  "age": 60,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-05-20T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492acf"
+  },
+  "customer_id": "CUST0093",
+  "customer_name": "Synthetic Customer 093",
+  "age": 62,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-11-19T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ad0"
+  },
+  "customer_id": "CUST0094",
+  "customer_name": "Synthetic Customer 094",
+  "age": 26,
+  "city": "Gurugram",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-08-20T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ad1"
+  },
+  "customer_id": "CUST0095",
+  "customer_name": "Synthetic Customer 095",
+  "age": 24,
+  "city": "Noida",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-01-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ad2"
+  },
+  "customer_id": "CUST0096",
+  "customer_name": "Synthetic Customer 096",
+  "age": 57,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-05-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ad3"
+  },
+  "customer_id": "CUST0097",
+  "customer_name": "Synthetic Customer 097",
+  "age": 33,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-11-15T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ad4"
+  },
+  "customer_id": "CUST0098",
+  "customer_name": "Synthetic Customer 098",
+  "age": 58,
+  "city": "Gurugram",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-09-07T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ad5"
+  },
+  "customer_id": "CUST0099",
+  "customer_name": "Synthetic Customer 099",
+  "age": 34,
+  "city": "Noida",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-07-06T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ad6"
+  },
+  "customer_id": "CUST0100",
+  "customer_name": "Synthetic Customer 100",
+  "age": 55,
+  "city": "Bengaluru",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-05-11T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ad7"
+  },
+  "customer_id": "CUST0101",
+  "customer_name": "Synthetic Customer 101",
+  "age": 24,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-01-31T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ad8"
+  },
+  "customer_id": "CUST0102",
+  "customer_name": "Synthetic Customer 102",
+  "age": 38,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-04-12T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ad9"
+  },
+  "customer_id": "CUST0103",
+  "customer_name": "Synthetic Customer 103",
+  "age": 19,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-03-26T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ada"
+  },
+  "customer_id": "CUST0104",
+  "customer_name": "Synthetic Customer 104",
+  "age": 64,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-08-24T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492adb"
+  },
+  "customer_id": "CUST0105",
+  "customer_name": "Synthetic Customer 105",
+  "age": 48,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-07-12T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492adc"
+  },
+  "customer_id": "CUST0106",
+  "customer_name": "Synthetic Customer 106",
+  "age": 62,
+  "city": "Gurugram",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-04-27T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492add"
+  },
+  "customer_id": "CUST0107",
+  "customer_name": "Synthetic Customer 107",
+  "age": 21,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-10-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ade"
+  },
+  "customer_id": "CUST0108",
+  "customer_name": "Synthetic Customer 108",
+  "age": 57,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-10-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492adf"
+  },
+  "customer_id": "CUST0109",
+  "customer_name": "Synthetic Customer 109",
+  "age": 34,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-05-30T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ae0"
+  },
+  "customer_id": "CUST0110",
+  "customer_name": "Synthetic Customer 110",
+  "age": 54,
+  "city": "Gurugram",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-06-25T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ae1"
+  },
+  "customer_id": "CUST0111",
+  "customer_name": "Synthetic Customer 111",
+  "age": 69,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-01-25T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ae2"
+  },
+  "customer_id": "CUST0112",
+  "customer_name": "Synthetic Customer 112",
+  "age": 37,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-04-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ae3"
+  },
+  "customer_id": "CUST0113",
+  "customer_name": "Synthetic Customer 113",
+  "age": 47,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-12-06T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ae4"
+  },
+  "customer_id": "CUST0114",
+  "customer_name": "Synthetic Customer 114",
+  "age": 27,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-02-21T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ae5"
+  },
+  "customer_id": "CUST0115",
+  "customer_name": "Synthetic Customer 115",
+  "age": 49,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-08-20T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ae6"
+  },
+  "customer_id": "CUST0116",
+  "customer_name": "Synthetic Customer 116",
+  "age": 70,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-04-17T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ae7"
+  },
+  "customer_id": "CUST0117",
+  "customer_name": "Synthetic Customer 117",
+  "age": 40,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-06-07T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ae8"
+  },
+  "customer_id": "CUST0118",
+  "customer_name": "Synthetic Customer 118",
+  "age": 61,
+  "city": "Gurugram",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-01-21T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492ae9"
+  },
+  "customer_id": "CUST0119",
+  "customer_name": "Synthetic Customer 119",
+  "age": 34,
+  "city": "Noida",
+  "customer_segment": "Premium",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-12-12T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aea"
+  },
+  "customer_id": "CUST0120",
+  "customer_name": "Synthetic Customer 120",
+  "age": 21,
+  "city": "Bengaluru",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-12-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aeb"
+  },
+  "customer_id": "CUST0121",
+  "customer_name": "Synthetic Customer 121",
+  "age": 56,
+  "city": "Delhi",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-08-19T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aec"
+  },
+  "customer_id": "CUST0122",
+  "customer_name": "Synthetic Customer 122",
+  "age": 29,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-10-30T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aed"
+  },
+  "customer_id": "CUST0123",
+  "customer_name": "Synthetic Customer 123",
+  "age": 37,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-10-30T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aee"
+  },
+  "customer_id": "CUST0124",
+  "customer_name": "Synthetic Customer 124",
+  "age": 69,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-12-30T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aef"
+  },
+  "customer_id": "CUST0125",
+  "customer_name": "Synthetic Customer 125",
+  "age": 25,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-01-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492af0"
+  },
+  "customer_id": "CUST0126",
+  "customer_name": "Synthetic Customer 126",
+  "age": 35,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-03-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492af1"
+  },
+  "customer_id": "CUST0127",
+  "customer_name": "Synthetic Customer 127",
+  "age": 57,
+  "city": "Noida",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-01-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492af2"
+  },
+  "customer_id": "CUST0128",
+  "customer_name": "Synthetic Customer 128",
+  "age": 43,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-12-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492af3"
+  },
+  "customer_id": "CUST0129",
+  "customer_name": "Synthetic Customer 129",
+  "age": 72,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-01-06T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492af4"
+  },
+  "customer_id": "CUST0130",
+  "customer_name": "Synthetic Customer 130",
+  "age": 42,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-03-29T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492af5"
+  },
+  "customer_id": "CUST0131",
+  "customer_name": "Synthetic Customer 131",
+  "age": 21,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-03-09T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492af6"
+  },
+  "customer_id": "CUST0132",
+  "customer_name": "Synthetic Customer 132",
+  "age": 26,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-04-21T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492af7"
+  },
+  "customer_id": "CUST0133",
+  "customer_name": "Synthetic Customer 133",
+  "age": 52,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-12-09T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492af8"
+  },
+  "customer_id": "CUST0134",
+  "customer_name": "Synthetic Customer 134",
+  "age": 49,
+  "city": "Gurugram",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-11-11T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492af9"
+  },
+  "customer_id": "CUST0135",
+  "customer_name": "Synthetic Customer 135",
+  "age": 43,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-09-13T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492afa"
+  },
+  "customer_id": "CUST0136",
+  "customer_name": "Synthetic Customer 136",
+  "age": 51,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-10-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492afb"
+  },
+  "customer_id": "CUST0137",
+  "customer_name": "Synthetic Customer 137",
+  "age": 20,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-06-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492afc"
+  },
+  "customer_id": "CUST0138",
+  "customer_name": "Synthetic Customer 138",
+  "age": 40,
+  "city": "Gurugram",
+  "customer_segment": "Premium",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-08-17T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492afd"
+  },
+  "customer_id": "CUST0139",
+  "customer_name": "Synthetic Customer 139",
+  "age": 56,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-02-08T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492afe"
+  },
+  "customer_id": "CUST0140",
+  "customer_name": "Synthetic Customer 140",
+  "age": 26,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-12-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492aff"
+  },
+  "customer_id": "CUST0141",
+  "customer_name": "Synthetic Customer 141",
+  "age": 25,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-08-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b00"
+  },
+  "customer_id": "CUST0142",
+  "customer_name": "Synthetic Customer 142",
+  "age": 35,
+  "city": "Gurugram",
+  "customer_segment": "Premium",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-05-26T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b01"
+  },
+  "customer_id": "CUST0143",
+  "customer_name": "Synthetic Customer 143",
+  "age": 66,
+  "city": "Noida",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-08-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b02"
+  },
+  "customer_id": "CUST0144",
+  "customer_name": "Synthetic Customer 144",
+  "age": 29,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-07-10T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b03"
+  },
+  "customer_id": "CUST0145",
+  "customer_name": "Synthetic Customer 145",
+  "age": 75,
+  "city": "Delhi",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-05-25T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b04"
+  },
+  "customer_id": "CUST0146",
+  "customer_name": "Synthetic Customer 146",
+  "age": 40,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-07-25T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b05"
+  },
+  "customer_id": "CUST0147",
+  "customer_name": "Synthetic Customer 147",
+  "age": 56,
+  "city": "Noida",
+  "customer_segment": "Premium",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-02-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b06"
+  },
+  "customer_id": "CUST0148",
+  "customer_name": "Synthetic Customer 148",
+  "age": 57,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-12-09T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b07"
+  },
+  "customer_id": "CUST0149",
+  "customer_name": "Synthetic Customer 149",
+  "age": 60,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-10-06T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b08"
+  },
+  "customer_id": "CUST0150",
+  "customer_name": "Synthetic Customer 150",
+  "age": 36,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-11-08T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b09"
+  },
+  "customer_id": "CUST0151",
+  "customer_name": "Synthetic Customer 151",
+  "age": 18,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-12-08T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b0a"
+  },
+  "customer_id": "CUST0152",
+  "customer_name": "Synthetic Customer 152",
+  "age": 27,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-09-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b0b"
+  },
+  "customer_id": "CUST0153",
+  "customer_name": "Synthetic Customer 153",
+  "age": 64,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-04-29T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b0c"
+  },
+  "customer_id": "CUST0154",
+  "customer_name": "Synthetic Customer 154",
+  "age": 67,
+  "city": "Gurugram",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-01-26T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b0d"
+  },
+  "customer_id": "CUST0155",
+  "customer_name": "Synthetic Customer 155",
+  "age": 69,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-10-15T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b0e"
+  },
+  "customer_id": "CUST0156",
+  "customer_name": "Synthetic Customer 156",
+  "age": 25,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-12-24T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b0f"
+  },
+  "customer_id": "CUST0157",
+  "customer_name": "Synthetic Customer 157",
+  "age": 42,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-02-03T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b10"
+  },
+  "customer_id": "CUST0158",
+  "customer_name": "Synthetic Customer 158",
+  "age": 62,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-03-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b11"
+  },
+  "customer_id": "CUST0159",
+  "customer_name": "Synthetic Customer 159",
+  "age": 65,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-05-15T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b12"
+  },
+  "customer_id": "CUST0160",
+  "customer_name": "Synthetic Customer 160",
+  "age": 35,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-02-19T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b13"
+  },
+  "customer_id": "CUST0161",
+  "customer_name": "Synthetic Customer 161",
+  "age": 50,
+  "city": "Delhi",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-10-06T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b14"
+  },
+  "customer_id": "CUST0162",
+  "customer_name": "Synthetic Customer 162",
+  "age": 34,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-01-08T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b15"
+  },
+  "customer_id": "CUST0163",
+  "customer_name": "Synthetic Customer 163",
+  "age": 26,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-11-29T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b16"
+  },
+  "customer_id": "CUST0164",
+  "customer_name": "Synthetic Customer 164",
+  "age": 40,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-10-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b17"
+  },
+  "customer_id": "CUST0165",
+  "customer_name": "Synthetic Customer 165",
+  "age": 27,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-12-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b18"
+  },
+  "customer_id": "CUST0166",
+  "customer_name": "Synthetic Customer 166",
+  "age": 42,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-01-30T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b19"
+  },
+  "customer_id": "CUST0167",
+  "customer_name": "Synthetic Customer 167",
+  "age": 60,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-12-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b1a"
+  },
+  "customer_id": "CUST0168",
+  "customer_name": "Synthetic Customer 168",
+  "age": 34,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-12-16T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b1b"
+  },
+  "customer_id": "CUST0169",
+  "customer_name": "Synthetic Customer 169",
+  "age": 68,
+  "city": "Delhi",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-11-12T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b1c"
+  },
+  "customer_id": "CUST0170",
+  "customer_name": "Synthetic Customer 170",
+  "age": 39,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-07-03T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b1d"
+  },
+  "customer_id": "CUST0171",
+  "customer_name": "Synthetic Customer 171",
+  "age": 63,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-08-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b1e"
+  },
+  "customer_id": "CUST0172",
+  "customer_name": "Synthetic Customer 172",
+  "age": 67,
+  "city": "Bengaluru",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-01-29T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b1f"
+  },
+  "customer_id": "CUST0173",
+  "customer_name": "Synthetic Customer 173",
+  "age": 26,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-11-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b20"
+  },
+  "customer_id": "CUST0174",
+  "customer_name": "Synthetic Customer 174",
+  "age": 66,
+  "city": "Gurugram",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-06-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b21"
+  },
+  "customer_id": "CUST0175",
+  "customer_name": "Synthetic Customer 175",
+  "age": 46,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-05-27T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b22"
+  },
+  "customer_id": "CUST0176",
+  "customer_name": "Synthetic Customer 176",
+  "age": 31,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-12-19T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b23"
+  },
+  "customer_id": "CUST0177",
+  "customer_name": "Synthetic Customer 177",
+  "age": 39,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-08-15T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b24"
+  },
+  "customer_id": "CUST0178",
+  "customer_name": "Synthetic Customer 178",
+  "age": 67,
+  "city": "Gurugram",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-09-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b25"
+  },
+  "customer_id": "CUST0179",
+  "customer_name": "Synthetic Customer 179",
+  "age": 32,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-12-26T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b26"
+  },
+  "customer_id": "CUST0180",
+  "customer_name": "Synthetic Customer 180",
+  "age": 28,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-07-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b27"
+  },
+  "customer_id": "CUST0181",
+  "customer_name": "Synthetic Customer 181",
+  "age": 72,
+  "city": "Delhi",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-05-31T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b28"
+  },
+  "customer_id": "CUST0182",
+  "customer_name": "Synthetic Customer 182",
+  "age": 42,
+  "city": "Gurugram",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-12-15T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b29"
+  },
+  "customer_id": "CUST0183",
+  "customer_name": "Synthetic Customer 183",
+  "age": 73,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-07-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b2a"
+  },
+  "customer_id": "CUST0184",
+  "customer_name": "Synthetic Customer 184",
+  "age": 67,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-12-24T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b2b"
+  },
+  "customer_id": "CUST0185",
+  "customer_name": "Synthetic Customer 185",
+  "age": 55,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-03-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b2c"
+  },
+  "customer_id": "CUST0186",
+  "customer_name": "Synthetic Customer 186",
+  "age": 25,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-09-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b2d"
+  },
+  "customer_id": "CUST0187",
+  "customer_name": "Synthetic Customer 187",
+  "age": 20,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-05-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b2e"
+  },
+  "customer_id": "CUST0188",
+  "customer_name": "Synthetic Customer 188",
+  "age": 67,
+  "city": "Bengaluru",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-02-24T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b2f"
+  },
+  "customer_id": "CUST0189",
+  "customer_name": "Synthetic Customer 189",
+  "age": 63,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-12-20T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b30"
+  },
+  "customer_id": "CUST0190",
+  "customer_name": "Synthetic Customer 190",
+  "age": 51,
+  "city": "Gurugram",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-12-31T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b31"
+  },
+  "customer_id": "CUST0191",
+  "customer_name": "Synthetic Customer 191",
+  "age": 58,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-10-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b32"
+  },
+  "customer_id": "CUST0192",
+  "customer_name": "Synthetic Customer 192",
+  "age": 66,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-01-24T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b33"
+  },
+  "customer_id": "CUST0193",
+  "customer_name": "Synthetic Customer 193",
+  "age": 23,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-03-17T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b34"
+  },
+  "customer_id": "CUST0194",
+  "customer_name": "Synthetic Customer 194",
+  "age": 22,
+  "city": "Gurugram",
+  "customer_segment": "Premium",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-05-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b35"
+  },
+  "customer_id": "CUST0195",
+  "customer_name": "Synthetic Customer 195",
+  "age": 71,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-11-08T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b36"
+  },
+  "customer_id": "CUST0196",
+  "customer_name": "Synthetic Customer 196",
+  "age": 22,
+  "city": "Bengaluru",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-09-08T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b37"
+  },
+  "customer_id": "CUST0197",
+  "customer_name": "Synthetic Customer 197",
+  "age": 25,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-02-08T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b38"
+  },
+  "customer_id": "CUST0198",
+  "customer_name": "Synthetic Customer 198",
+  "age": 52,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-01-17T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b39"
+  },
+  "customer_id": "CUST0199",
+  "customer_name": "Synthetic Customer 199",
+  "age": 57,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-01-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b3a"
+  },
+  "customer_id": "CUST0200",
+  "customer_name": "Synthetic Customer 200",
+  "age": 42,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-05-08T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b3b"
+  },
+  "customer_id": "CUST0201",
+  "customer_name": "Synthetic Customer 201",
+  "age": 39,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-05-04T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b3c"
+  },
+  "customer_id": "CUST0202",
+  "customer_name": "Synthetic Customer 202",
+  "age": 35,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-05-25T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b3d"
+  },
+  "customer_id": "CUST0203",
+  "customer_name": "Synthetic Customer 203",
+  "age": 37,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-02-20T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b3e"
+  },
+  "customer_id": "CUST0204",
+  "customer_name": "Synthetic Customer 204",
+  "age": 35,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-09-09T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b3f"
+  },
+  "customer_id": "CUST0205",
+  "customer_name": "Synthetic Customer 205",
+  "age": 67,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b40"
+  },
+  "customer_id": "CUST0206",
+  "customer_name": "Synthetic Customer 206",
+  "age": 28,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-12-04T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b41"
+  },
+  "customer_id": "CUST0207",
+  "customer_name": "Synthetic Customer 207",
+  "age": 68,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-08-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b42"
+  },
+  "customer_id": "CUST0208",
+  "customer_name": "Synthetic Customer 208",
+  "age": 74,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-11-12T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b43"
+  },
+  "customer_id": "CUST0209",
+  "customer_name": "Synthetic Customer 209",
+  "age": 37,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-06-15T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b44"
+  },
+  "customer_id": "CUST0210",
+  "customer_name": "Synthetic Customer 210",
+  "age": 64,
+  "city": "Gurugram",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-08-06T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b45"
+  },
+  "customer_id": "CUST0211",
+  "customer_name": "Synthetic Customer 211",
+  "age": 58,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-11-25T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b46"
+  },
+  "customer_id": "CUST0212",
+  "customer_name": "Synthetic Customer 212",
+  "age": 32,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-05-20T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b47"
+  },
+  "customer_id": "CUST0213",
+  "customer_name": "Synthetic Customer 213",
+  "age": 72,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-12-24T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b48"
+  },
+  "customer_id": "CUST0214",
+  "customer_name": "Synthetic Customer 214",
+  "age": 49,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-09-20T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b49"
+  },
+  "customer_id": "CUST0215",
+  "customer_name": "Synthetic Customer 215",
+  "age": 46,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-03-23T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b4a"
+  },
+  "customer_id": "CUST0216",
+  "customer_name": "Synthetic Customer 216",
+  "age": 67,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-09-29T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b4b"
+  },
+  "customer_id": "CUST0217",
+  "customer_name": "Synthetic Customer 217",
+  "age": 48,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-08-15T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b4c"
+  },
+  "customer_id": "CUST0218",
+  "customer_name": "Synthetic Customer 218",
+  "age": 25,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-09-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b4d"
+  },
+  "customer_id": "CUST0219",
+  "customer_name": "Synthetic Customer 219",
+  "age": 27,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-06-24T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b4e"
+  },
+  "customer_id": "CUST0220",
+  "customer_name": "Synthetic Customer 220",
+  "age": 28,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-12-13T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b4f"
+  },
+  "customer_id": "CUST0221",
+  "customer_name": "Synthetic Customer 221",
+  "age": 20,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-10-11T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b50"
+  },
+  "customer_id": "CUST0222",
+  "customer_name": "Synthetic Customer 222",
+  "age": 20,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-02-08T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b51"
+  },
+  "customer_id": "CUST0223",
+  "customer_name": "Synthetic Customer 223",
+  "age": 63,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-09-30T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b52"
+  },
+  "customer_id": "CUST0224",
+  "customer_name": "Synthetic Customer 224",
+  "age": 63,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-06-07T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b53"
+  },
+  "customer_id": "CUST0225",
+  "customer_name": "Synthetic Customer 225",
+  "age": 22,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-07-12T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b54"
+  },
+  "customer_id": "CUST0226",
+  "customer_name": "Synthetic Customer 226",
+  "age": 40,
+  "city": "Gurugram",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-09-09T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b55"
+  },
+  "customer_id": "CUST0227",
+  "customer_name": "Synthetic Customer 227",
+  "age": 37,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-02-09T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b56"
+  },
+  "customer_id": "CUST0228",
+  "customer_name": "Synthetic Customer 228",
+  "age": 44,
+  "city": "Bengaluru",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-07-09T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b57"
+  },
+  "customer_id": "CUST0229",
+  "customer_name": "Synthetic Customer 229",
+  "age": 57,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-09-26T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b58"
+  },
+  "customer_id": "CUST0230",
+  "customer_name": "Synthetic Customer 230",
+  "age": 35,
+  "city": "Gurugram",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-03-27T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b59"
+  },
+  "customer_id": "CUST0231",
+  "customer_name": "Synthetic Customer 231",
+  "age": 70,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-04-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b5a"
+  },
+  "customer_id": "CUST0232",
+  "customer_name": "Synthetic Customer 232",
+  "age": 42,
+  "city": "Bengaluru",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-04-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b5b"
+  },
+  "customer_id": "CUST0233",
+  "customer_name": "Synthetic Customer 233",
+  "age": 71,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-03-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b5c"
+  },
+  "customer_id": "CUST0234",
+  "customer_name": "Synthetic Customer 234",
+  "age": 53,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-01-31T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b5d"
+  },
+  "customer_id": "CUST0235",
+  "customer_name": "Synthetic Customer 235",
+  "age": 48,
+  "city": "Noida",
+  "customer_segment": "Premium",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-01-19T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b5e"
+  },
+  "customer_id": "CUST0236",
+  "customer_name": "Synthetic Customer 236",
+  "age": 41,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-04-07T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b5f"
+  },
+  "customer_id": "CUST0237",
+  "customer_name": "Synthetic Customer 237",
+  "age": 26,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-12-24T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b60"
+  },
+  "customer_id": "CUST0238",
+  "customer_name": "Synthetic Customer 238",
+  "age": 61,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-11-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b61"
+  },
+  "customer_id": "CUST0239",
+  "customer_name": "Synthetic Customer 239",
+  "age": 49,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-08-15T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b62"
+  },
+  "customer_id": "CUST0240",
+  "customer_name": "Synthetic Customer 240",
+  "age": 28,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-03-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b63"
+  },
+  "customer_id": "CUST0241",
+  "customer_name": "Synthetic Customer 241",
+  "age": 26,
+  "city": "Delhi",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-05-06T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b64"
+  },
+  "customer_id": "CUST0242",
+  "customer_name": "Synthetic Customer 242",
+  "age": 66,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-09-12T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b65"
+  },
+  "customer_id": "CUST0243",
+  "customer_name": "Synthetic Customer 243",
+  "age": 33,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-05-03T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b66"
+  },
+  "customer_id": "CUST0244",
+  "customer_name": "Synthetic Customer 244",
+  "age": 55,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-04-27T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b67"
+  },
+  "customer_id": "CUST0245",
+  "customer_name": "Synthetic Customer 245",
+  "age": 72,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-06-25T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b68"
+  },
+  "customer_id": "CUST0246",
+  "customer_name": "Synthetic Customer 246",
+  "age": 21,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-12-16T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b69"
+  },
+  "customer_id": "CUST0247",
+  "customer_name": "Synthetic Customer 247",
+  "age": 55,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-04-19T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b6a"
+  },
+  "customer_id": "CUST0248",
+  "customer_name": "Synthetic Customer 248",
+  "age": 19,
+  "city": "Bengaluru",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-01-30T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b6b"
+  },
+  "customer_id": "CUST0249",
+  "customer_name": "Synthetic Customer 249",
+  "age": 69,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-03-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b6c"
+  },
+  "customer_id": "CUST0250",
+  "customer_name": "Synthetic Customer 250",
+  "age": 42,
+  "city": "Gurugram",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-05-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b6d"
+  },
+  "customer_id": "CUST0251",
+  "customer_name": "Synthetic Customer 251",
+  "age": 34,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-05-13T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b6e"
+  },
+  "customer_id": "CUST0252",
+  "customer_name": "Synthetic Customer 252",
+  "age": 66,
+  "city": "Bengaluru",
+  "customer_segment": "Premium",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-07-04T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b6f"
+  },
+  "customer_id": "CUST0253",
+  "customer_name": "Synthetic Customer 253",
+  "age": 62,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-09-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b70"
+  },
+  "customer_id": "CUST0254",
+  "customer_name": "Synthetic Customer 254",
+  "age": 63,
+  "city": "Gurugram",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-12-31T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b71"
+  },
+  "customer_id": "CUST0255",
+  "customer_name": "Synthetic Customer 255",
+  "age": 64,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-03-24T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b72"
+  },
+  "customer_id": "CUST0256",
+  "customer_name": "Synthetic Customer 256",
+  "age": 47,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-04-09T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b73"
+  },
+  "customer_id": "CUST0257",
+  "customer_name": "Synthetic Customer 257",
+  "age": 62,
+  "city": "Delhi",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-02-25T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b74"
+  },
+  "customer_id": "CUST0258",
+  "customer_name": "Synthetic Customer 258",
+  "age": 56,
+  "city": "Gurugram",
+  "customer_segment": "Premium",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-07-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b75"
+  },
+  "customer_id": "CUST0259",
+  "customer_name": "Synthetic Customer 259",
+  "age": 56,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-01-29T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b76"
+  },
+  "customer_id": "CUST0260",
+  "customer_name": "Synthetic Customer 260",
+  "age": 73,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-03-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b77"
+  },
+  "customer_id": "CUST0261",
+  "customer_name": "Synthetic Customer 261",
+  "age": 40,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-09-20T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b78"
+  },
+  "customer_id": "CUST0262",
+  "customer_name": "Synthetic Customer 262",
+  "age": 49,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-08-16T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b79"
+  },
+  "customer_id": "CUST0263",
+  "customer_name": "Synthetic Customer 263",
+  "age": 57,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-03-24T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b7a"
+  },
+  "customer_id": "CUST0264",
+  "customer_name": "Synthetic Customer 264",
+  "age": 28,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-01-15T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b7b"
+  },
+  "customer_id": "CUST0265",
+  "customer_name": "Synthetic Customer 265",
+  "age": 65,
+  "city": "Delhi",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-07-07T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b7c"
+  },
+  "customer_id": "CUST0266",
+  "customer_name": "Synthetic Customer 266",
+  "age": 50,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-07-29T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b7d"
+  },
+  "customer_id": "CUST0267",
+  "customer_name": "Synthetic Customer 267",
+  "age": 41,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-07-21T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b7e"
+  },
+  "customer_id": "CUST0268",
+  "customer_name": "Synthetic Customer 268",
+  "age": 46,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-06-16T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b7f"
+  },
+  "customer_id": "CUST0269",
+  "customer_name": "Synthetic Customer 269",
+  "age": 71,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-03-06T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b80"
+  },
+  "customer_id": "CUST0270",
+  "customer_name": "Synthetic Customer 270",
+  "age": 59,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-10-08T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b81"
+  },
+  "customer_id": "CUST0271",
+  "customer_name": "Synthetic Customer 271",
+  "age": 24,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-12-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b82"
+  },
+  "customer_id": "CUST0272",
+  "customer_name": "Synthetic Customer 272",
+  "age": 31,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-04-06T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b83"
+  },
+  "customer_id": "CUST0273",
+  "customer_name": "Synthetic Customer 273",
+  "age": 44,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-09-07T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b84"
+  },
+  "customer_id": "CUST0274",
+  "customer_name": "Synthetic Customer 274",
+  "age": 61,
+  "city": "Gurugram",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-11-23T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b85"
+  },
+  "customer_id": "CUST0275",
+  "customer_name": "Synthetic Customer 275",
+  "age": 56,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-12-21T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b86"
+  },
+  "customer_id": "CUST0276",
+  "customer_name": "Synthetic Customer 276",
+  "age": 23,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-09-12T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b87"
+  },
+  "customer_id": "CUST0277",
+  "customer_name": "Synthetic Customer 277",
+  "age": 58,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-08-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b88"
+  },
+  "customer_id": "CUST0278",
+  "customer_name": "Synthetic Customer 278",
+  "age": 67,
+  "city": "Gurugram",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-04-16T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b89"
+  },
+  "customer_id": "CUST0279",
+  "customer_name": "Synthetic Customer 279",
+  "age": 30,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-11-24T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b8a"
+  },
+  "customer_id": "CUST0280",
+  "customer_name": "Synthetic Customer 280",
+  "age": 57,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-09-11T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b8b"
+  },
+  "customer_id": "CUST0281",
+  "customer_name": "Synthetic Customer 281",
+  "age": 20,
+  "city": "Delhi",
+  "customer_segment": "Premium",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-10-17T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b8c"
+  },
+  "customer_id": "CUST0282",
+  "customer_name": "Synthetic Customer 282",
+  "age": 42,
+  "city": "Gurugram",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-05-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b8d"
+  },
+  "customer_id": "CUST0283",
+  "customer_name": "Synthetic Customer 283",
+  "age": 34,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-04-08T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b8e"
+  },
+  "customer_id": "CUST0284",
+  "customer_name": "Synthetic Customer 284",
+  "age": 18,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-02-06T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b8f"
+  },
+  "customer_id": "CUST0285",
+  "customer_name": "Synthetic Customer 285",
+  "age": 41,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-03-10T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b90"
+  },
+  "customer_id": "CUST0286",
+  "customer_name": "Synthetic Customer 286",
+  "age": 69,
+  "city": "Gurugram",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-02-21T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b91"
+  },
+  "customer_id": "CUST0287",
+  "customer_name": "Synthetic Customer 287",
+  "age": 50,
+  "city": "Noida",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-09-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b92"
+  },
+  "customer_id": "CUST0288",
+  "customer_name": "Synthetic Customer 288",
+  "age": 72,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-06-07T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b93"
+  },
+  "customer_id": "CUST0289",
+  "customer_name": "Synthetic Customer 289",
+  "age": 55,
+  "city": "Delhi",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-05-26T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b94"
+  },
+  "customer_id": "CUST0290",
+  "customer_name": "Synthetic Customer 290",
+  "age": 41,
+  "city": "Gurugram",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-04-26T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b95"
+  },
+  "customer_id": "CUST0291",
+  "customer_name": "Synthetic Customer 291",
+  "age": 49,
+  "city": "Noida",
+  "customer_segment": "Premium",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-04-07T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b96"
+  },
+  "customer_id": "CUST0292",
+  "customer_name": "Synthetic Customer 292",
+  "age": 42,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2024-10-09T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b97"
+  },
+  "customer_id": "CUST0293",
+  "customer_name": "Synthetic Customer 293",
+  "age": 63,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-10-16T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b98"
+  },
+  "customer_id": "CUST0294",
+  "customer_name": "Synthetic Customer 294",
+  "age": 39,
+  "city": "Gurugram",
+  "customer_segment": "Convenience",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-02-21T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b99"
+  },
+  "customer_id": "CUST0295",
+  "customer_name": "Synthetic Customer 295",
+  "age": 64,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-05-16T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b9a"
+  },
+  "customer_id": "CUST0296",
+  "customer_name": "Synthetic Customer 296",
+  "age": 25,
+  "city": "Bengaluru",
+  "customer_segment": "Convenience",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b9b"
+  },
+  "customer_id": "CUST0297",
+  "customer_name": "Synthetic Customer 297",
+  "age": 27,
+  "city": "Delhi",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-03-09T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b9c"
+  },
+  "customer_id": "CUST0298",
+  "customer_name": "Synthetic Customer 298",
+  "age": 55,
+  "city": "Gurugram",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2024-02-26T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b9d"
+  },
+  "customer_id": "CUST0299",
+  "customer_name": "Synthetic Customer 299",
+  "age": 27,
+  "city": "Noida",
+  "customer_segment": "Budget",
+  "membership_type": "Plus",
+  "registration_date": {
+    "$date": "2025-01-26T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185cc3bdf6a258a8492b9e"
+  },
+  "customer_id": "CUST0300",
+  "customer_name": "Synthetic Customer 300",
+  "age": 27,
+  "city": "Bengaluru",
+  "customer_segment": "Budget",
+  "membership_type": "Standard",
+  "registration_date": {
+    "$date": "2025-03-03T00:00:00.000Z"
+  }
+}]

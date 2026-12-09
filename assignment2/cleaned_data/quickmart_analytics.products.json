@@ -1,0 +1,1200 @@
+[{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a8492498"
+  },
+  "product_id": "PRD001",
+  "product_name": "Apple",
+  "category": "Fruits & Vegetables",
+  "selling_price": 425,
+  "unit_cost": 260.33,
+  "shelf_life_days": 2,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a8492499"
+  },
+  "product_id": "PRD002",
+  "product_name": "Banana",
+  "category": "Fruits & Vegetables",
+  "selling_price": 460,
+  "unit_cost": 229.44,
+  "shelf_life_days": 10,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a849249a"
+  },
+  "product_id": "PRD003",
+  "product_name": "Tomato",
+  "category": "Fruits & Vegetables",
+  "selling_price": 230,
+  "unit_cost": 137.72,
+  "shelf_life_days": 9,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a849249b"
+  },
+  "product_id": "PRD004",
+  "product_name": "Potato",
+  "category": "Fruits & Vegetables",
+  "selling_price": 415,
+  "unit_cost": 251.13,
+  "shelf_life_days": 9,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a849249c"
+  },
+  "product_id": "PRD005",
+  "product_name": "Onion",
+  "category": "Fruits & Vegetables",
+  "selling_price": 225,
+  "unit_cost": 156.66,
+  "shelf_life_days": 7,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a849249d"
+  },
+  "product_id": "PRD006",
+  "product_name": "Carrot",
+  "category": "Fruits & Vegetables",
+  "selling_price": 350,
+  "unit_cost": 231.01,
+  "shelf_life_days": 3,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a849249e"
+  },
+  "product_id": "PRD007",
+  "product_name": "Spinach",
+  "category": "Fruits & Vegetables",
+  "selling_price": 95,
+  "unit_cost": 69.66,
+  "shelf_life_days": 3,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a849249f"
+  },
+  "product_id": "PRD008",
+  "product_name": "Orange",
+  "category": "Fruits & Vegetables",
+  "selling_price": 425,
+  "unit_cost": 278.74,
+  "shelf_life_days": 10,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924a0"
+  },
+  "product_id": "PRD009",
+  "product_name": "Cucumber",
+  "category": "Fruits & Vegetables",
+  "selling_price": 80,
+  "unit_cost": 40.2,
+  "shelf_life_days": 9,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924a1"
+  },
+  "product_id": "PRD010",
+  "product_name": "Mango",
+  "category": "Fruits & Vegetables",
+  "selling_price": 385,
+  "unit_cost": 204.04,
+  "shelf_life_days": 9,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924a2"
+  },
+  "product_id": "PRD011",
+  "product_name": "Grapes",
+  "category": "Fruits & Vegetables",
+  "selling_price": 70,
+  "unit_cost": 34.99,
+  "shelf_life_days": 8,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924a3"
+  },
+  "product_id": "PRD012",
+  "product_name": "Capsicum",
+  "category": "Fruits & Vegetables",
+  "selling_price": 135,
+  "unit_cost": 67.44,
+  "shelf_life_days": 8,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924a4"
+  },
+  "product_id": "PRD013",
+  "product_name": "Lemon",
+  "category": "Fruits & Vegetables",
+  "selling_price": 375,
+  "unit_cost": 272.11,
+  "shelf_life_days": 9,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924a5"
+  },
+  "product_id": "PRD014",
+  "product_name": "Milk",
+  "category": "Dairy & Eggs",
+  "selling_price": 185,
+  "unit_cost": 162.07,
+  "shelf_life_days": 22,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924a6"
+  },
+  "product_id": "PRD015",
+  "product_name": "Curd",
+  "category": "Dairy & Eggs",
+  "selling_price": 430,
+  "unit_cost": 379.11,
+  "shelf_life_days": 22,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924a7"
+  },
+  "product_id": "PRD016",
+  "product_name": "Paneer",
+  "category": "Dairy & Eggs",
+  "selling_price": 50,
+  "unit_cost": 40.52,
+  "shelf_life_days": 25,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924a8"
+  },
+  "product_id": "PRD017",
+  "product_name": "Butter",
+  "category": "Dairy & Eggs",
+  "selling_price": 90,
+  "unit_cost": 76.37,
+  "shelf_life_days": 19,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924a9"
+  },
+  "product_id": "PRD018",
+  "product_name": "Cheese",
+  "category": "Dairy & Eggs",
+  "selling_price": 45,
+  "unit_cost": 38.99,
+  "shelf_life_days": 17,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924aa"
+  },
+  "product_id": "PRD019",
+  "product_name": "Eggs",
+  "category": "Dairy & Eggs",
+  "selling_price": 115,
+  "unit_cost": 94.99,
+  "shelf_life_days": 24,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924ab"
+  },
+  "product_id": "PRD020",
+  "product_name": "Yogurt",
+  "category": "Dairy & Eggs",
+  "selling_price": 100,
+  "unit_cost": 83.2,
+  "shelf_life_days": 17,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924ac"
+  },
+  "product_id": "PRD021",
+  "product_name": "Cream",
+  "category": "Dairy & Eggs",
+  "selling_price": 300,
+  "unit_cost": 244.33,
+  "shelf_life_days": 16,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924ad"
+  },
+  "product_id": "PRD022",
+  "product_name": "Lassi",
+  "category": "Dairy & Eggs",
+  "selling_price": 390,
+  "unit_cost": 337.33,
+  "shelf_life_days": 27,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924ae"
+  },
+  "product_id": "PRD023",
+  "product_name": "Buttermilk",
+  "category": "Dairy & Eggs",
+  "selling_price": 425,
+  "unit_cost": 342.9,
+  "shelf_life_days": 27,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924af"
+  },
+  "product_id": "PRD024",
+  "product_name": "Ghee",
+  "category": "Dairy & Eggs",
+  "selling_price": 305,
+  "unit_cost": 267.71,
+  "shelf_life_days": 15,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924b0"
+  },
+  "product_id": "PRD025",
+  "product_name": "Flavoured Milk",
+  "category": "Dairy & Eggs",
+  "selling_price": 245,
+  "unit_cost": 217.77,
+  "shelf_life_days": 23,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924b1"
+  },
+  "product_id": "PRD026",
+  "product_name": "Tofu",
+  "category": "Dairy & Eggs",
+  "selling_price": 295,
+  "unit_cost": 245.02,
+  "shelf_life_days": 25,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924b2"
+  },
+  "product_id": "PRD027",
+  "product_name": "Chips",
+  "category": "Snacks & Beverages",
+  "selling_price": 320,
+  "unit_cost": 183.48,
+  "shelf_life_days": 109,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924b3"
+  },
+  "product_id": "PRD028",
+  "product_name": "Cola",
+  "category": "Snacks & Beverages",
+  "selling_price": 290,
+  "unit_cost": 148.52,
+  "shelf_life_days": 404,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924b4"
+  },
+  "product_id": "PRD029",
+  "product_name": "Juice",
+  "category": "Snacks & Beverages",
+  "selling_price": 205,
+  "unit_cost": 130.28,
+  "shelf_life_days": 458,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924b5"
+  },
+  "product_id": "PRD030",
+  "product_name": "Biscuits",
+  "category": "Snacks & Beverages",
+  "selling_price": 465,
+  "unit_cost": 316.52,
+  "shelf_life_days": 115,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924b6"
+  },
+  "product_id": "PRD031",
+  "product_name": "Popcorn",
+  "category": "Snacks & Beverages",
+  "selling_price": 115,
+  "unit_cost": 75.96,
+  "shelf_life_days": 436,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924b7"
+  },
+  "product_id": "PRD032",
+  "product_name": "Namkeen",
+  "category": "Snacks & Beverages",
+  "selling_price": 500,
+  "unit_cost": 351.57,
+  "shelf_life_days": 440,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924b8"
+  },
+  "product_id": "PRD033",
+  "product_name": "Chocolate",
+  "category": "Snacks & Beverages",
+  "selling_price": 315,
+  "unit_cost": 166.06,
+  "shelf_life_days": 323,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924b9"
+  },
+  "product_id": "PRD034",
+  "product_name": "Soda",
+  "category": "Snacks & Beverages",
+  "selling_price": 215,
+  "unit_cost": 155.32,
+  "shelf_life_days": 468,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924ba"
+  },
+  "product_id": "PRD035",
+  "product_name": "Tea",
+  "category": "Snacks & Beverages",
+  "selling_price": 155,
+  "unit_cost": 111.98,
+  "shelf_life_days": 492,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924bb"
+  },
+  "product_id": "PRD036",
+  "product_name": "Coffee",
+  "category": "Snacks & Beverages",
+  "selling_price": 180,
+  "unit_cost": 90.75,
+  "shelf_life_days": 533,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924bc"
+  },
+  "product_id": "PRD037",
+  "product_name": "Crackers",
+  "category": "Snacks & Beverages",
+  "selling_price": 275,
+  "unit_cost": 178.7,
+  "shelf_life_days": 521,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924bd"
+  },
+  "product_id": "PRD038",
+  "product_name": "Energy Drink",
+  "category": "Snacks & Beverages",
+  "selling_price": 70,
+  "unit_cost": 36.29,
+  "shelf_life_days": 532,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924be"
+  },
+  "product_id": "PRD039",
+  "product_name": "Nuts",
+  "category": "Snacks & Beverages",
+  "selling_price": 205,
+  "unit_cost": 147.77,
+  "shelf_life_days": 439,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924bf"
+  },
+  "product_id": "PRD040",
+  "product_name": "Rice",
+  "category": "Grocery & Staples",
+  "selling_price": 150,
+  "unit_cost": 125.21,
+  "shelf_life_days": 295,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924c0"
+  },
+  "product_id": "PRD041",
+  "product_name": "Atta",
+  "category": "Grocery & Staples",
+  "selling_price": 250,
+  "unit_cost": 197.68,
+  "shelf_life_days": 212,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924c1"
+  },
+  "product_id": "PRD042",
+  "product_name": "Dal",
+  "category": "Grocery & Staples",
+  "selling_price": 190,
+  "unit_cost": 159.46,
+  "shelf_life_days": 160,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924c2"
+  },
+  "product_id": "PRD043",
+  "product_name": "Sugar",
+  "category": "Grocery & Staples",
+  "selling_price": 350,
+  "unit_cost": 304.49,
+  "shelf_life_days": 539,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924c3"
+  },
+  "product_id": "PRD044",
+  "product_name": "Salt",
+  "category": "Grocery & Staples",
+  "selling_price": 500,
+  "unit_cost": 425.48,
+  "shelf_life_days": 468,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924c4"
+  },
+  "product_id": "PRD045",
+  "product_name": "Oil",
+  "category": "Grocery & Staples",
+  "selling_price": 380,
+  "unit_cost": 306.26,
+  "shelf_life_days": 165,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924c5"
+  },
+  "product_id": "PRD046",
+  "product_name": "Poha",
+  "category": "Grocery & Staples",
+  "selling_price": 280,
+  "unit_cost": 242.74,
+  "shelf_life_days": 506,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924c6"
+  },
+  "product_id": "PRD047",
+  "product_name": "Suji",
+  "category": "Grocery & Staples",
+  "selling_price": 405,
+  "unit_cost": 322.2,
+  "shelf_life_days": 104,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924c7"
+  },
+  "product_id": "PRD048",
+  "product_name": "Oats",
+  "category": "Grocery & Staples",
+  "selling_price": 445,
+  "unit_cost": 369.52,
+  "shelf_life_days": 213,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924c8"
+  },
+  "product_id": "PRD049",
+  "product_name": "Pasta",
+  "category": "Grocery & Staples",
+  "selling_price": 230,
+  "unit_cost": 188.73,
+  "shelf_life_days": 227,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924c9"
+  },
+  "product_id": "PRD050",
+  "product_name": "Spices",
+  "category": "Grocery & Staples",
+  "selling_price": 295,
+  "unit_cost": 253.94,
+  "shelf_life_days": 339,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924ca"
+  },
+  "product_id": "PRD051",
+  "product_name": "Besan",
+  "category": "Grocery & Staples",
+  "selling_price": 215,
+  "unit_cost": 171.15,
+  "shelf_life_days": 376,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924cb"
+  },
+  "product_id": "PRD052",
+  "product_name": "Millet",
+  "category": "Grocery & Staples",
+  "selling_price": 95,
+  "unit_cost": 79.31,
+  "shelf_life_days": 370,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924cc"
+  },
+  "product_id": "PRD053",
+  "product_name": "Frozen Peas",
+  "category": "Frozen Foods",
+  "selling_price": 470,
+  "unit_cost": 245.95,
+  "shelf_life_days": 190,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924cd"
+  },
+  "product_id": "PRD054",
+  "product_name": "Fries",
+  "category": "Frozen Foods",
+  "selling_price": 185,
+  "unit_cost": 94.18,
+  "shelf_life_days": 318,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924ce"
+  },
+  "product_id": "PRD055",
+  "product_name": "Nuggets",
+  "category": "Frozen Foods",
+  "selling_price": 220,
+  "unit_cost": 120.1,
+  "shelf_life_days": 436,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924cf"
+  },
+  "product_id": "PRD056",
+  "product_name": "Momos",
+  "category": "Frozen Foods",
+  "selling_price": 90,
+  "unit_cost": 52.39,
+  "shelf_life_days": 334,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924d0"
+  },
+  "product_id": "PRD057",
+  "product_name": "Ice Cream",
+  "category": "Frozen Foods",
+  "selling_price": 255,
+  "unit_cost": 157.66,
+  "shelf_life_days": 217,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924d1"
+  },
+  "product_id": "PRD058",
+  "product_name": "Frozen Corn",
+  "category": "Frozen Foods",
+  "selling_price": 55,
+  "unit_cost": 40.11,
+  "shelf_life_days": 222,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924d2"
+  },
+  "product_id": "PRD059",
+  "product_name": "Paratha",
+  "category": "Frozen Foods",
+  "selling_price": 325,
+  "unit_cost": 199.7,
+  "shelf_life_days": 115,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924d3"
+  },
+  "product_id": "PRD060",
+  "product_name": "Frozen Pizza",
+  "category": "Frozen Foods",
+  "selling_price": 205,
+  "unit_cost": 143.6,
+  "shelf_life_days": 304,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924d4"
+  },
+  "product_id": "PRD061",
+  "product_name": "Veg Patty",
+  "category": "Frozen Foods",
+  "selling_price": 445,
+  "unit_cost": 299.35,
+  "shelf_life_days": 243,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924d5"
+  },
+  "product_id": "PRD062",
+  "product_name": "Frozen Berries",
+  "category": "Frozen Foods",
+  "selling_price": 460,
+  "unit_cost": 307.26,
+  "shelf_life_days": 457,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924d6"
+  },
+  "product_id": "PRD063",
+  "product_name": "Frozen Samosa",
+  "category": "Frozen Foods",
+  "selling_price": 345,
+  "unit_cost": 201.81,
+  "shelf_life_days": 536,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924d7"
+  },
+  "product_id": "PRD064",
+  "product_name": "Frozen Mix",
+  "category": "Frozen Foods",
+  "selling_price": 375,
+  "unit_cost": 228.6,
+  "shelf_life_days": 131,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924d8"
+  },
+  "product_id": "PRD065",
+  "product_name": "Soap",
+  "category": "Personal Care",
+  "selling_price": 40,
+  "unit_cost": 24.77,
+  "shelf_life_days": 403,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924d9"
+  },
+  "product_id": "PRD066",
+  "product_name": "Shampoo",
+  "category": "Personal Care",
+  "selling_price": 435,
+  "unit_cost": 288.88,
+  "shelf_life_days": 91,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924da"
+  },
+  "product_id": "PRD067",
+  "product_name": "Toothpaste",
+  "category": "Personal Care",
+  "selling_price": 250,
+  "unit_cost": 124.08,
+  "shelf_life_days": 253,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924db"
+  },
+  "product_id": "PRD068",
+  "product_name": "Face Wash",
+  "category": "Personal Care",
+  "selling_price": 130,
+  "unit_cost": 81.6,
+  "shelf_life_days": 268,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924dc"
+  },
+  "product_id": "PRD069",
+  "product_name": "Lotion",
+  "category": "Personal Care",
+  "selling_price": 385,
+  "unit_cost": 283.09,
+  "shelf_life_days": 387,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924dd"
+  },
+  "product_id": "PRD070",
+  "product_name": "Deodorant",
+  "category": "Personal Care",
+  "selling_price": 125,
+  "unit_cost": 62.14,
+  "shelf_life_days": 295,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924de"
+  },
+  "product_id": "PRD071",
+  "product_name": "Hair Oil",
+  "category": "Personal Care",
+  "selling_price": 185,
+  "unit_cost": 132.84,
+  "shelf_life_days": 436,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924df"
+  },
+  "product_id": "PRD072",
+  "product_name": "Hand Wash",
+  "category": "Personal Care",
+  "selling_price": 245,
+  "unit_cost": 143.4,
+  "shelf_life_days": 371,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924e0"
+  },
+  "product_id": "PRD073",
+  "product_name": "Razor",
+  "category": "Personal Care",
+  "selling_price": 315,
+  "unit_cost": 205.64,
+  "shelf_life_days": 246,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924e1"
+  },
+  "product_id": "PRD074",
+  "product_name": "Sanitizer",
+  "category": "Personal Care",
+  "selling_price": 280,
+  "unit_cost": 175.47,
+  "shelf_life_days": 204,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924e2"
+  },
+  "product_id": "PRD075",
+  "product_name": "Lip Balm",
+  "category": "Personal Care",
+  "selling_price": 215,
+  "unit_cost": 124.67,
+  "shelf_life_days": 312,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924e3"
+  },
+  "product_id": "PRD076",
+  "product_name": "Conditioner",
+  "category": "Personal Care",
+  "selling_price": 265,
+  "unit_cost": 145.78,
+  "shelf_life_days": 518,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924e4"
+  },
+  "product_id": "PRD077",
+  "product_name": "Detergent",
+  "category": "Household Essentials",
+  "selling_price": 240,
+  "unit_cost": 119.28,
+  "shelf_life_days": 323,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924e5"
+  },
+  "product_id": "PRD078",
+  "product_name": "Dishwash",
+  "category": "Household Essentials",
+  "selling_price": 500,
+  "unit_cost": 315.28,
+  "shelf_life_days": 319,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924e6"
+  },
+  "product_id": "PRD079",
+  "product_name": "Floor Cleaner",
+  "category": "Household Essentials",
+  "selling_price": 475,
+  "unit_cost": 311.17,
+  "shelf_life_days": 282,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924e7"
+  },
+  "product_id": "PRD080",
+  "product_name": "Tissues",
+  "category": "Household Essentials",
+  "selling_price": 450,
+  "unit_cost": 298.75,
+  "shelf_life_days": 245,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924e8"
+  },
+  "product_id": "PRD081",
+  "product_name": "Garbage Bags",
+  "category": "Household Essentials",
+  "selling_price": 355,
+  "unit_cost": 245.12,
+  "shelf_life_days": 278,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924e9"
+  },
+  "product_id": "PRD082",
+  "product_name": "Sponge",
+  "category": "Household Essentials",
+  "selling_price": 495,
+  "unit_cost": 239.61,
+  "shelf_life_days": 196,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924ea"
+  },
+  "product_id": "PRD083",
+  "product_name": "Foil",
+  "category": "Household Essentials",
+  "selling_price": 205,
+  "unit_cost": 103.22,
+  "shelf_life_days": 499,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924eb"
+  },
+  "product_id": "PRD084",
+  "product_name": "Paper Towels",
+  "category": "Household Essentials",
+  "selling_price": 285,
+  "unit_cost": 178.19,
+  "shelf_life_days": 418,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924ec"
+  },
+  "product_id": "PRD085",
+  "product_name": "Toilet Cleaner",
+  "category": "Household Essentials",
+  "selling_price": 305,
+  "unit_cost": 170,
+  "shelf_life_days": 164,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924ed"
+  },
+  "product_id": "PRD086",
+  "product_name": "Laundry Liquid",
+  "category": "Household Essentials",
+  "selling_price": 195,
+  "unit_cost": 99.96,
+  "shelf_life_days": 219,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924ee"
+  },
+  "product_id": "PRD087",
+  "product_name": "Air Freshener",
+  "category": "Household Essentials",
+  "selling_price": 155,
+  "unit_cost": 81.28,
+  "shelf_life_days": 400,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924ef"
+  },
+  "product_id": "PRD088",
+  "product_name": "Scrubber",
+  "category": "Household Essentials",
+  "selling_price": 345,
+  "unit_cost": 231.33,
+  "shelf_life_days": 351,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924f0"
+  },
+  "product_id": "PRD089",
+  "product_name": "Bread",
+  "category": "Bakery & Breakfast",
+  "selling_price": 55,
+  "unit_cost": 33.53,
+  "shelf_life_days": 25,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924f1"
+  },
+  "product_id": "PRD090",
+  "product_name": "Bun",
+  "category": "Bakery & Breakfast",
+  "selling_price": 100,
+  "unit_cost": 53.92,
+  "shelf_life_days": 25,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924f2"
+  },
+  "product_id": "PRD091",
+  "product_name": "Rusk",
+  "category": "Bakery & Breakfast",
+  "selling_price": 430,
+  "unit_cost": 231.32,
+  "shelf_life_days": 29,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924f3"
+  },
+  "product_id": "PRD092",
+  "product_name": "Cereal",
+  "category": "Bakery & Breakfast",
+  "selling_price": 210,
+  "unit_cost": 117.4,
+  "shelf_life_days": 27,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924f4"
+  },
+  "product_id": "PRD093",
+  "product_name": "Muesli",
+  "category": "Bakery & Breakfast",
+  "selling_price": 350,
+  "unit_cost": 177.21,
+  "shelf_life_days": 15,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924f5"
+  },
+  "product_id": "PRD094",
+  "product_name": "Jam",
+  "category": "Bakery & Breakfast",
+  "selling_price": 115,
+  "unit_cost": 58.18,
+  "shelf_life_days": 24,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924f6"
+  },
+  "product_id": "PRD095",
+  "product_name": "Peanut Butter",
+  "category": "Bakery & Breakfast",
+  "selling_price": 255,
+  "unit_cost": 182.19,
+  "shelf_life_days": 18,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924f7"
+  },
+  "product_id": "PRD096",
+  "product_name": "Croissant",
+  "category": "Bakery & Breakfast",
+  "selling_price": 425,
+  "unit_cost": 235.32,
+  "shelf_life_days": 14,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924f8"
+  },
+  "product_id": "PRD097",
+  "product_name": "Muffin",
+  "category": "Bakery & Breakfast",
+  "selling_price": 235,
+  "unit_cost": 115.48,
+  "shelf_life_days": 27,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924f9"
+  },
+  "product_id": "PRD098",
+  "product_name": "Pav",
+  "category": "Bakery & Breakfast",
+  "selling_price": 210,
+  "unit_cost": 140.3,
+  "shelf_life_days": 9,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924fa"
+  },
+  "product_id": "PRD099",
+  "product_name": "Bagel",
+  "category": "Bakery & Breakfast",
+  "selling_price": 100,
+  "unit_cost": 69.67,
+  "shelf_life_days": 14,
+  "product_status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6b185c79bdf6a258a84924fb"
+  },
+  "product_id": "PRD100",
+  "product_name": "Pancake Mix",
+  "category": "Bakery & Breakfast",
+  "selling_price": 245,
+  "unit_cost": 174.58,
+  "shelf_life_days": 5,
+  "product_status": "Active"
+}]

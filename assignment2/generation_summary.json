@@ -1,0 +1,23 @@
+{
+  "seed": 75,
+  "counts": {
+    "customers": 300,
+    "products": 100,
+    "dark_stores": 12,
+    "orders": 1500,
+    "deliveries": 1380
+  },
+  "total_documents": 3292,
+  "order_status": {
+    "Delivered": 1380,
+    "Cancelled": 120
+  },
+  "embedded_line_items": 4523,
+  "late_deliveries": 558,
+  "delivered_net_revenue": 2009700.25,
+  "delivered_cogs": 1496025.81,
+  "delivery_cost": 63612,
+  "packaging_cost": 17331,
+  "contribution": 432731.44,
+  "validation": "All generator assertions passed; MongoDB import not yet performed."
+}
