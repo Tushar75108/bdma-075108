@@ -1,0 +1,16 @@
+# Business inferences and managerial recommendations
+
+All results below are independently calculated from the exported synthetic dataset. They describe modeled conditions, not real company performance.
+
+## PS01 — Operations
+Company late rate 40.43% (558/1,380); cancellation rate 8% (120/1,500). The four priority stores are Sector 137 (69.09% late), Sohna Road (66.06%), Saket (65.42%) and HSR Layout (60.91%). They account for 285 of 558 late deliveries (51.08%) despite handling only 500 of 1,500 orders. Saket has the highest cancellation rate (14.4%). Pilot additional picking and rider capacity at these stores; monitor late rate and cost per delivery weekly. Illustrative target: reduce their combined late count by 25% (~71 deliveries) at unchanged volume, lowering overall late rate to approximately 35.3%; not a forecast.
+
+Peak delivery lateness is 52.59% vs 32.16% off-peak (20.43 percentage-point gap). Short-distance deliveries are late 21.79% of the time versus 60.57% for long distances; mean cost rises from INR 34.07 to INR 58.74. Test capacity scheduling and realistic delivery promises by distance, with rider safety preserved. Payment failure is the largest recorded cancellation reason (35), followed by customer cancellation (32), stock unavailability (30), capacity (23). Review payment retry and stock accuracy; cancelled basket value is not realized loss.
+
+## PS02 — Finance
+Delivered revenue INR 2,009,700.25; contribution INR 432,731.44; weighted margin 21.53%. Budget customers generate INR 944,387.75 revenue (47%) at 19.09% margin, compared with Convenience at 23.73%. Budget is above the segment median revenue and below portfolio margin. Grocery & Staples (INR 289,562; 4.28% margin) is above the category median revenue and below portfolio margin. Dairy & Eggs (1.08% margin) is a separate low-margin watchlist category, not above median revenue. Together Grocery and Dairy generate 26.13% of revenue and 3.45% of contribution. Review supplier terms and test bundles with profitable categories, without assuming essential products can simply be removed.
+
+Discount bands have margins of 28.64%, 23.98%, 16.23%, and 5.81% from no discount to above 20%. Pilot a 10% routine discount cap, with exceptions based on basket contribution and retention tests. 150 delivered orders (10.87%) have negative contribution totaling INR -7,254.31. Introduce a contribution guardrail and track conversion, repeat purchases and margin. Removing these losses without any demand or cost changes would improve contribution by INR 7,254.31; this is a mechanical scenario, not a prediction.
+
+## Limitations
+Synthetic store stress, cancellation quotas, discounts and cost ratios were deliberately built into the generator. Findings are descriptive, not causal or representative. Equal store order volumes are imposed. Peak flags use generated UTC hours; actual scheduling should use local time. No fixed costs, taxes, fees, refunds or cancellation costs modeled. Revenue is delivered basket value net of discounts; contribution is not net profit. Proportional allocation is an accounting assumption, not observed incremental category cost. Thresholds are internal analyst choices. Validate recommendations with real operational data and controlled pilots.

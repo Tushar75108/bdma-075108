@@ -1,0 +1,612 @@
+{
+  "Q13A": {
+    "total_orders": 1500,
+    "delivered_orders": 1380,
+    "cancelled_orders": 120,
+    "fulfilment_rate": 92.0,
+    "cancellation_rate": 8.0
+  },
+  "Q13B": {
+    "total_deliveries": 1380,
+    "late_deliveries": 558,
+    "late_delivery_rate": 40.43,
+    "average_delivery_time": 20.87,
+    "average_delivery_cost": 46.1,
+    "on_time_deliveries": 822,
+    "average_promised_time": 22.4
+  },
+  "Q14": [
+    {
+      "store_id": "ST09",
+      "store_name": "QuickMart Sector 137",
+      "city": "Noida",
+      "zone": "Sector 137",
+      "total_orders": 125,
+      "delivered_orders": 110,
+      "cancelled_orders": 15,
+      "cancellation_rate": 12.0,
+      "total_deliveries": 110,
+      "late_deliveries": 76,
+      "late_delivery_rate": 69.09,
+      "average_delivery_time": 27.27,
+      "average_delivery_cost": 51.94
+    },
+    {
+      "store_id": "ST06",
+      "store_name": "QuickMart Sohna Road",
+      "city": "Gurugram",
+      "zone": "Sohna Road",
+      "total_orders": 125,
+      "delivered_orders": 109,
+      "cancelled_orders": 16,
+      "cancellation_rate": 12.8,
+      "total_deliveries": 109,
+      "late_deliveries": 72,
+      "late_delivery_rate": 66.06,
+      "average_delivery_time": 27,
+      "average_delivery_cost": 51.37
+    },
+    {
+      "store_id": "ST03",
+      "store_name": "QuickMart Saket",
+      "city": "Delhi",
+      "zone": "Saket",
+      "total_orders": 125,
+      "delivered_orders": 107,
+      "cancelled_orders": 18,
+      "cancellation_rate": 14.4,
+      "total_deliveries": 107,
+      "late_deliveries": 70,
+      "late_delivery_rate": 65.42,
+      "average_delivery_time": 25.68,
+      "average_delivery_cost": 47.93
+    },
+    {
+      "store_id": "ST12",
+      "store_name": "QuickMart HSR Layout",
+      "city": "Bengaluru",
+      "zone": "HSR Layout",
+      "total_orders": 125,
+      "delivered_orders": 110,
+      "cancelled_orders": 15,
+      "cancellation_rate": 12.0,
+      "total_deliveries": 110,
+      "late_deliveries": 67,
+      "late_delivery_rate": 60.91,
+      "average_delivery_time": 25.81,
+      "average_delivery_cost": 47.41
+    },
+    {
+      "store_id": "ST04",
+      "store_name": "QuickMart Sector 29",
+      "city": "Gurugram",
+      "zone": "Sector 29",
+      "total_orders": 125,
+      "delivered_orders": 119,
+      "cancelled_orders": 6,
+      "cancellation_rate": 4.8,
+      "total_deliveries": 119,
+      "late_deliveries": 40,
+      "late_delivery_rate": 33.61,
+      "average_delivery_time": 18.61,
+      "average_delivery_cost": 43.36
+    },
+    {
+      "store_id": "ST08",
+      "store_name": "QuickMart Sector 62",
+      "city": "Noida",
+      "zone": "Sector 62",
+      "total_orders": 125,
+      "delivered_orders": 117,
+      "cancelled_orders": 8,
+      "cancellation_rate": 6.4,
+      "total_deliveries": 117,
+      "late_deliveries": 38,
+      "late_delivery_rate": 32.48,
+      "average_delivery_time": 18.77,
+      "average_delivery_cost": 46.87
+    },
+    {
+      "store_id": "ST01",
+      "store_name": "QuickMart Dwarka",
+      "city": "Delhi",
+      "zone": "Dwarka",
+      "total_orders": 125,
+      "delivered_orders": 120,
+      "cancelled_orders": 5,
+      "cancellation_rate": 4.0,
+      "total_deliveries": 120,
+      "late_deliveries": 37,
+      "late_delivery_rate": 30.83,
+      "average_delivery_time": 19.44,
+      "average_delivery_cost": 44.94
+    },
+    {
+      "store_id": "ST11",
+      "store_name": "QuickMart Whitefield",
+      "city": "Bengaluru",
+      "zone": "Whitefield",
+      "total_orders": 125,
+      "delivered_orders": 116,
+      "cancelled_orders": 9,
+      "cancellation_rate": 7.2,
+      "total_deliveries": 116,
+      "late_deliveries": 34,
+      "late_delivery_rate": 29.31,
+      "average_delivery_time": 17.83,
+      "average_delivery_cost": 43.55
+    },
+    {
+      "store_id": "ST02",
+      "store_name": "QuickMart Rohini",
+      "city": "Delhi",
+      "zone": "Rohini",
+      "total_orders": 125,
+      "delivered_orders": 117,
+      "cancelled_orders": 8,
+      "cancellation_rate": 6.4,
+      "total_deliveries": 117,
+      "late_deliveries": 34,
+      "late_delivery_rate": 29.06,
+      "average_delivery_time": 17.15,
+      "average_delivery_cost": 43.2
+    },
+    {
+      "store_id": "ST10",
+      "store_name": "QuickMart Indiranagar",
+      "city": "Bengaluru",
+      "zone": "Indiranagar",
+      "total_orders": 125,
+      "delivered_orders": 119,
+      "cancelled_orders": 6,
+      "cancellation_rate": 4.8,
+      "total_deliveries": 119,
+      "late_deliveries": 31,
+      "late_delivery_rate": 26.05,
+      "average_delivery_time": 17.67,
+      "average_delivery_cost": 44.4
+    },
+    {
+      "store_id": "ST07",
+      "store_name": "QuickMart Sector 18",
+      "city": "Noida",
+      "zone": "Sector 18",
+      "total_orders": 125,
+      "delivered_orders": 120,
+      "cancelled_orders": 5,
+      "cancellation_rate": 4.0,
+      "total_deliveries": 120,
+      "late_deliveries": 31,
+      "late_delivery_rate": 25.83,
+      "average_delivery_time": 18.45,
+      "average_delivery_cost": 44.34
+    },
+    {
+      "store_id": "ST05",
+      "store_name": "QuickMart Sector 56",
+      "city": "Gurugram",
+      "zone": "Sector 56",
+      "total_orders": 125,
+      "delivered_orders": 116,
+      "cancelled_orders": 9,
+      "cancellation_rate": 7.2,
+      "total_deliveries": 116,
+      "late_deliveries": 28,
+      "late_delivery_rate": 24.14,
+      "average_delivery_time": 18.37,
+      "average_delivery_cost": 44.9
+    }
+  ],
+  "Q15": [
+    {
+      "group": "Peak Hours",
+      "total_deliveries": 559,
+      "late_deliveries": 294,
+      "late_delivery_rate": 52.59,
+      "average_delivery_time": 23.9,
+      "average_delivery_cost": 51.26
+    },
+    {
+      "group": "Non-Peak Hours",
+      "total_deliveries": 821,
+      "late_deliveries": 264,
+      "late_delivery_rate": 32.16,
+      "average_delivery_time": 18.8,
+      "average_delivery_cost": 42.58
+    }
+  ],
+  "Q16A": [
+    {
+      "group": "Short",
+      "total_deliveries": 491,
+      "late_deliveries": 107,
+      "late_delivery_rate": 21.79,
+      "average_delivery_time": 16.46,
+      "average_delivery_cost": 34.07
+    },
+    {
+      "group": "Medium",
+      "total_deliveries": 435,
+      "late_deliveries": 176,
+      "late_delivery_rate": 40.46,
+      "average_delivery_time": 20.87,
+      "average_delivery_cost": 46.47
+    },
+    {
+      "group": "Long",
+      "total_deliveries": 454,
+      "late_deliveries": 275,
+      "late_delivery_rate": 60.57,
+      "average_delivery_time": 25.63,
+      "average_delivery_cost": 58.74
+    }
+  ],
+  "Q16B": [
+    {
+      "group": "Clear",
+      "total_deliveries": 893,
+      "late_deliveries": 337,
+      "late_delivery_rate": 37.74,
+      "average_delivery_time": 20.22,
+      "average_delivery_cost": 45.84
+    },
+    {
+      "group": "Hot",
+      "total_deliveries": 279,
+      "late_deliveries": 107,
+      "late_delivery_rate": 38.35,
+      "average_delivery_time": 19.95,
+      "average_delivery_cost": 46.07
+    },
+    {
+      "group": "Rain",
+      "total_deliveries": 208,
+      "late_deliveries": 114,
+      "late_delivery_rate": 54.81,
+      "average_delivery_time": 24.85,
+      "average_delivery_cost": 47.23
+    }
+  ],
+  "Q17": [
+    {
+      "group": "Payment failure",
+      "cancelled_orders": 35,
+      "cancelled_order_value": 50552.25
+    },
+    {
+      "group": "Customer cancelled",
+      "cancelled_orders": 32,
+      "cancelled_order_value": 40384.75
+    },
+    {
+      "group": "Stock unavailable",
+      "cancelled_orders": 30,
+      "cancelled_order_value": 49054.25
+    },
+    {
+      "group": "Delivery capacity",
+      "cancelled_orders": 23,
+      "cancelled_order_value": 28234.75
+    }
+  ],
+  "Q17B": [
+    {
+      "group": "QuickMart Saket | Customer cancelled",
+      "cancelled_orders": 6,
+      "cancelled_order_value": 6274.5
+    },
+    {
+      "group": "QuickMart Saket | Payment failure",
+      "cancelled_orders": 6,
+      "cancelled_order_value": 11393.25
+    },
+    {
+      "group": "QuickMart HSR Layout | Customer cancelled",
+      "cancelled_orders": 6,
+      "cancelled_order_value": 8769.0
+    },
+    {
+      "group": "QuickMart Sohna Road | Stock unavailable",
+      "cancelled_orders": 5,
+      "cancelled_order_value": 8965.25
+    },
+    {
+      "group": "QuickMart Sector 62 | Customer cancelled",
+      "cancelled_orders": 5,
+      "cancelled_order_value": 5061.25
+    },
+    {
+      "group": "QuickMart Sector 137 | Delivery capacity",
+      "cancelled_orders": 5,
+      "cancelled_order_value": 5929.0
+    },
+    {
+      "group": "QuickMart Sector 137 | Stock unavailable",
+      "cancelled_orders": 5,
+      "cancelled_order_value": 6675.75
+    },
+    {
+      "group": "QuickMart HSR Layout | Payment failure",
+      "cancelled_orders": 5,
+      "cancelled_order_value": 5756.75
+    },
+    {
+      "group": "QuickMart Saket | Stock unavailable",
+      "cancelled_orders": 4,
+      "cancelled_order_value": 5941.0
+    },
+    {
+      "group": "QuickMart Sohna Road | Payment failure",
+      "cancelled_orders": 4,
+      "cancelled_order_value": 5202.0
+    }
+  ],
+  "Q18": {
+    "total_orders": 1380,
+    "gross_sales": 2234155,
+    "total_discount": 224454.75,
+    "net_revenue": 2009700.25,
+    "contribution": 432731.44,
+    "contribution_margin": 21.53,
+    "discount_rate": 10.05,
+    "product_cost": 1496025.81,
+    "delivery_cost": 63612,
+    "packaging_cost": 17331,
+    "average_order_value": 1456.3
+  },
+  "Q19": [
+    {
+      "customer_segment": "Budget",
+      "total_orders": 663,
+      "gross_sales": 1081580,
+      "total_discount": 137192.25,
+      "net_revenue": 944387.75,
+      "contribution": 180253.45,
+      "contribution_margin": 19.09,
+      "discount_rate": 12.68
+    },
+    {
+      "customer_segment": "Convenience",
+      "total_orders": 518,
+      "gross_sales": 819925,
+      "total_discount": 61208.0,
+      "net_revenue": 758717.0,
+      "contribution": 180068.55,
+      "contribution_margin": 23.73,
+      "discount_rate": 7.47
+    },
+    {
+      "customer_segment": "Premium",
+      "total_orders": 199,
+      "gross_sales": 332650,
+      "total_discount": 26054.5,
+      "net_revenue": 306595.5,
+      "contribution": 72409.44,
+      "contribution_margin": 23.62,
+      "discount_rate": 7.83
+    }
+  ],
+  "Q20": [
+    {
+      "category": "Fruits & Vegetables",
+      "total_line_items": 561,
+      "units_sold": 1149,
+      "net_revenue": 290796.25,
+      "contribution": 84046.27,
+      "contribution_margin": 28.9
+    },
+    {
+      "category": "Grocery & Staples",
+      "total_line_items": 549,
+      "units_sold": 1074,
+      "net_revenue": 289562.0,
+      "contribution": 12392.09,
+      "contribution_margin": 4.28
+    },
+    {
+      "category": "Household Essentials",
+      "total_line_items": 491,
+      "units_sold": 983,
+      "net_revenue": 289371.25,
+      "contribution": 83927.57,
+      "contribution_margin": 29.0
+    },
+    {
+      "category": "Snacks & Beverages",
+      "total_line_items": 568,
+      "units_sold": 1124,
+      "net_revenue": 260600.75,
+      "contribution": 67475.81,
+      "contribution_margin": 25.89
+    },
+    {
+      "category": "Frozen Foods",
+      "total_line_items": 477,
+      "units_sold": 957,
+      "net_revenue": 244679.75,
+      "contribution": 69005.1,
+      "contribution_margin": 28.2
+    },
+    {
+      "category": "Dairy & Eggs",
+      "total_line_items": 576,
+      "units_sold": 1155,
+      "net_revenue": 235490.25,
+      "contribution": 2535.74,
+      "contribution_margin": 1.08
+    },
+    {
+      "category": "Personal Care",
+      "total_line_items": 496,
+      "units_sold": 997,
+      "net_revenue": 210810.5,
+      "contribution": 56087.89,
+      "contribution_margin": 26.61
+    },
+    {
+      "category": "Bakery & Breakfast",
+      "total_line_items": 460,
+      "units_sold": 922,
+      "net_revenue": 188389.5,
+      "contribution": 57260.97,
+      "contribution_margin": 30.39
+    }
+  ],
+  "Q21": [
+    {
+      "discount_band": "A: No Discount",
+      "total_orders": 285,
+      "gross_sales": 449910,
+      "total_discount": 0,
+      "net_revenue": 449910,
+      "contribution": 128866.4,
+      "contribution_margin": 28.64,
+      "discount_rate": 0.0
+    },
+    {
+      "discount_band": "B: Up to 10%",
+      "total_orders": 577,
+      "gross_sales": 931785,
+      "total_discount": 68298.0,
+      "net_revenue": 863487.0,
+      "contribution": 207077.66,
+      "contribution_margin": 23.98,
+      "discount_rate": 7.33
+    },
+    {
+      "discount_band": "C: Above 10% to 20%",
+      "total_orders": 396,
+      "gross_sales": 644650,
+      "total_discount": 104204.25,
+      "net_revenue": 540445.75,
+      "contribution": 87731.76,
+      "contribution_margin": 16.23,
+      "discount_rate": 16.16
+    },
+    {
+      "discount_band": "D: Above 20%",
+      "total_orders": 122,
+      "gross_sales": 207810,
+      "total_discount": 51952.5,
+      "net_revenue": 155857.5,
+      "contribution": 9055.62,
+      "contribution_margin": 5.81,
+      "discount_rate": 25.0
+    }
+  ],
+  "Q22A": {
+    "loss_making_orders": 150,
+    "total_negative_contribution": -7254.31,
+    "average_negative_contribution": -48.36
+  },
+  "Q22B": [
+    {
+      "order_id": "ORD00712",
+      "gross_order_value": 3010,
+      "discount_amount": 752.5,
+      "net_order_value": 2257.5,
+      "total_product_cost": 2507.15,
+      "packaging_cost": 9,
+      "contribution": -311.65,
+      "delivery_cost": 53
+    },
+    {
+      "order_id": "ORD00723",
+      "gross_order_value": 2010,
+      "discount_amount": 502.5,
+      "net_order_value": 1507.5,
+      "total_product_cost": 1686.64,
+      "packaging_cost": 7,
+      "contribution": -253.14,
+      "delivery_cost": 67
+    },
+    {
+      "order_id": "ORD01291",
+      "gross_order_value": 1665,
+      "discount_amount": 416.25,
+      "net_order_value": 1248.75,
+      "total_product_cost": 1356.78,
+      "packaging_cost": 15,
+      "contribution": -168.03,
+      "delivery_cost": 45
+    },
+    {
+      "order_id": "ORD01325",
+      "gross_order_value": 735,
+      "discount_amount": 183.75,
+      "net_order_value": 551.25,
+      "total_product_cost": 653.31,
+      "packaging_cost": 8,
+      "contribution": -167.06,
+      "delivery_cost": 57
+    },
+    {
+      "order_id": "ORD01141",
+      "gross_order_value": 1365,
+      "discount_amount": 341.25,
+      "net_order_value": 1023.75,
+      "total_product_cost": 1145.71,
+      "packaging_cost": 9,
+      "contribution": -165.96,
+      "delivery_cost": 35
+    },
+    {
+      "order_id": "ORD00449",
+      "gross_order_value": 780,
+      "discount_amount": 195,
+      "net_order_value": 585,
+      "total_product_cost": 674.66,
+      "packaging_cost": 13,
+      "contribution": -155.66,
+      "delivery_cost": 53
+    },
+    {
+      "order_id": "ORD01297",
+      "gross_order_value": 1120,
+      "discount_amount": 280,
+      "net_order_value": 840,
+      "total_product_cost": 927.77,
+      "packaging_cost": 10,
+      "contribution": -149.77,
+      "delivery_cost": 52
+    },
+    {
+      "order_id": "ORD00343",
+      "gross_order_value": 995,
+      "discount_amount": 248.75,
+      "net_order_value": 746.25,
+      "total_product_cost": 843.33,
+      "packaging_cost": 7,
+      "contribution": -147.08,
+      "delivery_cost": 43
+    },
+    {
+      "order_id": "ORD00025",
+      "gross_order_value": 1230,
+      "discount_amount": 307.5,
+      "net_order_value": 922.5,
+      "total_product_cost": 992.06,
+      "packaging_cost": 13,
+      "contribution": -131.56,
+      "delivery_cost": 49
+    },
+    {
+      "order_id": "ORD01323",
+      "gross_order_value": 1190,
+      "discount_amount": 297.5,
+      "net_order_value": 892.5,
+      "total_product_cost": 990.28,
+      "packaging_cost": 7,
+      "contribution": -130.78,
+      "delivery_cost": 26
+    }
+  ],
+  "Q23": {
+    "order_revenue": 2009700.25,
+    "line_revenue": 2009700.25,
+    "order_contribution": 432731.44,
+    "line_contribution": 432731.44,
+    "revenue_difference": 0.0,
+    "contribution_difference": 0.0
+  }
+}

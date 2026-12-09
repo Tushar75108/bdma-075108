@@ -2,6 +2,18 @@
 
 **Student:** Tushar Raj Sharma | **Roll No.:** 075108 | **Section:** L
 
+[Back to BDMA portfolio](../README.md) · [Data dictionary](data_dictionary.md) · [Cleaning log](cleaning_log.md) · [Queries](queries/) · [Results](query_results/) · [Execution evidence](screenshots/)
+
+## Executive summary
+
+| Metric | Result |
+|---|---:|
+| Cleaned documents | 550 |
+| Intentional anomalies resolved | 18 |
+| Claims settled | 180 / 300 (60%) |
+| Pending submitted claim value | INR 2,285,000 |
+| Mean settlement duration | 11.46 days |
+
 ## Business context
 A fictional Indian health insurer manages policyholders, policies, hospitals and claims. The project demonstrates MongoDB document modeling, source-based cleaning, validation and operational analysis. All data are synthetic; amounts are INR; reporting date 31 December 2025.
 
@@ -43,7 +55,7 @@ Python standard-library generator uses seed 42. Eighteen deliberate anomalies: t
 - **Q35 — Monthly trends:** August has 45 claims and INR 3,756,000 submitted; plan staffing for peaks; one year cannot establish seasonality. [Recalculated result](query_results/Q35.json).
 
 ## Verification and evidence
-All 18 manifest entries restored or deduplicated; all 550 business records match the intended original dataset after excluding generated IDs and normalizing equivalent date strings. Seven screenshots supplied by the student are included in `screenshots/`; they demonstrate raw counts, deduplication, intermediate checks, unique indexes and Q26–28 (Q27 partially visible). Q29–35 were reported executed by the student; their JSON results here are independently recalculated in Python from the exported records, not captured mongosh outputs. Add remaining original screenshots before submission if available. Query scripts are consolidated equivalents with deterministic tie-breakers for rankings; they have not been run against Atlas by the assistant.
+All 18 manifest entries restored or deduplicated; all 550 business records match the intended original dataset after excluding generated IDs and normalizing equivalent date strings. The repository contains 22 student-supplied execution screenshots, including raw counts, cleaning, final validation, indexes and analytical outputs. See [execution evidence](screenshots/). The JSON query results are independently recalculated from the exports, not raw mongosh transcripts. Query scripts are consolidated equivalents with deterministic tie-breakers for rankings; they have not been run against Atlas by the assistant.
 
 ## Limitations and AI disclosure
 This is synthetic data with fixed distributions, simplified coverage and a single reporting year. Findings are illustrative. ChatGPT assisted with dataset generation, schema, query drafting, documentation and independent export checks. The student executed database imports, cleaning, indexing and business queries in Compass/Atlas. Review and explain all code and assumptions before submission. No actual patient records or credentials are included.
