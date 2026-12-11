@@ -1,0 +1,3 @@
+# Analytical query catalog
+
+Executable MongoDB aggregation pipelines are implemented as Python MQL dictionaries in `../services/`: `analytics.pipeline()` (PS01 overview, annual and market demand), `supplier_intelligence.supplier_pipeline()` (PS02 HHI/CR5 and PS03 Indian participation), `commercial.commercial_pipeline()` (PS04 bucket and methods), `strategy.strategy_pipeline()` (PS05 target market metrics), and `quality.quality_pipeline()` (quality audit). The strategy service computes eligible-market ratios, tied percentile ranks and weighted scores after server aggregation. These are the same functions used by the live dashboard; see automated tests for reproducibility. `../evidence/reproduce_benchmark.js` documents the benchmark query and index.

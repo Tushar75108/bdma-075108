@@ -1,0 +1,11 @@
+phase,run,executionTimeMillis,totalDocsExamined,totalKeysExamined,nReturned,executionSuccess,scan,blockingSort
+before,1,11,13160,0,20,True,COLLSCAN,True
+before,2,11,13160,0,20,True,COLLSCAN,True
+before,3,12,13160,0,20,True,COLLSCAN,True
+before,4,11,13160,0,20,True,COLLSCAN,True
+before,5,11,13160,0,20,True,COLLSCAN,True
+after,1,1,20,20,20,True,IXSCAN,False
+after,2,0,20,20,20,True,IXSCAN,False
+after,3,0,20,20,20,True,IXSCAN,False
+after,4,1,20,20,20,True,IXSCAN,False
+after,5,0,20,20,20,True,IXSCAN,False

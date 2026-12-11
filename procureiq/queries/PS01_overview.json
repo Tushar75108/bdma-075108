@@ -1,0 +1,217 @@
+[
+  {
+    "$match": {
+      "in_analysis_scope": true,
+      "procurement_category": "Works",
+      "fiscal_year": {
+        "$in": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "contract_value_usd": {
+        "$gte": 100000
+      }
+    }
+  },
+  {
+    "$facet": {
+      "annual": [
+        {
+          "$group": {
+            "_id": "$fiscal_year",
+            "contracts": {
+              "$sum": 1
+            },
+            "value": {
+              "$sum": "$contract_value_usd"
+            }
+          }
+        },
+        {
+          "$sort": {
+            "_id": 1
+          }
+        }
+      ],
+      "regions": [
+        {
+          "$group": {
+            "_id": "$region",
+            "contracts": {
+              "$sum": 1
+            },
+            "value": {
+              "$sum": "$contract_value_usd"
+            }
+          }
+        },
+        {
+          "$sort": {
+            "value": -1,
+            "_id": 1
+          }
+        }
+      ],
+      "markets": [
+        {
+          "$group": {
+            "_id": "$borrower_country",
+            "contracts": {
+              "$sum": 1
+            },
+            "value": {
+              "$sum": "$contract_value_usd"
+            }
+          }
+        },
+        {
+          "$sort": {
+            "value": -1,
+            "_id": 1
+          }
+        }
+      ],
+      "practices": [
+        {
+          "$group": {
+            "_id": "$project_global_practice",
+            "contracts": {
+              "$sum": 1
+            },
+            "value": {
+              "$sum": "$contract_value_usd"
+            }
+          }
+        },
+        {
+          "$sort": {
+            "value": -1,
+            "_id": 1
+          }
+        }
+      ],
+      "methods": [
+        {
+          "$group": {
+            "_id": "$procurement_method",
+            "contracts": {
+              "$sum": 1
+            },
+            "value": {
+              "$sum": "$contract_value_usd"
+            }
+          }
+        },
+        {
+          "$sort": {
+            "value": -1,
+            "_id": 1
+          }
+        }
+      ],
+      "overview": [
+        {
+          "$group": {
+            "_id": null,
+            "contracts": {
+              "$sum": 1
+            },
+            "value": {
+              "$sum": "$contract_value_usd"
+            },
+            "allocations": {
+              "$sum": "$supplier_count"
+            },
+            "projects": {
+              "$addToSet": "$project_id"
+            },
+            "targetContracts": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$and": [
+                      {
+                        "$gte": [
+                          "$contract_value_usd",
+                          1000000
+                        ]
+                      },
+                      {
+                        "$lte": [
+                          "$contract_value_usd",
+                          20000000
+                        ]
+                      }
+                    ]
+                  },
+                  1,
+                  0
+                ]
+              }
+            },
+            "targetValue": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$and": [
+                      {
+                        "$gte": [
+                          "$contract_value_usd",
+                          1000000
+                        ]
+                      },
+                      {
+                        "$lte": [
+                          "$contract_value_usd",
+                          20000000
+                        ]
+                      }
+                    ]
+                  },
+                  "$contract_value_usd",
+                  0
+                ]
+              }
+            }
+          }
+        },
+        {
+          "$set": {
+            "projects": {
+              "$size": "$projects"
+            }
+          }
+        }
+      ],
+      "suppliers": [
+        {
+          "$unwind": "$supplier_allocations"
+        },
+        {
+          "$group": {
+            "_id": null,
+            "total": {
+              "$sum": "$supplier_allocations.supplier_contract_amount_usd"
+            },
+            "india": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$eq": [
+                      "$supplier_allocations.supplier_country_code",
+                      "IN"
+                    ]
+                  },
+                  "$supplier_allocations.supplier_contract_amount_usd",
+                  0
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,133 @@
+[
+  {
+    "$match": {
+      "in_analysis_scope": true,
+      "procurement_category": "Works",
+      "fiscal_year": {
+        "$in": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "contract_value_usd": {
+        "$gte": 100000
+      }
+    }
+  },
+  {
+    "$facet": {
+      "sizes": [
+        {
+          "$bucket": {
+            "groupBy": "$contract_value_usd",
+            "boundaries": [
+              100000,
+              500000,
+              1000000,
+              5000000,
+              10000000,
+              20000000,
+              50000000,
+              100000000
+            ],
+            "default": "100M+",
+            "output": {
+              "contracts": {
+                "$sum": 1
+              },
+              "value": {
+                "$sum": "$contract_value_usd"
+              }
+            }
+          }
+        }
+      ],
+      "methods": [
+        {
+          "$group": {
+            "_id": "$procurement_method",
+            "contracts": {
+              "$sum": 1
+            },
+            "value": {
+              "$sum": "$contract_value_usd"
+            },
+            "targetContracts": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$and": [
+                      {
+                        "$gte": [
+                          "$contract_value_usd",
+                          1000000
+                        ]
+                      },
+                      {
+                        "$lte": [
+                          "$contract_value_usd",
+                          20000000
+                        ]
+                      }
+                    ]
+                  },
+                  1,
+                  0
+                ]
+              }
+            },
+            "targetValue": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$and": [
+                      {
+                        "$gte": [
+                          "$contract_value_usd",
+                          1000000
+                        ]
+                      },
+                      {
+                        "$lte": [
+                          "$contract_value_usd",
+                          20000000
+                        ]
+                      }
+                    ]
+                  },
+                  "$contract_value_usd",
+                  0
+                ]
+              }
+            }
+          }
+        },
+        {
+          "$sort": {
+            "value": -1
+          }
+        }
+      ],
+      "summary": [
+        {
+          "$group": {
+            "_id": null,
+            "contracts": {
+              "$sum": 1
+            },
+            "value": {
+              "$sum": "$contract_value_usd"
+            },
+            "median": {
+              "$median": {
+                "input": "$contract_value_usd",
+                "method": "approximate"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+]

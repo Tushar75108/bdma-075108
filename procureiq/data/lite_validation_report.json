@@ -1,0 +1,62 @@
+{
+  "status": "LOCAL_VALIDATION_PASS",
+  "scope": "All Works contracts FY2024\u2013FY2026 with whole-contract allocated value >= USD 100,000; no geography filter; all supplier allocations retained",
+  "collections": {
+    "contract_awards": {
+      "documents": 13160,
+      "estimated_bson_bytes": 8228217,
+      "file_bytes": 9000272
+    },
+    "projects": {
+      "documents": 906,
+      "estimated_bson_bytes": 588968,
+      "file_bytes": 588817
+    },
+    "suppliers": {
+      "documents": 10625,
+      "estimated_bson_bytes": 2030951,
+      "file_bytes": 2073893
+    }
+  },
+  "allocations": 14331,
+  "india_allocations": 557,
+  "global_usd": "38160001785.44",
+  "india_usd": "2335875850.080000",
+  "global_discrepancy_usd": "0.00",
+  "india_discrepancy_usd": "0.00",
+  "orphan_projects": 0,
+  "orphan_suppliers": 0,
+  "yearly": {
+    "2024": {
+      "contracts": 4291,
+      "allocations": 4663,
+      "usd": "13348557368.03",
+      "india_allocations": 248,
+      "india_usd": "944312075.70"
+    },
+    "2025": {
+      "contracts": 4882,
+      "allocations": 5339,
+      "usd": "12379155764.97",
+      "india_allocations": 140,
+      "india_usd": "549648580.85"
+    },
+    "2026": {
+      "contracts": 3987,
+      "allocations": 4329,
+      "usd": "12432288652.44",
+      "india_allocations": 169,
+      "india_usd": "841915193.53"
+    }
+  },
+  "unknown_supplier_allocations": 0,
+  "unknown_country_allocations": 48,
+  "borrower_labels": 133,
+  "target_size_contracts": 4178,
+  "source_sha256": {
+    "contract_awards_in_investment_project_financing_since_fy_2020_12-10-2026 (1).csv": "b579acbcf44c9e5a586e4f944c93e6a96a16fbe5d3358cac6bc6e66a43a1aedb",
+    "contract_awards_in_investment_project_financing_with_indian_suppliers_12-10-2026.csv": "52b9702d03532b352a169c1e00e4d3f6c031956d0fa3567d4751241cf3865209",
+    "all.xlsx": "916d710e1014db594cc6c9be409d2a381e5ef31d6f74e4c6709be057b41f3250",
+    "ProcureIQ_Phase3_Deployment_Ready.zip": "405499cf4eac6ae6ff5fefd34f945d63cc88ceffaa31c118ffab37090b9886f9"
+  }
+}

@@ -1,0 +1,59 @@
+[
+  {
+    "$match": {
+      "in_analysis_scope": true
+    }
+  },
+  {
+    "$group": {
+      "_id": null,
+      "Contracts": {
+        "$sum": 1
+      },
+      "Missing borrower codes": {
+        "$sum": {
+          "$cond": [
+            {
+              "$eq": [
+                "$borrower_country_code",
+                null
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "Missing practice": {
+        "$sum": {
+          "$cond": [
+            {
+              "$eq": [
+                "$project_global_practice",
+                null
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "Allocation mismatches": {
+        "$sum": {
+          "$cond": [
+            {
+              "$eq": [
+                "$contract_value_usd",
+                {
+                  "$sum": "$supplier_allocations.supplier_contract_amount_usd"
+                }
+              ]
+            },
+            0,
+            1
+          ]
+        }
+      }
+    }
+  }
+]

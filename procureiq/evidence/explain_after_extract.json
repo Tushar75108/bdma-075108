@@ -1,0 +1,93 @@
+{
+  "evidence_type": "Selected fields transcribed from live Atlas explain results; not full raw server response",
+  "cluster": "Cluster0",
+  "database": "procureiq_lite",
+  "collection": "contract_awards",
+  "command": {
+    "find": "contract_awards",
+    "filter": {
+      "borrower_country_code": "ET",
+      "fiscal_year": 2026,
+      "contract_value_usd": {
+        "$gte": 1000000,
+        "$lte": 20000000
+      }
+    },
+    "sort": {
+      "contract_value_usd": -1
+    },
+    "limit": 20,
+    "$db": "procureiq_lite"
+  },
+  "winningPlan": {
+    "stage": "LIMIT",
+    "limitAmount": 20,
+    "inputStage": {
+      "stage": "FETCH",
+      "inputStage": {
+        "stage": "IXSCAN",
+        "keyPattern": {
+          "borrower_country_code": 1,
+          "fiscal_year": 1,
+          "contract_value_usd": -1
+        },
+        "indexName": "idx_market_year_value_esr",
+        "isMultiKey": false,
+        "direction": "forward",
+        "indexBounds": {
+          "borrower_country_code": [
+            "[\"ET\", \"ET\"]"
+          ],
+          "fiscal_year": [
+            "[2026, 2026]"
+          ],
+          "contract_value_usd": [
+            "[20000000, 1000000]"
+          ]
+        }
+      }
+    }
+  },
+  "executionStats_runs": [
+    {
+      "run": 1,
+      "executionTimeMillis": 1,
+      "totalDocsExamined": 20,
+      "totalKeysExamined": 20,
+      "nReturned": 20,
+      "executionSuccess": true
+    },
+    {
+      "run": 2,
+      "executionTimeMillis": 0,
+      "totalDocsExamined": 20,
+      "totalKeysExamined": 20,
+      "nReturned": 20,
+      "executionSuccess": true
+    },
+    {
+      "run": 3,
+      "executionTimeMillis": 0,
+      "totalDocsExamined": 20,
+      "totalKeysExamined": 20,
+      "nReturned": 20,
+      "executionSuccess": true
+    },
+    {
+      "run": 4,
+      "executionTimeMillis": 1,
+      "totalDocsExamined": 20,
+      "totalKeysExamined": 20,
+      "nReturned": 20,
+      "executionSuccess": true
+    },
+    {
+      "run": 5,
+      "executionTimeMillis": 0,
+      "totalDocsExamined": 20,
+      "totalKeysExamined": 20,
+      "nReturned": 20,
+      "executionSuccess": true
+    }
+  ]
+}

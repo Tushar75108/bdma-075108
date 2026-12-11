@@ -1,0 +1,114 @@
+{
+  "prior_validation": {
+    "date": "2026-12-11",
+    "local_tests_passed": 6,
+    "python_compile": "passed",
+    "atlas_equivalent_pipeline": "passed",
+    "atlas_applied_limits": [],
+    "baseline": {
+      "contracts": 13160,
+      "allocations": 14331,
+      "projects": 906,
+      "value_usd": "38160001785.44",
+      "india_usd": "2335875850.08",
+      "target_contracts": 4178,
+      "target_value_usd": "17306195509.29"
+    },
+    "ethiopia_fy2026_target": {
+      "contracts": 38,
+      "allocations": 42,
+      "projects": 8,
+      "value_usd": "184921631.78",
+      "india_usd": "25192619.22"
+    },
+    "browser_test": "not run: Streamlit unavailable",
+    "direct_pymongo_test": "not run: PyMongo unavailable; Atlas connector verified equivalent pipeline",
+    "hour11": {
+      "pytest": "13 passed in 0.97s",
+      "compile": "passed",
+      "live_atlas_equivalent_pipeline": {
+        "full": {
+          "groups": 133,
+          "total": "38160001785.44",
+          "turkiye_hhi": "109.2106321701177970817580176256282",
+          "turkiye_cr5": "14.03197152503035471391178083229306",
+          "india_domestic": "1447503218.62",
+          "india_other": "888372631.46",
+          "unknown_country_rows": 48,
+          "unknown_country_value": "992810686.68"
+        },
+        "ethiopia_fy2026_target": {
+          "contracts": 38,
+          "known_suppliers": 42,
+          "total": "184921631.78",
+          "india": "25192619.22",
+          "hhi": "466.1812947452203333029326835389754",
+          "cr5": "38.57970356592751022500197407678315"
+        }
+      },
+      "limitations": [
+        "Streamlit and PyMongo not installed; browser and direct connection not tested",
+        "Atlas equivalent pipeline tested; local implementation compared at selected metrics",
+        "No repository or database changes"
+      ]
+    }
+  },
+  "hour12": {
+    "tests": "19 passed in 1.44s",
+    "live_atlas": {
+      "strategy_groups": 113,
+      "eligible": 30,
+      "top": [
+        {
+          "code": "ET",
+          "score": 84.3103448275862,
+          "demand": "617352466.65",
+          "contracts": 142
+        },
+        {
+          "code": "TZ",
+          "score": 83.27586206896551,
+          "demand": "1321195161.11",
+          "contracts": 253
+        },
+        {
+          "code": "MZ",
+          "score": 70.17241379310344,
+          "demand": "496256011.30",
+          "contracts": 102
+        }
+      ],
+      "commercial_full": {
+        "contracts": 13160,
+        "value": "38160001785.44",
+        "approx_median": 460955.61144970416,
+        "bucket_counts": [
+          6865,
+          1809,
+          3082,
+          684,
+          412,
+          200,
+          79,
+          29
+        ]
+      },
+      "commercial_ethiopia_2026_target": {
+        "contracts": 38,
+        "value": "184921631.78",
+        "bucket_counts": [
+          28,
+          4,
+          6
+        ],
+        "approx_median": 2668466.56
+      }
+    },
+    "limits": [
+      "Live aggregation validated through Atlas plugin, not direct PyMongo. Strategy server grouping equivalent; eligibility and ratios also computed locally.",
+      "Browser rendering not tested; Streamlit absent.",
+      "Offline median exact; live median approximate.",
+      "Technical quality checks compared against Hour 9 verified results."
+    ]
+  }
+}

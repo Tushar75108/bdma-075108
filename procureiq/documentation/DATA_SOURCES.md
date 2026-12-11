@@ -1,0 +1,7 @@
+# Data sources and attribution
+
+World Bank Group, [Contract Awards in Investment Project Financing (Since FY2020)](https://financesone.worldbank.org/d/DS00005), downloaded 10 December 2026; [Indian suppliers view](https://financesone.worldbank.org/d/DS01167) used as an independent reconciliation source. World Bank, [Projects & Operations](https://datacatalog.worldbank.org/search/dataset/0037800/world-bank-projects-operations), Excel workbook downloaded 10 December 2026. Main procurement and project catalog pages identify CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ ; additional World Bank data terms: https://datacatalog.worldbank.org/public-licenses.
+
+Changes: selected FY2024–FY2026 Works awards with whole-contract value ≥ USD 100,000, grouped allocations by contract, normalized missing values and types, rebuilt supplier observations, restricted projects and sector metadata to referenced projects, and converted to MongoDB Extended JSON. Raw source CSVs and Excel are not duplicated in the repository-ready package; original downloads must be retained separately. The Indian view is not appended to global records. This is an independent academic analysis and is not endorsed by the World Bank.
+
+See `../data/lite_validation_report.json` for original input SHA-256 values and local validation. The three included JSON exports are the final Lite documents, sorted by ID and serialized with consistent keys; timestamps preserve the original UTC instant. Older full-scope phase reports are historical, not final dashboard totals.

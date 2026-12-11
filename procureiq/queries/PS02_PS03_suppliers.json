@@ -1,0 +1,378 @@
+[
+  {
+    "$match": {
+      "in_analysis_scope": true,
+      "procurement_category": "Works",
+      "fiscal_year": {
+        "$in": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "contract_value_usd": {
+        "$gte": 100000
+      }
+    }
+  },
+  {
+    "$unwind": "$supplier_allocations"
+  },
+  {
+    "$facet": {
+      "competition": [
+        {
+          "$group": {
+            "_id": {
+              "market": "$borrower_country",
+              "code": "$borrower_country_code",
+              "supplier": "$supplier_allocations.supplier_id",
+              "known": {
+                "$eq": [
+                  "$supplier_allocations.unknown_supplier_id",
+                  false
+                ]
+              }
+            },
+            "value": {
+              "$sum": "$supplier_allocations.supplier_contract_amount_usd"
+            }
+          }
+        },
+        {
+          "$sort": {
+            "value": -1,
+            "_id.supplier": 1
+          }
+        },
+        {
+          "$group": {
+            "_id": {
+              "market": "$_id.market",
+              "code": "$_id.code"
+            },
+            "total": {
+              "$sum": "$value"
+            },
+            "knownValue": {
+              "$sum": {
+                "$cond": [
+                  "$_id.known",
+                  "$value",
+                  0
+                ]
+              }
+            },
+            "knownSuppliers": {
+              "$sum": {
+                "$cond": [
+                  "$_id.known",
+                  1,
+                  0
+                ]
+              }
+            },
+            "squares": {
+              "$sum": {
+                "$cond": [
+                  "$_id.known",
+                  {
+                    "$multiply": [
+                      "$value",
+                      "$value"
+                    ]
+                  },
+                  0
+                ]
+              }
+            },
+            "ranked": {
+              "$push": {
+                "known": "$_id.known",
+                "value": "$value"
+              }
+            }
+          }
+        },
+        {
+          "$set": {
+            "coverage": {
+              "$cond": [
+                {
+                  "$gt": [
+                    "$total",
+                    0
+                  ]
+                },
+                {
+                  "$multiply": [
+                    100,
+                    {
+                      "$divide": [
+                        "$knownValue",
+                        "$total"
+                      ]
+                    }
+                  ]
+                },
+                null
+              ]
+            },
+            "hhi": {
+              "$cond": [
+                {
+                  "$gt": [
+                    {
+                      "$multiply": [
+                        "$knownValue",
+                        "$knownValue"
+                      ]
+                    },
+                    0
+                  ]
+                },
+                {
+                  "$multiply": [
+                    10000,
+                    {
+                      "$divide": [
+                        "$squares",
+                        {
+                          "$multiply": [
+                            "$knownValue",
+                            "$knownValue"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                null
+              ]
+            },
+            "cr5": {
+              "$cond": [
+                {
+                  "$gt": [
+                    "$knownValue",
+                    0
+                  ]
+                },
+                {
+                  "$multiply": [
+                    100,
+                    {
+                      "$divide": [
+                        {
+                          "$sum": {
+                            "$map": {
+                              "input": {
+                                "$slice": [
+                                  {
+                                    "$filter": {
+                                      "input": "$ranked",
+                                      "as": "r",
+                                      "cond": "$$r.known"
+                                    }
+                                  },
+                                  5
+                                ]
+                              },
+                              "as": "r",
+                              "in": "$$r.value"
+                            }
+                          }
+                        },
+                        "$knownValue"
+                      ]
+                    }
+                  ]
+                },
+                null
+              ]
+            }
+          }
+        },
+        {
+          "$unset": [
+            "ranked",
+            "squares"
+          ]
+        },
+        {
+          "$sort": {
+            "total": -1
+          }
+        }
+      ],
+      "markets": [
+        {
+          "$group": {
+            "_id": {
+              "market": "$borrower_country",
+              "code": "$borrower_country_code"
+            },
+            "total": {
+              "$sum": "$supplier_allocations.supplier_contract_amount_usd"
+            },
+            "india": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$eq": [
+                      "$supplier_allocations.supplier_country_code",
+                      "IN"
+                    ]
+                  },
+                  "$supplier_allocations.supplier_contract_amount_usd",
+                  0
+                ]
+              }
+            },
+            "allocations": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$eq": [
+                      "$supplier_allocations.supplier_country_code",
+                      "IN"
+                    ]
+                  },
+                  1,
+                  0
+                ]
+              }
+            }
+          }
+        },
+        {
+          "$sort": {
+            "india": -1
+          }
+        }
+      ],
+      "annual": [
+        {
+          "$group": {
+            "_id": "$fiscal_year",
+            "total": {
+              "$sum": "$supplier_allocations.supplier_contract_amount_usd"
+            },
+            "india": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$eq": [
+                      "$supplier_allocations.supplier_country_code",
+                      "IN"
+                    ]
+                  },
+                  "$supplier_allocations.supplier_contract_amount_usd",
+                  0
+                ]
+              }
+            },
+            "allocations": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$eq": [
+                      "$supplier_allocations.supplier_country_code",
+                      "IN"
+                    ]
+                  },
+                  1,
+                  0
+                ]
+              }
+            }
+          }
+        },
+        {
+          "$sort": {
+            "_id": 1
+          }
+        }
+      ],
+      "split": [
+        {
+          "$match": {
+            "supplier_allocations.supplier_country_code": "IN"
+          }
+        },
+        {
+          "$group": {
+            "_id": {
+              "$cond": [
+                {
+                  "$eq": [
+                    "$borrower_country_code",
+                    "IN"
+                  ]
+                },
+                "India",
+                "Other borrower labels"
+              ]
+            },
+            "value": {
+              "$sum": "$supplier_allocations.supplier_contract_amount_usd"
+            },
+            "allocations": {
+              "$sum": 1
+            },
+            "contracts": {
+              "$addToSet": "$_id"
+            }
+          }
+        },
+        {
+          "$project": {
+            "value": 1,
+            "allocations": 1,
+            "contracts": {
+              "$size": "$contracts"
+            }
+          }
+        }
+      ],
+      "quality": [
+        {
+          "$group": {
+            "_id": null,
+            "total": {
+              "$sum": "$supplier_allocations.supplier_contract_amount_usd"
+            },
+            "unknown": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$eq": [
+                      "$supplier_allocations.supplier_country_code",
+                      null
+                    ]
+                  },
+                  "$supplier_allocations.supplier_contract_amount_usd",
+                  0
+                ]
+              }
+            },
+            "unknownRows": {
+              "$sum": {
+                "$cond": [
+                  {
+                    "$eq": [
+                      "$supplier_allocations.supplier_country_code",
+                      null
+                    ]
+                  },
+                  1,
+                  0
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+]

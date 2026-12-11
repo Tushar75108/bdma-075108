@@ -1,0 +1,41 @@
+{
+  "before": {
+    "median_ms": 11,
+    "mean_ms": 11.2,
+    "docs_examined": 13160,
+    "keys_examined": 0,
+    "database_indexes": 3,
+    "database_index_bytes": 806912
+  },
+  "after": {
+    "median_ms": 0,
+    "mean_ms": 0.4,
+    "docs_examined": 20,
+    "keys_examined": 20,
+    "database_indexes": 4,
+    "database_index_bytes": 1097728
+  },
+  "documents_examined_reduction_percent": 99.84802431610942,
+  "document_examination_ratio": 658.0,
+  "mean_reported_time_reduction_percent": 96.42857142857143,
+  "added_database_index_bytes": 290816,
+  "database_document_count_before": 24691,
+  "database_document_count_after": 24691,
+  "database_bson_bytes_before": 10848136,
+  "database_bson_bytes_after": 10848136,
+  "index": {
+    "name": "idx_market_year_value_esr",
+    "key": {
+      "borrower_country_code": 1,
+      "fiscal_year": 1,
+      "contract_value_usd": -1
+    }
+  },
+  "limitations": [
+    "0 ms is timer resolution, not zero elapsed time",
+    "Five sequential runs each; no cache control or concurrency/load test",
+    "Only returned counts compared; baseline result IDs were not captured",
+    "Single query shape; no claim of universal speedup",
+    "JSON extracts are not full raw explain responses"
+  ]
+}
