@@ -29,9 +29,12 @@ ProcureIQ converts World Bank procurement history into a structured market-scree
 The proposed 90-day pilot allocates $10,000 per market and targets five qualified procurement notices per market. It is an assumption, not a forecast. Ethiopia and Tanzania remain in the top three across all eight alternative weight scenarios; Mozambique appears in six.
 
 ## Architecture
-World Bank source files → profiling and ETL → three MongoDB collections → server-side MQL aggregation → Python scoring and Plotly → seven-page Streamlit dashboard. See [model](documentation/MODEL.md), [data sources](documentation/DATA_SOURCES.md), [query catalog](queries/README.md), and [benchmark evidence](evidence/README.md).
+World Bank source files → profiling and ETL → three authoritative MongoDB collections → server-side MQL aggregation and percentile scoring → materialized `dashboard_analytics` collection → native MongoDB Atlas Charts dashboard (8 KPIs + 12 analytical visuals). See [model](documentation/MODEL.md), [data sources](documentation/DATA_SOURCES.md), [query catalog](queries/README.md), and [benchmark evidence](evidence/README.md).
 
-## Run and deploy
+## Primary dashboard — MongoDB Atlas Charts
+[Open ProcureIQ dashboard](https://charts.mongodb.com/charts-project-0-xxvnliv/dashboards/fbfb6a72-8ea2-4968-9603-af6c1240d556). Access is governed by Atlas sharing permissions; external professor access has not yet been verified. No Streamlit deployment is required. See [native dashboard guide](documentation/ATLAS_CHARTS.md), [chart configuration](queries/atlas_chart_config.json), [snapshot](data/dashboard_analytics.json) and [validation queries](queries/atlas_dashboard_validation.mongosh.js).
+
+## Optional supplementary Streamlit prototype
 The application entrypoint is `app.py`; requirements are in `requirements.txt`. Optional local setup: install the dependencies and run `streamlit run app.py` from this folder. On Streamlit Community Cloud choose `procureiq/app.py` as the entrypoint when the project is in the parent repository. Offline mode uses `data/contract_awards.json`; no credentials required. For live mode, configure `MONGODB_URI` only in private hosting secrets or the environment using a database-scoped read-only account and permitted network access. Never commit credentials. A failed live connection is not silently replaced with offline results.
 
 ## Repository map
@@ -45,4 +48,7 @@ The application entrypoint is `app.py`; requirements are in `requirements.txt`. 
 - `documentation/`: model, attribution and historical phase documents.
 
 ## Evidence and limitations
-Atlas verified 24,691 documents, no orphan references, and zero allocation-sum mismatches. ESR compound index changed COLLSCAN + SORT to IXSCAN + FETCH + LIMIT, reducing documents examined 13,160 → 20 (99.85%) with 284 KiB extra index storage. Five runs per phase, no controlled load/cache test. Result counts (not IDs) compared. 19 automated analytical tests passed; actual browser rendering, direct PyMongo connection and cloud deployment remain pending. Historical allocated award value is not revenue, disbursement, win rate, or future tender availability. Regional borrower labels are not countries. Unknown registration is retained, and the model uses analyst-selected thresholds and weights. The data are transformed World Bank public records; see attribution.
+Atlas verified 24,691 authoritative documents plus 357 derived dashboard documents (25,048 total), no orphan references, and zero allocation-sum mismatches. ESR compound index changed COLLSCAN + SORT to IXSCAN + FETCH + LIMIT, reducing documents examined 13,160 → 20 (99.85%) with 284 KiB extra index storage. Five runs per phase, no controlled load/cache test. Result counts (not IDs) compared. 19 automated analytical tests passed; the optional Streamlit browser rendering, direct PyMongo connection and cloud deployment were not certified. Native Atlas Charts was built separately and its individual visuals reviewed from user screenshots. Final external sharing and consolidated layout verification remain pending. Historical allocated award value is not revenue, disbursement, win rate, or future tender availability. Regional borrower labels are not countries. Unknown registration is retained, and the model uses analyst-selected thresholds and weights. The data are transformed World Bank public records; see attribution.
+
+## Version history
+The [Hour 13 manifest](documentation/FILE_MANIFEST.json) is a historical baseline for the original 51-file package, not a manifest of this updated tree. Native Atlas Charts supersedes Streamlit as the primary visualization deliverable.

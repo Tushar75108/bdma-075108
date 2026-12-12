@@ -1,0 +1,317 @@
+{
+  "source": "procureiq_lite.dashboard_analytics",
+  "dashboard_url": "https://charts.mongodb.com/charts-project-0-xxvnliv/dashboards/fbfb6a72-8ea2-4968-9603-af6c1240d556",
+  "format": "Manual Atlas Charts setup recipe; not a native import format",
+  "kpis": [
+    {
+      "title": "Borrower labels",
+      "type": "Number",
+      "query": {
+        "dataset": "kpi",
+        "label": "Borrower labels"
+      },
+      "value": "metric_value",
+      "aggregation": "SUM",
+      "decimals": 0,
+      "unit": "labels"
+    },
+    {
+      "title": "Contracts",
+      "type": "Number",
+      "query": {
+        "dataset": "kpi",
+        "label": "Contracts"
+      },
+      "value": "metric_value",
+      "aggregation": "SUM",
+      "decimals": 0,
+      "unit": "contracts"
+    },
+    {
+      "title": "Indian award share",
+      "type": "Number",
+      "query": {
+        "dataset": "kpi",
+        "label": "Indian award share"
+      },
+      "value": "metric_value",
+      "aggregation": "SUM",
+      "decimals": 2,
+      "unit": "percent"
+    },
+    {
+      "title": "Indian award value",
+      "type": "Number",
+      "query": {
+        "dataset": "kpi",
+        "label": "Indian award value"
+      },
+      "value": "metric_value",
+      "aggregation": "SUM",
+      "decimals": 2,
+      "unit": "USD billions"
+    },
+    {
+      "title": "Referenced projects",
+      "type": "Number",
+      "query": {
+        "dataset": "kpi",
+        "label": "Referenced projects"
+      },
+      "value": "metric_value",
+      "aggregation": "SUM",
+      "decimals": 0,
+      "unit": "projects"
+    },
+    {
+      "title": "Target contracts",
+      "type": "Number",
+      "query": {
+        "dataset": "kpi",
+        "label": "Target contracts"
+      },
+      "value": "metric_value",
+      "aggregation": "SUM",
+      "decimals": 0,
+      "unit": "contracts"
+    },
+    {
+      "title": "Target segment value",
+      "type": "Number",
+      "query": {
+        "dataset": "kpi",
+        "label": "Target segment value"
+      },
+      "value": "metric_value",
+      "aggregation": "SUM",
+      "decimals": 2,
+      "unit": "USD billions"
+    },
+    {
+      "title": "Total award value",
+      "type": "Number",
+      "query": {
+        "dataset": "kpi",
+        "label": "Total award value"
+      },
+      "value": "metric_value",
+      "aggregation": "SUM",
+      "decimals": 2,
+      "unit": "USD billions"
+    }
+  ],
+  "charts": [
+    {
+      "section": "PS01",
+      "title": "Annual Procurement Demand",
+      "type": "Grouped Column",
+      "query": {
+        "dataset": "annual"
+      },
+      "x": "label",
+      "y": "award_billion",
+      "aggregation": "SUM",
+      "sort": "category ascending"
+    },
+    {
+      "section": "PS01",
+      "title": "Top 10 Borrower Markets",
+      "type": "Grouped Bar",
+      "query": {
+        "dataset": "markets",
+        "sort_order": {
+          "$lte": 10
+        }
+      },
+      "x": "award_billion",
+      "y": "label",
+      "aggregation": "SUM",
+      "sort": "value descending"
+    },
+    {
+      "section": "PS01",
+      "title": "Regional Procurement Demand",
+      "type": "Grouped Bar",
+      "query": {
+        "dataset": "regions"
+      },
+      "x": "award_billion",
+      "y": "label",
+      "aggregation": "SUM",
+      "sort": "value descending"
+    },
+    {
+      "section": "PS02",
+      "title": "Supplier Concentration Index (HHI)",
+      "type": "Grouped Bar",
+      "query": {
+        "dataset": "competition",
+        "sort_order": {
+          "$lte": 15
+        }
+      },
+      "x": "hhi",
+      "y": "label",
+      "aggregation": "MAX",
+      "sort": "value descending"
+    },
+    {
+      "section": "PS02",
+      "title": "Top Five Supplier Concentration (CR5)",
+      "type": "Grouped Bar",
+      "query": {
+        "dataset": "competition",
+        "sort_order": {
+          "$lte": 15
+        }
+      },
+      "x": "cr5_pct",
+      "y": "label",
+      "aggregation": "MAX",
+      "sort": "value descending"
+    },
+    {
+      "section": "PS02",
+      "title": "Market Demand vs Supplier Concentration",
+      "type": "Scatter",
+      "query": {
+        "dataset": "competition",
+        "sort_order": {
+          "$lte": 15
+        }
+      },
+      "x": "award_billion",
+      "y": "hhi",
+      "aggregation": "none",
+      "sort": "none",
+      "color": "label"
+    },
+    {
+      "section": "PS03",
+      "title": "Indian Supplier Award Trend",
+      "type": "Line",
+      "query": {
+        "dataset": "indiaAnnual"
+      },
+      "x": "label",
+      "y": "award_million",
+      "aggregation": "SUM",
+      "sort": "category ascending"
+    },
+    {
+      "section": "PS03",
+      "title": "Indian Supplier Market Penetration",
+      "type": "Grouped Bar",
+      "query": {
+        "dataset": "indiaMarkets",
+        "label": {
+          "$ne": "India"
+        }
+      },
+      "x": "india_share_pct",
+      "y": "label",
+      "aggregation": "MAX",
+      "sort": "value descending"
+    },
+    {
+      "section": "PS04",
+      "title": "Procurement Contract Size Distribution",
+      "type": "Grouped Column",
+      "query": [
+        {
+          "$match": {
+            "dataset": "sizes"
+          }
+        },
+        {
+          "$addFields": {
+            "ordered_label": {
+              "$concat": [
+                {
+                  "$toString": "$sort_order"
+                },
+                ". ",
+                "$label"
+              ]
+            }
+          }
+        }
+      ],
+      "x": "ordered_label",
+      "y": "contracts",
+      "aggregation": "SUM",
+      "sort": "category ascending"
+    },
+    {
+      "section": "PS04",
+      "title": "Target Segment Procurement Methods",
+      "type": "Donut",
+      "query": {
+        "dataset": "methods"
+      },
+      "x": "label",
+      "y": "contracts",
+      "aggregation": "SUM",
+      "sort": "value descending",
+      "label": "label",
+      "arc": "contracts"
+    },
+    {
+      "section": "PS05",
+      "title": "Strategic Market Opportunity Ranking",
+      "type": "Table",
+      "query": {
+        "dataset": "strategy",
+        "sort_order": {
+          "$lte": 10
+        }
+      },
+      "x": null,
+      "y": null,
+      "aggregation": null,
+      "sort": "score descending",
+      "groups": [
+        "label"
+      ],
+      "values": [
+        [
+          "sort_order",
+          "MIN"
+        ],
+        [
+          "award_billion",
+          "MAX"
+        ],
+        [
+          "foreign_share_pct",
+          "MAX"
+        ],
+        [
+          "india_share_pct",
+          "MAX"
+        ],
+        [
+          "hhi",
+          "MAX"
+        ],
+        [
+          "score",
+          "MAX"
+        ]
+      ],
+      "totals": false
+    },
+    {
+      "section": "PS05",
+      "title": "Strategic Ranking Sensitivity Analysis",
+      "type": "Grouped Column",
+      "query": {
+        "dataset": "sensitivity"
+      },
+      "x": "label",
+      "y": "top3_frequency",
+      "aggregation": "MAX",
+      "sort": "value descending"
+    }
+  ]
+}
