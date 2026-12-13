@@ -1,2 +1,0 @@
-pymongo[srv]>=4.8,<5
-pytest>=8,<10
