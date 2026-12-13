@@ -40,4 +40,4 @@ bdma-075108/
 
 ## Academic transparency
 
-Assignments use fictional synthetic data and do not describe actual companies or patients. ChatGPT assisted with data generation, query drafting, verification and documentation. The student executed database operations and provided exports and screenshots. Independent Python results are distinguished from MongoDB console evidence. Keep credentials out of version control.
+Assignments use fictional synthetic data and do not describe actual companies or patients. ChatGPT assisted with data generation and documentation. The student executed database operations and provided exports and screenshots. Independent Python results are distinguished from MongoDB console evidence. Keep credentials out of version control.
