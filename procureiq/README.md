@@ -55,3 +55,6 @@ The [Hour 13 manifest](documentation/FILE_MANIFEST.json) is a historical baselin
 
 ## Academic compliance additions
 [Guarded reproduction loader](etl/load_atlas.py) · [Executable presentation pipeline](queries/PS03_presentation_pipeline.json) · [Actual Atlas results](evidence/PS03_presentation_result.json) · [Audit corrections and remaining checks](documentation/ACADEMIC_AUDIT.md).
+
+## Final submission
+See the [submission evidence index and checklist](submission/README.md) and [technical closure record](documentation/TECHNICAL_CLOSURE.md). Final presentation and report binaries are maintained separately until team details are confirmed and the files are uploaded.
