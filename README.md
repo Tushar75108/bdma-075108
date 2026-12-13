@@ -1,29 +1,43 @@
-# Big Data Management and Analytics (BDMA)
+# Big Data Management and Analytics (BDMA) — Individual Assignments
 
-**Tushar Raj Sharma | Roll No. 075108 | Section L**
+**Tushar Raj Sharma | Roll No. 075108 | Section L | FORE School of Management**
 
-FORE School of Management — MongoDB data management, analytical aggregation and managerial decision support.
+This repository contains the two individual BDMA assignments. The end-term group project is maintained in a separate repository.
 
-| Coursework | Business domain | Deliverables |
+## Submission links
+
+| Coursework | GitHub submission | Documentation |
 |---|---|---|
-| [Assignment 1 — Aarogya Health Insurance](assignment1/README.md) | Insurance claims | Four collections, cleaning and ten business analyses |
-| [Assignment 2 — QuickMart](assignment2/README.md) | Quick-commerce operations | Five collections, business analytics and financial reconciliation |
-| [Final project — ProcureIQ](https://github.com/Tushar75108/ProcureIQ) | International procurement | World Bank data, five analytical questions, MongoDB Atlas dashboard and index benchmark |
+| Assignment 1 — Aarogya Health Insurance | [Assignment 1 folder](https://github.com/Tushar75108/bdma-075108/tree/main/assignment1) | [README](assignment1/README.md) |
+| Assignment 2 — QuickMart | [Assignment 2 folder](https://github.com/Tushar75108/bdma-075108/tree/main/assignment2) | [README](assignment2/README.md) |
+| End-term project — ProcureIQ | [Dedicated project repository](https://github.com/Tushar75108/ProcureIQ) | [Project README](https://github.com/Tushar75108/ProcureIQ#readme) |
 
-## Separate final project — ProcureIQ
+## Assignment overview
 
-The final project is maintained in its [dedicated GitHub repository](https://github.com/Tushar75108/ProcureIQ). This repository contains the two individual assignments.
+| | Assignment 1 | Assignment 2 |
+|---|---|---|
+| Business domain | Health insurance claims | Quick-commerce operations and profitability |
+| MongoDB collections | 4 | 5 |
+| Raw / cleaned documents | 553 / 550 | 3,292 / 3,292 |
+| Analytical work | Ten business analyses; 18 controlled anomalies resolved | Two business problems; operational and financial reconciliation |
+| Data | Synthetic | Synthetic |
 
-Global Procurement Market Intelligence and Strategic Opportunity Assessment for Indian Suppliers Using MongoDB Atlas.
+Each assignment includes raw and cleaned datasets, a data dictionary, generation scripts, MongoDB queries, independently calculated results and execution screenshots. Reproduction instructions and limitations are in the respective READMEs.
 
-The project analyses 13,160 World Bank Works contracts worth USD 38.160 billion (FY2024–FY2026) and ranks 30 eligible international markets. Ethiopia, Tanzania and Mozambique are prioritized for further research.
+## Separate end-term project
 
-- [Project methodology, results and reproduction](https://github.com/Tushar75108/ProcureIQ#readme)
-- [Native Atlas dashboard](https://charts.mongodb.com/charts-project-0-xxvnliv/dashboards/fbfb6a72-8ea2-4968-9603-af6c1240d556) (viewer permissions required)
-- [Submission resources](https://github.com/Tushar75108/ProcureIQ/blob/main/submission/README.md)
+[ProcureIQ](https://github.com/Tushar75108/ProcureIQ) analyses historical World Bank Works procurement awards and prioritizes international markets for Indian infrastructure suppliers. Its datasets, methodology, Atlas dashboard and benchmark evidence are maintained in its own repository, not duplicated here.
 
-Assignments 1 and 2 use fictional synthetic data. ProcureIQ uses transformed public World Bank records. Historical awards are not forecasts.
+## Repository structure
+
+```text
+bdma-075108/
+├── README.md
+├── .gitignore
+├── assignment1/
+└── assignment2/
+```
 
 ## Academic transparency
 
-ChatGPT assisted with synthetic data generation, query drafting, verification and documentation. Database execution and exports were performed by the student; independent Python results are distinguished from MongoDB console evidence. AI-assisted analysis and documentation are subject to student review. Credentials must not be committed.
+Assignments use fictional synthetic data and do not describe actual companies or patients. ChatGPT assisted with data generation, query drafting, verification and documentation. The student executed database operations and provided exports and screenshots. Independent Python results are distinguished from MongoDB console evidence. Keep credentials out of version control.

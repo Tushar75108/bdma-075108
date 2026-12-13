@@ -2,7 +2,7 @@
 
 **Student:** Tushar Raj Sharma | **Roll No.:** 075108 | **Section:** L
 
-[Back to BDMA portfolio](../README.md) · [Data dictionary](data_dictionary.md) · [Cleaning log](cleaning_log.md) · [Queries](queries/) · [Results](query_results/) · [Execution evidence](screenshots/)
+[Back to individual assignments](../README.md) · [Data dictionary](data_dictionary.md) · [Cleaning log](cleaning_log.md) · [Queries](queries/) · [Results](query_results/) · [Execution evidence](screenshots/)
 
 ## Executive summary
 
@@ -37,6 +37,8 @@ Database: `aarogya_health_insurance`. Customers → policies, policies → claim
 Python standard-library generator uses seed 42. Eighteen deliberate anomalies: three duplicates, two missing values, two numeric strings, three category inconsistencies, three negative values, three broken references, one invalid date and one excessive approved amount. The cleaning script keeps the first copy of exact duplicates and restores recorded source values with guarded updates. This is appropriate for synthetic data with known originals; real data would require independently verified sources. Pending approval and nonapplicable settlement/rejection fields remain null. See [data dictionary](data_dictionary.md), [cleaning log](cleaning_log.md) and [manifest](anomaly_manifest.json).
 
 ## Reproduce
+
+From the cloned repository root, enter `assignment1/` before running the commands below.
 1. Run `python generate_dataset.py` if regeneration is needed. The included raw JSON arrays are already generated.
 2. Connect Compass to Atlas or a local MongoDB deployment. Create a **fresh** database `aarogya_health_insurance` with four empty collections; import corresponding raw JSON files once. Do not import cleaned data on top of raw data.
 3. Run `queries/data_import_validation.js`, `queries/cleaning_queries.js`, `queries/validation_queries.js` and `queries/business_queries.js` in order using mongosh (e.g. `mongosh --file queries/cleaning_queries.js` on a local deployment; for Atlas connect securely with your own credentials). Alternatively paste scripts into Compass shell; use separate shell sessions or wrap each script in a block to avoid redeclaring constants.

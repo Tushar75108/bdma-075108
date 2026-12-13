@@ -2,7 +2,7 @@
 
 **BDMA Assignment 2 | Tushar Raj Sharma | Roll No. 075108 | Section L**
 
-[Back to portfolio](../README.md) · [Problem statements](problem_statements.md) · [Business inferences](business_inferences.md) · [Queries](queries/) · [Results](query_results/independent_results.json) · [Execution evidence](screenshots/)
+[Back to individual assignments](../README.md) · [Problem statements](problem_statements.md) · [Business inferences](business_inferences.md) · [Queries](queries/) · [Results](query_results/independent_results.json) · [Execution evidence](screenshots/)
 
 ## Executive summary
 
@@ -76,7 +76,7 @@ The data was generated clean by design. Raw and exported business records match 
 
 ## Reproduce the analysis
 
-From the assignment2 folder:
+From the cloned repository root, enter `assignment2/` and follow these steps:
 
 1. Optionally run `python generate_dataset.py` (Python 3.9+, standard library) to regenerate raw JSON.
 2. Import the five matching files in [raw_data](raw_data/) into a fresh QuickMart database in Compass, once per collection. Alternatively use [cleaned_data](cleaned_data/), not both. Use Extended JSON for dates.
