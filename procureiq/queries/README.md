@@ -1,6 +1,16 @@
-# Analytical query catalog
+# MongoDB analytical query catalog
 
-Executable MongoDB aggregation pipelines are implemented as Python MQL dictionaries in `../services/`: `analytics.pipeline()` (PS01 overview, annual and market demand), `supplier_intelligence.supplier_pipeline()` (PS02 HHI/CR5 and PS03 Indian participation), `commercial.commercial_pipeline()` (PS04 bucket and methods), `strategy.strategy_pipeline()` (PS05 target market metrics), and `quality.quality_pipeline()` (quality audit). The strategy service computes eligible-market ratios, tied percentile ranks and weighted scores after server aggregation. These functions were used by the supplementary Streamlit prototype and underpin the native Atlas snapshot calculations; see automated tests for reproducibility. `../evidence/reproduce_benchmark.js` documents the benchmark query and index.
+| File | Purpose |
+|---|---|
+| [PS01_overview.json](PS01_overview.json) | Global demand, annual trends and market rankings |
+| [PS02_PS03_suppliers.json](PS02_PS03_suppliers.json) | Supplier concentration and Indian participation |
+| [PS03_presentation_pipeline.json](PS03_presentation_pipeline.json) | Presentation aggregation; [observed result](../evidence/PS03_presentation_result.json) |
+| [PS04_commercial.json](PS04_commercial.json) | Contract size and procurement method analysis |
+| [PS05_strategy.json](PS05_strategy.json) | Target market metrics and strategic screening |
+| [quality.json](quality.json) | Data quality audit |
+| [atlas_chart_config.json](atlas_chart_config.json) | Manual native Atlas Charts configuration |
+| [atlas_dashboard_validation.mongosh.js](atlas_dashboard_validation.mongosh.js) | Read-only snapshot reconciliation |
 
-## Native Atlas Charts
-The primary dashboard uses [chart configuration](atlas_chart_config.json) and the [materialized snapshot](../data/dashboard_analytics.json). Run [read-only validation](atlas_dashboard_validation.mongosh.js) to reconcile the live collection. Existing PS01–PS05 JSON pipelines remain the source calculation references; see [Atlas guide](../documentation/ATLAS_CHARTS.md).
+The JSON catalogs document MQL pipelines. Equivalent Python MQL builders and local calculations are in [services/](../services/): analytics, supplier_intelligence, commercial, strategy and quality. The strategy module calculates eligibility, tied percentiles, weighted scores and sensitivity after aggregation. Use the appropriate pipeline array with db.contract_awards.aggregate(...) in mongosh or Atlas. Run validation against the intended database; adapt its database name for reproduction. Do not modify the live collections.
+
+The [chart snapshot](../data/dashboard_analytics.json) is a materialized dataset. See the [Atlas guide](../documentation/ATLAS_CHARTS.md) for chart fields and setup, and [benchmark evidence](../evidence/README.md) for index testing.
