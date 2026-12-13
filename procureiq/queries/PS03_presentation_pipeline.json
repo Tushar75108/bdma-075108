@@ -1,0 +1,60 @@
+[
+  {
+    "$match": {
+      "in_analysis_scope": true,
+      "procurement_category": "Works",
+      "fiscal_year": {
+        "$in": [
+          2024,
+          2025,
+          2026
+        ]
+      }
+    }
+  },
+  {
+    "$unwind": "$supplier_allocations"
+  },
+  {
+    "$group": {
+      "_id": "$fiscal_year",
+      "total_awards": {
+        "$sum": "$supplier_allocations.supplier_contract_amount_usd"
+      },
+      "indian_awards": {
+        "$sum": {
+          "$cond": [
+            {
+              "$eq": [
+                "$supplier_allocations.supplier_country_code",
+                "IN"
+              ]
+            },
+            "$supplier_allocations.supplier_contract_amount_usd",
+            0
+          ]
+        }
+      }
+    }
+  },
+  {
+    "$addFields": {
+      "india_share_pct": {
+        "$multiply": [
+          {
+            "$divide": [
+              "$indian_awards",
+              "$total_awards"
+            ]
+          },
+          100
+        ]
+      }
+    }
+  },
+  {
+    "$sort": {
+      "_id": 1
+    }
+  }
+]

@@ -8,3 +8,6 @@ The earlier `phase3_historical_design.md` describes the superseded full dataset 
 
 ## Derived chart collection
 `dashboard_analytics` contains 357 materialized records across 14 dataset categories. It is not an authoritative financial collection and does not replace the three strict source schemas. The snapshot supports 20 native Atlas visuals. See [Atlas guide](ATLAS_CHARTS.md) for field definitions and refresh limitations.
+
+## Design boundaries
+Embedding allocation rows enables single-contract retrieval and atomic reconciliation. If allocations became unbounded or independently updated at high frequency, use a separate allocation collection to avoid document growth and contention; BSON documents have a 16 MiB limit. Referencing supplier and project metadata avoids repeated updates but joins cost additional work. A fully flat allocation model duplicates contract fields and risks double-counting whole-contract values; a fully referenced model adds joins for routine award totals. The derived dashboard is a dated snapshot: refresh only after source reconciliation and regenerate the complete materialization consistently, rather than assuming chart auto-refresh recalculates aggregates.

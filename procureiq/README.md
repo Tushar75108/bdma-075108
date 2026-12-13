@@ -52,3 +52,6 @@ Atlas verified 24,691 authoritative documents plus 357 derived dashboard documen
 
 ## Version history
 The [Hour 13 manifest](documentation/FILE_MANIFEST.json) is a historical baseline for the original 51-file package, not a manifest of this updated tree. Native Atlas Charts supersedes Streamlit as the primary visualization deliverable.
+
+## Academic compliance additions
+[Guarded reproduction loader](etl/load_atlas.py) · [Executable presentation pipeline](queries/PS03_presentation_pipeline.json) · [Actual Atlas results](evidence/PS03_presentation_result.json) · [Audit corrections and remaining checks](documentation/ACADEMIC_AUDIT.md).

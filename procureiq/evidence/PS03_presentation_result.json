@@ -1,0 +1,38 @@
+[
+  {
+    "_id": 2024,
+    "total_awards": {
+      "$numberDecimal": "13348557368.03"
+    },
+    "indian_awards": {
+      "$numberDecimal": "944312075.70"
+    },
+    "india_share_pct": {
+      "$numberDecimal": "7.074263155669854862875688721699303"
+    }
+  },
+  {
+    "_id": 2025,
+    "total_awards": {
+      "$numberDecimal": "12379155764.97"
+    },
+    "indian_awards": {
+      "$numberDecimal": "549648580.85"
+    },
+    "india_share_pct": {
+      "$numberDecimal": "4.440113617484092091357937829675636"
+    }
+  },
+  {
+    "_id": 2026,
+    "total_awards": {
+      "$numberDecimal": "12432288652.44"
+    },
+    "indian_awards": {
+      "$numberDecimal": "841915193.53"
+    },
+    "india_share_pct": {
+      "$numberDecimal": "6.772004874297727000306861932396595"
+    }
+  }
+]
