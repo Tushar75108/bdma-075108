@@ -103,4 +103,4 @@ Independent results are Python recalculations, not raw MongoDB transcripts. The 
 
 Store stress, cancellation quotas, discount distributions and product cost ratios are modeled assumptions, not empirical evidence. Contribution excludes fixed costs, taxes, fees, refunds and cancellation-related costs. Cost allocation is an accounting assumption. Proposed interventions require real operational data and controlled pilots.
 
-ChatGPT assisted with dataset generation, query drafting, independent verification and documentation. The student executed database operations and provided exports and screenshots. Keep credentials out of version control.
+
